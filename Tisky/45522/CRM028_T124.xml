@@ -33,15 +33,15 @@
 <BBP_VARS></BBP_VARS>
 <BBP_VARS_LABEL></BBP_VARS_LABEL>
 <BEZ_ZASTOUPENI_SUZ></BEZ_ZASTOUPENI_SUZ>
-<BODY><body xmlns="http://www.w3.org/1999/xhtml">
+<BODY><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
 <p style="margin-top:0pt;margin-bottom:0pt">
 Vážený pane Binare,<br /><br />Chcete se na něco zeptat? Využijte chat na našich webových stránkách, případně zavolejte na bezplatnou linku 800 11 33 55.<br />Nebo nás navštivte v nejbližší pobočce.<br /><br /><br />Přejeme Vám hezký den.<br /><br />Vaše innogy<br /></p>
-</body>
+</body>]]>
 </BODY>
-<BODY1><body xmlns="http://www.w3.org/1999/xhtml">
+<BODY1><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
 <p style="margin-top:0pt;margin-bottom:0pt">
 </p>
-</body>
+</body>]]>
 </BODY1>
 <BONUS></BONUS>
 <BONUS_INCLU></BONUS_INCLU>

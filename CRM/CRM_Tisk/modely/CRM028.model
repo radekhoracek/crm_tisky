@@ -1,0 +1,368 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description>Sdělení zákazníkovi - dlouhý text (převod z Adobe šablony CRM028.pdf)</Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM_Individualni_heads.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="\\CRM_Tisk\modely\LogoBW.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <InlineField dataNode="$form.parameters.HEADER1">
+      <Style parentName="AllowInput"></Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+     <InlineField dataNode="$form.parameters_raw.HEADER2">
+      <Style parentName="AllowInput">
+       <Multiline>true</Multiline>
+       <SuppressScrollbar>true</SuppressScrollbar>
+       <Height>1.2cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Container>
+    <Style parentName="ContainerCrmObchodnikZakaznik">
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Obchodník</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.SALESNAME</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.SALESADDRESS1</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.SALESADDRESS2</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Tabs>
+       <Tab position="3.8cm" tabType="left" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>IČ: </Text>
+      <Data>$form.parameters.SALESIC</Data>
+      <Text>	DIČ: </Text>
+      <Data>$form.parameters.SALESDIC</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>Zápis v OR: </Text>
+      <Data>$form.parameters.SALESREGISTER1</Data>
+      <Text>, </Text>
+      <Data>$form.parameters.SALESREGISTER2</Data>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zakaznik</RegionRef>
+   </Style>
+   <Container>
+    <Style parentName="ContainerCrmObchodnikZakaznik">
+     <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+     <VerticalPosition>first</VerticalPosition>
+    </Style>
+    <Par>
+     <Style>
+      <Tabs>
+       <Tab position="2.14cm" tabType="left" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Zákazník č.	</Text>
+      <Data>$form.parameters.CUSTNUMB</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CUSTNAME</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CUSTADDRESS1</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CUSTADDRESS2</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Tabs>
+       <Tab position="4.65cm" tabType="left" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Číslo a adresa místa spotřeby:</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>	</Text>
+      <Data>$form.parameters.PREMNUMBER</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.PREMADDRESS1</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.PREMADDRESS2</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Tabs>
+       <Tab position="3.8cm" tabType="left" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>IČ: </Text>
+      <Data>$form.parameters.CUSTIC</Data>
+      <Text>	DIČ: </Text>
+      <Data>$form.parameters.CUSTDIC</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Tabs>
+       <Tab position="1.7cm" tabType="left" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>Zastoupen:	</Text>
+      <Data>$form.parameters.CUSTPROXY</Data>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Adresa</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\section\ContainerAdresaCrm.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.WHERE</Data>
+     <Text> </Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>dne </Text>
+     <Data>$form.parameters.DATE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="BodyPlain">
+      <Description>Editovatelný text dopisu (BODY převedené z HTML na prostý text)</Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+  return String(input)
+    // zalomení řádků ve zdrojovém HTML jsou jen mezery
+    .replace(/[\r\n\t]+/g, " ")
+    // konec odstavce -> prázdný řádek
+    .replace(/<\/p\s*>/gi, "\n\n")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, "\"")
+    .replace(/&amp;/gi, "&")
+    .replace(/ *\n */g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+var body = $form.parameters.BODY;
+htmlToPlainText(body ? body.valueOf() : null);]]></Script>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+     </DataNodeDef>
+    </DataDefinition>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Style>
+       <SpanStyle>
+        <FontSize>8.0pt</FontSize>
+        <FontFamily>Arial</FontFamily>
+       </SpanStyle>
+      </Style>
+      <Span>
+       <InlineField dataNode="$BodyPlain">
+        <Style parentName="AllowInput" fieldType="editfield">
+         <Multiline>true</Multiline>
+         <SuppressScrollbar>false</SuppressScrollbar>
+         <Height>15.6cm</Height>
+        </Style>
+       </InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </ContainerPart>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\Zprostredkovatel.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

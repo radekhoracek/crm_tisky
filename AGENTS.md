@@ -14,6 +14,7 @@ Tento soubor je určen hlavně pro AI agenty. Před prací na M/TEXT (Tonic) zdr
 
 - Nejprve proveď analýzu struktury a způsobu zápisu relevantních souborů.
 - Výsledek analýzy zapiš do samostatného úkolu (todo) a teprve potom měň soubory.
+- U převodu tisku ulož celou analýzu i do souboru `<formulář>_analyza.md` ve složce úlohy v `Tisky/` (např. `Tisky/45522/CRM028_analyza.md`). Soubor doplňuj při každé další změně.
 
 ## Záznam komunikace a změn
 

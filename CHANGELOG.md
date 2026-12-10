@@ -4,6 +4,12 @@ Záznam veškeré komunikace a změn v dokumentech projektu. Nejnovější zázn
 
 ## 2026-12-10
 
+- **Zadání:** Převést úlohu `Tisky/45524` (CRM029 „Žádost o přiznání výhod ZTP/P“).
+- **Analýza:** Zapsána v [Tisky/45524/CRM029_analyza.md](Tisky/45524/CRM029_analyza.md). Jednostránkový formulář ze šedých bloků s bílými poli, nejbližší vzor CRM108_10 a layout `CRM108.pageLayout`.
+- **Odpovědi:** layout CRM108, pole zákazníka editovatelná, pole Držitele a Potvrzení prázdná, Obchodník přes sdílený `FormularObchodnik.model`, prostředník ano.
+- **Změna:** Vytvořen [CRM/CRM_Tisk/modely/CRM029.model](CRM/CRM_Tisk/modely/CRM029.model) a sidecar `.CRM029.model.testcases`.
+- **Změna:** Přidána testovací data [CRM/CRM_Tisk/testdata/CRM029_T404.xml](CRM/CRM_Tisk/testdata/CRM029_T404.xml) a testcase `CRM029_T404` do `CRM/CRM_Tisk/sablony/.CRM_Individualni.template.testcases`.
+
 - **Zadání:** Kam je sepsaná analýza CRM028? **Odpověď:** Celá jen v úkolech konverzace, v CHANGELOG zkráceně. Uživatel zvolil uložení do `Tisky/45522` a pravidlo pro další úkoly.
 - **Změna:** Vytvořen [Tisky/45522/CRM028_analyza.md](Tisky/45522/CRM028_analyza.md) s celou analýzou a rozhodnutími.
 - **Změna:** [AGENTS.md](AGENTS.md), sekce „Postup u každého úkolu“: analýza převodu tisku se ukládá do `<formulář>_analyza.md` ve složce úlohy v `Tisky/`.

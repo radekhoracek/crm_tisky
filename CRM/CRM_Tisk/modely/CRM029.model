@@ -1,0 +1,1468 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description>Žádost o přiznání výhod ZTP/P (převod z Adobe šablony CRM029.pdf)</Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <First parentRef="layouty\CRM108.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </First>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="\\CRM_Tisk\modely\LogoBW.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>12.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>ŽÁDOST O PŘIZNÁNÍ VÝHOD ZTP/P</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\FormularObchodnik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <Container id="Zakaznik">
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>12.18cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.62cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>9.0pt</FontSize>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Žadatel / Zákazník</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>7.0pt</FontSize>
+          </Style>
+          <Text> (subjekt, se kterým je uzavřena Smlouva)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Zákazník č.:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTNUMB">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.93cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTNAME">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>0.86cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>10.4cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[4]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Trvale bytem</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Ulice:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTSTREET">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Číslo pop./orient:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTSTRNUMBER">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Obec:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTCITY">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>PSČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPOSTALCODE">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.35cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.7cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.57cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.56cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.32cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Datum narození:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTBIRTHDATE">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Telefon:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTTEL1">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>E-mail:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTEMAIL">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.84cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Číslo místa spotřeby:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMNUMBER">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa místa spotřeby:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMADR">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Drzitel">
+    <Par>
+     <Style parentName="SectionTitle">
+      <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Držitel průkazu ZTP/P</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.07cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>0.86cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>10.4cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[4]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Trvale bytem</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Ulice:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Číslo pop./orient:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Obec:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>PSČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.35cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.7cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.06cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.8cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.9cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Datum narození:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Platnost průkazu od:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>do:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Pouceni">
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Oprávněnost přiznání průkazu ZTP/P je třeba doložit předložením průkazu ZTP/P, nebo rozhodnutím o jeho přiznání, případně jinou obdobnou veřejnou listinou. Pokud nemůžete předložit průkaz ZTP/P nebo rozhodnutí či veřejnou listinu, požádejte příslušný úřad o potvrzení přímo na tento formulář (níže).</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Potvrzeni">
+    <Par>
+     <Style parentName="SectionTitle">
+      <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Potvrzení</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Potvrzujeme, že osoba která je uvedena v kolonce "Držitel průkazu ZTP/P"</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>a) je oprávněným držitelem průkazu ZTP/P**</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>b) je účastníkem řízení pro přiznání průkazu ZTP/P a ke dni vydání tohoto potvrzení splňuje všechny zákonné podmínky pro jeho přiznání**</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>**) nehodící se škrtněte</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>Pozn.: V případě b) je žadatel povinen ve lhůtě 3 měsíců předložit průkaz k nahlédnutí, či zaslat jeho kopii na adresu Obchodníka.</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>0.47cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>4.84cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.96cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>V</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <Text>Dne</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea">
+         <Height>0.8cm</Height>
+        </Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Podpis oprávněné úřední osoby a razítko úřadu</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Informace">
+    <Par>
+     <Style parentName="SectionTitle">
+      <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Informace o zpracování osobních údajů a zvláštní kategorie osobních údajů (informace o statusu ZTP/P zákazníka)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Poskytnutí osobních údajů za účelem přiznání výhod ZTP/P je dobrovolné, avšak je podmíněno současným udělením souhlasu se zpracováním osobních údajů v samostatném dokumentu „Souhlas se zpracováním osobních údajů“ pro účel přiznání slevového programu pro držitele průkazu ZTP/P v rozsahu informace o ZTP/P (statusu, nikoliv diagnózy). V případě, že Žadatel nebo Držitel průkazu ZTP/P svůj souhlas se zpracováním těchto osobních údajů dodatečně odvolá, vystupuje bez dalšího ze slevového programu pro držitele ZTP/P.</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>Informace o zpracování osobních údajů vyžadované platnými právními předpisy, včetně jejich rozsahu a účelů zpracování, přehledu práv a povinností Zákazníka a innogy a aktualizovaného seznamu kategorií zpracovatelů osobních údajů, jsou zveřejněny na webové stránce innogy (https://www.innogy.cz/sluzby/ochrana-osobnich-udaju/) a kdykoli v průběhu trvání Smlouvy budou Zákazníkovi poskytnuty na jeho vyžádání na kontaktních místech innogy či na e-mailové adrese dpo-cz@innogy.cz.</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Style>
+          <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+         </Style>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>V případě pominutí důvodů přiznání výhod ZTP/P nebo změny trvalého bydliště nahlásím tyto skutečnosti neprodleně Obchodníkovi.</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Style>
+          <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+         </Style>
+         <Span>
+          <Text>Nárok na slevu vzniká </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>nejpozději 3. pracovní den po přijetí žádosti obchodníkem</Text>
+         </Span>
+         <Span>
+          <Text>, při splnění výše uvedených podmínek.</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Podpisy">
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>0.98cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.85cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.55cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.25cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.85cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.55cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.25cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.85cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+       </CellStyle>
+       <CellStyle name="Spacer">
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+      <KeepTogether>true</KeepTogether>
+     </Style>
+     <Row>
+      <Cell>
+       <RowSpan><![CDATA[5]]></RowSpan>
+       <Style>
+        <Padding top="0.2cm" right="0.15cm" bottom="0.2cm" left="0.15cm"></Padding>
+       </Style>
+       <Container>
+        <Style>
+         <Height>2.8cm</Height>
+         <ContentRotation>90</ContentRotation>
+        </Style>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>8.0pt</FontSize>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Místo pro Váš
+podpis</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Místo a datum podpisu Žadatele:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Místo a datum podpisu Držitele průkazu ZTP/P:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Místo a datum podpisu Obchodníka:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.WHERE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <InlineField dataNode="$form.parameters.DATE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.WHERE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <InlineField dataNode="$form.parameters.DATE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.WHERE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Style>
+          <Align>right</Align>
+         </Style>
+         <Span>
+          <InlineField dataNode="$form.parameters.DATE_CUST">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea">
+         <Height>1.25cm</Height>
+        </Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea">
+         <Height>1.25cm</Height>
+        </Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea">
+         <Height>1.25cm</Height>
+        </Style>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Podpis Žadatele</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Podpis Držitele průkazu ZTP/P</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Podpis za Obchodníka</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.5pt</FontSize>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.5pt</FontSize>
+          </Style>
+          <Text>(pokud je starší 18 let a není zároveň žadatelem)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style parentName="Spacer"></Style>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.5pt</FontSize>
+          </Style>
+          <Text>(převzal a ověřil na základě plných mocí)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <ContainerPartRef uri="modely\Zprostredkovatel.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <FillContainerHeight>true</FillContainerHeight>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

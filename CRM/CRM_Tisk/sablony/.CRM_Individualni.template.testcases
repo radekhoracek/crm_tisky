@@ -2763,4 +2763,21 @@
    <Property value="\\CRM_Tisk\testdata\CRM028_T124.xml" name="DATA.FILE_NAME"></Property>
   </DataSourceProperties>
  </TestCase>
+ <TestCase name="CRM029_T404" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM029_T404.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
 </TestCases>

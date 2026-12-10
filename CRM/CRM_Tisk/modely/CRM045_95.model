@@ -1,0 +1,76 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM045_v52.pageLayouts"></PageLayouts>
+  </Style>
+  <Container>
+   <Style>
+    <ParStyle>
+     <SpanStyle>
+      <FontSize>10.0pt</FontSize>
+      <FontFamily>Arial</FontFamily>
+     </SpanStyle>
+    </ParStyle>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style>
+     <ParStyle>
+      <LineSpacing type="fixed" value="10.0pt"></LineSpacing>
+     </ParStyle>
+     <Margin top="-0.1cm" right="0.0cm" bottom="0.0cm" left="0.05cm"></Margin>
+     <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <Style>
+     <ParStyle>
+      <LineSpacing type="fixed" value="10.0pt"></LineSpacing>
+     </ParStyle>
+     <Margin top="0.0cm" right="0.0cm" bottom="0.0cm" left="2.0mm"></Margin>
+     <Padding top="0.2cm" right="0.2cm" bottom="0.2cm" left="0.2cm"></Padding>
+     <Border>
+      <Left width="0.03cm" color="rgb(0,0,0)" style="none"></Left>
+      <Top width="0.03cm" color="rgb(0,0,0)" style="none"></Top>
+      <Right width="0.03cm" color="rgb(0,0,0)" style="none"></Right>
+      <Bottom width="0.03cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Signatures">
+    <Style>
+     <Margin top="0.0cm" right="0.0mpt" bottom="0.6cm" left="0.0mpt"></Margin>
+     <KeepWithPrevious>true</KeepWithPrevious>
+    </Style>
+    <ContainerPartRef uri="modely\PodpisKinclTrubka.model"></ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="LetterNotes">
+     <Margin top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.2cm"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\CRM045Zaklad.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2_bez_NEW_LC.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

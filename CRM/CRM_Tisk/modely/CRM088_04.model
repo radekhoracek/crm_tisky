@@ -1,0 +1,46 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="podpis">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+   <DataNodeDef name="misto">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="datum">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="podpis">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+  </DataNodeDef>
+ </DataDefinition>
+ <DocumentPartRef uri="\\CRM_Tisk\modely\CRM088_v04_obsah.model">
+  <Param name="form">$form</Param>
+  <Param name="podpis">$podpis</Param>
+  <Param name="zobrazitZastoupen">true</Param>
+ </DocumentPartRef>
+</DocumentPart>

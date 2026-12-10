@@ -1,0 +1,23 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="typDokumentu">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>10.0pt</FontSize>
+    </Style>
+    <Data>$typDokumentu</Data>
+    <Text> pokračuje na další straně.</Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

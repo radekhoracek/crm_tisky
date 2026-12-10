@@ -1,0 +1,18 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM_Calc\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <VerticalPosition>last</VerticalPosition>
+   <RegionRef>Pdo</RegionRef>
+  </Style>
+  <Par>
+   <Style parentName="styleText08Normal"></Style>
+   <Span>
+    <Text></Text>
+    <Data>$form.parameters.CALC_POD_NO</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

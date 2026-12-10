@@ -1,0 +1,4 @@
+interface:
+  display_name: "M/OMS DO Administration"
+  short_description: "Configure and operate M/OMS Dispatch Optimizer"
+  default_prompt: "Use $moms-do-administration to review this M/OMS DO configuration and explain the required changes and operational checks."

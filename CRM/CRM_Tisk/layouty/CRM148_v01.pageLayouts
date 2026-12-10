@@ -1,0 +1,29 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\CRM148_v01.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="28346.0mpt" anchorSide="same"></Top>
+   <Right distance="40536.0mpt" anchorSide="same"></Right>
+   <Bottom distance="42803.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="KodRwe">
+   <Left distance="377668.0mpt" anchorSide="same"></Left>
+   <Top distance="28.7cm" anchorSide="same"></Top>
+   <Right distance="39025.0mpt" anchorSide="same"></Right>
+   <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Page">
+   <Left distance="255118.0mpt" anchorSide="same"></Left>
+   <Top distance="813543.0mpt" anchorSide="same"></Top>
+   <Right distance="226772.0mpt" anchorSide="same"></Right>
+   <Bottom distance="10774.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

@@ -1,0 +1,249 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>ČESTNÉ PROHLÁŠENÍ </Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> </Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\CUST_v02.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>*) nepovinný údaj - jeho poskytnutím však umožníte významné zkvalitnění komunikace s Vámi a zvýšení úrovně poskytovaných služeb</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>prohlašuji na svou čest, že v odběrném místě (dále jen OM) na adrese,</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\PREM_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>mi svědčí právo k užívání nemovitosti/bytu a také právo výlučně užívat odběrné elektrické/plynové zařízení v OM na výše uvedené adrese a Původní zákazník již komoditu neodebírá z níže uvedeného důvodu:</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CBMOVE_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Žádám, </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>aby byla ukončena</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text> smlouva o připojení uzavřená mezi Původním zákazníkem a provozovatelem distribuční soustavy a zároveň všechny smlouvy, kterými se realizovala dodávka uvedené komodity do předmětného OM s Původním zákazníkem k nejbližšímu datu.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>(toto ustanovení neplatí pro provozovatele distribuční soustavy EG.D, s.r.o.)</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\GME_MET_v01.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <BackgroundColor>rgb(224,224,224)</BackgroundColor>
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+     <Padding top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0cm"></Padding>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text> Obchodník si vyhrazuje právo po novém zákazníkovi vyžadovat předložení nájemní/kupní/darovací smlouvy/výpisu z katastru nemovitostí.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Jsem si vědom(-a) toho, že v případě, kdy jsem v tomto prohlášení uvedl(-a) nepravdivé údaje, jsem povinen(-a) uhradit způsobenou škodu a provozovatel distribuční sítě nebo Obchodník bude oprávněn k okamžitému odstoupení od smlouvy uzavřené na základě nepravdivých údajů a ukončit dodávku uvedené komodity</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <BackgroundColor>rgb(224,224,224)</BackgroundColor>
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+     <Padding top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0cm"></Padding>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Informace o zpracování osobních údajů vyžadované platnými právní předpisy jsou zveřejněny na webové stránce innogy (https://www.innogy.cz/sluzby/ochrana-osobních-udaju/).</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\part\WHERE_DATE_v01.model">
+     <Param name="CHECKBOX3">''</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

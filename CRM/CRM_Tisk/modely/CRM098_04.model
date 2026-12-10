@@ -1,0 +1,1793 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="podpis">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+   <DataNodeDef name="misto">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="datum">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="podpis">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+  </DataNodeDef>
+ </DataDefinition>
+ <DocumentPart resolvedUri="\\CRM_Tisk\modely\CRM098_v04_obsah.model">
+  <DataDefinition>
+   <DataNodeDef name="Zakaznika">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+    <Output text-prefix="" text-suffix=""></Output>
+    <ResolvedParams>
+     <Param><![CDATA[$form]]></Param>
+    </ResolvedParams>
+   </DataNodeDef>
+   <DataNodeDef name="zobrazitZastoupen" data-type="boolean">
+    <Description></Description>
+    <Input true-value="true" false-value="false"></Input>
+    <Output true-value="X" false-value=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+    <ResolvedParams>
+     <Param><![CDATA[true]]></Param>
+    </ResolvedParams>
+   </DataNodeDef>
+   <DataNodeDef name="podpis">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+    <ResolvedParams>
+     <Param><![CDATA[$podpis]]></Param>
+    </ResolvedParams>
+    <DataNodeDef name="misto">
+     <Description></Description>
+     <Input text-prefix="" text-suffix=""></Input>
+     <Output text-prefix="" text-suffix=""></Output>
+     <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+      <Values></Values>
+     </Validation>
+    </DataNodeDef>
+    <DataNodeDef name="datum">
+     <Description></Description>
+     <Input text-prefix="" text-suffix=""></Input>
+     <Output text-prefix="" text-suffix=""></Output>
+     <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+      <Values></Values>
+     </Validation>
+    </DataNodeDef>
+    <DataNodeDef name="podpis">
+     <Description></Description>
+     <Input text-prefix="" text-suffix=""></Input>
+     <Output text-prefix="" text-suffix=""></Output>
+     <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+      <Values></Values>
+     </Validation>
+    </DataNodeDef>
+   </DataNodeDef>
+  </DataDefinition>
+  <DocumentPart>
+   <DataDefinition></DataDefinition>
+   <Section>
+    <Style>
+     <PageLayouts parentRef="layouty\CRM098_v04.pageLayouts"></PageLayouts>
+    </Style>
+    <SectionPartRef uri="modely\Barcode.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </SectionPartRef>
+    <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+    <Container id="Obsah">
+     <Container id="Nadpis">
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>10.7pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>SOUHLAS</Text>
+       </Span>
+       <Span>
+        <Text> </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>SE ZPRACOVÁNÍM OSOBNÍCH ÚDAJŮ</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>7.0pt</FontSize>
+        </Style>
+        <Text>podle Nařízení Evropského parlamentu a Rady (EU) 2016/679 (dále jen „souhlas")</Text>
+       </Span>
+      </Par>
+     </Container>
+     <Container id="Zakaznik">
+      <Style>
+       <Margin top="0.0mpt" right="3.5cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+       <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+      </Style>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="FormMini"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontSize>7.5pt</FontSize>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Souhlas uděluje subjekt údajů</Text>
+           </Span>
+           <Span>
+            <Style>
+             <FontSize>7.5pt</FontSize>
+             <FontStyle></FontStyle>
+            </Style>
+            <Text> (dále jen „zákazník")</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>3.45cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="FormMini"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Titul, jméno, příjmení / Firma:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTNAME"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>3.45cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="FormMini"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Datum narození / IČ:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTBDATEIC"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>3.45cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="FormMini"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Adresa:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <ContainerPart>
+       <VisibleIf><![CDATA[$zobrazitZastoupen.valueOf()]]></VisibleIf>
+       <DataDefinition></DataDefinition>
+       <Table>
+        <Columns>
+         <Column>
+          <Style>
+           <ColumnWidth>3.45cm</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>4.7cm</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>auto</ColumnWidth>
+          </Style>
+         </Column>
+        </Columns>
+        <Style parentName="FormMini">
+         <RowStyle>
+          <CellStyle>
+           <ContainerStyle>
+            <ParStyle>
+             <SpanStyle name="CheckboxTitle">
+              <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+             </SpanStyle>
+            </ParStyle>
+           </ContainerStyle>
+          </CellStyle>
+         </RowStyle>
+        </Style>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Span>
+             <Text>Zastoupen:</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Style parentName="InputArea"></Style>
+           <Par>
+            <Span>
+             <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Style parentName="InputArea"></Style>
+           <Par>
+            <Span>
+             <InlineField dataNode="$form.parameters.CB_PROXY1">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+            </Span>
+            <Span>
+             <Style parentName="CheckboxTitle"></Style>
+             <Text>statut. orgán</Text>
+            </Span>
+            <Span>
+             <Style parentName="CheckboxSpaceBefore"></Style>
+             <InlineField dataNode="$form.parameters.CB_PROXY3">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+            </Span>
+            <Span>
+             <Style parentName="CheckboxTitle"></Style>
+             <Text>plná moc</Text>
+            </Span>
+            <Span>
+             <Style parentName="CheckboxSpaceBefore"></Style>
+             <InlineField dataNode="$form.parameters.CB_PROXY2">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+            </Span>
+            <Span>
+             <Style parentName="CheckboxTitle"></Style>
+             <Text>ze zákona</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+       </Table>
+      </ContainerPart>
+     </Container>
+     <Container id="Souhlas správci údajů">
+      <Style>
+       <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+      </Style>
+      <Table>
+       <Columns></Columns>
+       <Style parentName="FormMini"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Souhlas je udělován správci údajů</Text>
+           </Span>
+           <Span>
+            <Text> (dále jen „innogy“)</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Data>$form.parameters.SALESALL</Data>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </Container>
+     <Container id="Texty">
+      <Style>
+       <ParStyle>
+        <SpanStyle>
+         <FontSize>7.0pt</FontSize>
+        </SpanStyle>
+       </ParStyle>
+       <ParStyle name="SectionTitle">
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </ParStyle>
+       <ParStyle name="Indented">
+        <LeftIndent>0.2cm</LeftIndent>
+        <FirstIndent>-0.2cm</FirstIndent>
+       </ParStyle>
+      </Style>
+      <Par>
+       <Style>
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </Style>
+       <Span>
+        <Text>Krédo innogy: „Ke zpracování osobních údajů stávajících i potenciálních zákazníků přistupujeme vždy odpovědně tak, aby bylo účelné a maximálně bezpečné. 
+Podpisem tohoto souhlasu umožníte efektivnější vzájemnou komunikaci, nadstandardní zákaznický servis a nabídku produktů na míru." </Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Text>Účel, rozsah a doba zpracování </Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Style>
+         <FontStyle></FontStyle>
+        </Style>
+        <Text>Zákazník souhlasí se zpracováním jeho následujících osobních údajů ze strany innogy a dalších jejích smluvních zpracovatelů za níže uvedenými účely, v níže 
+specifikovaném rozsahu a po níže uvedenou dobu (počínající dnem ukončení posledního smluvního vztahu s innogy): </Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Container>
+       <Style>
+        <ParStyle>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </ParStyle>
+        <NumberingStyle name="GdprNumbering">
+         <Levels>
+          <Level number="1" firstLineIndent="0.0cm" indent="0.5cm">
+           <Text pattern="%1)"></Text>
+           <Tab position="0.3cm" tabType="left" underlineStyle="default"></Tab>
+           <FontStyle></FontStyle>
+          </Level>
+          <Level number="2" firstLineIndent="0.0cm" indent="1.0cm">
+           <Text pattern="%1.%2)"></Text>
+           <Tab position="0.5cm" tabType="left" underlineStyle="default"></Tab>
+          </Level>
+          <Level number="3" firstLineIndent="0.0cm" indent="1.5cm">
+           <Text format="latin_alphabet_lower" pattern="%3)"></Text>
+           <Tab position="0.3cm" tabType="left" underlineStyle="default"></Tab>
+          </Level>
+         </Levels>
+        </NumberingStyle>
+        <ParStyle name="Gdpr_lvl1" numberingLevel="1">
+         <SpanStyle>
+          <InlineFieldStyle parentName="Checkbox">
+           <Margin top="0.0mpt" right="0.6cm" bottom="0.0mpt" left="-0.8cm"></Margin>
+          </InlineFieldStyle>
+         </SpanStyle>
+        </ParStyle>
+        <ParStyle name="Gdpr_lvl2" numberingLevel="2">
+         <SpanStyle>
+          <InlineFieldStyle parentName="Checkbox">
+           <Margin top="0.0mpt" right="0.8cm" bottom="0.0mpt" left="-1.0cm"></Margin>
+          </InlineFieldStyle>
+         </SpanStyle>
+        </ParStyle>
+        <ParStyle name="Gdpr_lvl3" numberingLevel="3">
+         <SpanStyle>
+          <InlineFieldStyle parentName="Checkbox">
+           <Margin top="0.0mpt" right="0.6cm" bottom="0.0mpt" left="-0.8cm"></Margin>
+          </InlineFieldStyle>
+         </SpanStyle>
+        </ParStyle>
+       </Style>
+       <Numbering id="Gdpr">
+        <Style parentName="GdprNumbering"></Style>
+       </Numbering>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U1"></InlineField>
+        </Span>
+        <Span>
+         <Text> manuálního či automatického ověřování/vyhodnocování kreditního rizika a hodnocení platební schopnosti zákazníka prostřednictvím:</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>registrů dlužníků či jiných podobných registrů pro rozsah zpracování a) – f) po dobu 5 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky; </Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě  odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací; </Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U002">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>analýzy spotřebitelského chování zákazníka včetně prediktivních modelů pro rozsah zpracování a) – f) po dobu 8 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U002_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ; </Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U002_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U002_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>analýzy spotřebitelského chování zákazníka včetně prediktivních modelů pro rozsah zpracování a) – f) po dobu 8 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U003_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text> předání osobních údajů zákazníka do registru dle předchozího odstavce (včetně údaje o datu vzniku dluhu, jeho výši a důvodu) v případech, kdy je zákazník v opakovaném prodlení s úhradou závazků nebo v případě prodlení s úhradou závazku trvajícího déle než 30 dní po splatnosti a to pro rozsah zpracování a), b), d) – f) - maximálně po dobu 10 let, nestanoví-li podmínky registru dobu kratší;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3" numberingLevel="3">
+         <SpanStyle></SpanStyle>
+        </Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U004_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text> zasílání informačních zpráv týkajících se sjednaných služeb (např. informace o stavu vyřízení zákazníkova požadavku) a poskytování poradenství zejména v oblasti výběru produktů a služeb, předcházení nedoplatkům ve vyúčtování, úspory nákladů, snížení spotřeby energií nebo optimalizace tarifu pro rozsah zpracování a) – f) po dobu 6 měsíců; při těchto činnostech je mimo jiné využíváno profilování; 
+</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Gdpr_lvl1">
+         <BreakBefore>none</BreakBefore>
+        </Style>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U005_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U4">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text> Občasného poskytnutí obchodní nabídky. 
+Záměrem innogy je zefektivnění řešení požadavků zákazníků a zkvalitnění poskytovaných služeb, innogy v žádném případě nechce zákazníky obtěžovat množstvím nevyžádané a nesouvisející marketingové komunikace (příp. uskutečňované v nevhodnou denní dobu), proto rovněž zjišťuje a analyzuje spotřebitelské preference zákazníků, chování v digitálním prostředí innogy (weby a webové aplikace společností innogy v ČR) a charakteristiky, na základě kterých zákazníky rozčleňuje do dočasných spotřebitelských skupin, zjišťuje pravděpodobnost spokojenosti s aktuálním nastavením smluvních podmínek, využití nové nabídky, rizika nespokojenosti či ukončení smluvního vztahu, přičemž k tomu používá i automatizované rozhodování, hlasové analýzy a obdobné techniky profilování;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>produktů, zboží a služeb innogy netýkajících se dodávek energií pro rozsah zpracování a) – f) po dobu 8 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U006_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>energií, produktů, zboží a služeb smluvních partnerů innogy pro rozsah zpracování a) – f) po dobu 8 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U007_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>zákaznických programů innogy pro rozsah zpracování a) – f) po dobu 2 let,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U008_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="2"></NumberingRef>
+        <Style parentName="Gdpr_lvl2"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text>zákaznických programů smluvních partnerů innogy pro rozsah zpracování a) – f) po dobu 2 let, a to ve všech případech jakoukoli formou včetně obchodních sdělení šířených elektronickými prostředky, které zákazník poskytl/poskytne;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U009_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text> občasného poskytnutí obchodní nabídky týkající se dodávek energií po ukončení posledního aktivního smluvního vztahu s innogy pro rozsah zpracování a) – f) po dobu 8 let;
+</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_A"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U010_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+        <Span>
+         <Text> získání názoru zákazníka týkajícího se zejména míry spokojenosti s poskytovanými/plánovanými službami innogy, názoru na společnost innogy, marketingovou komunikaci innogy, produktovou nabídku s cílem dosažení zkvalitnění poskytovaných služeb pro rozsah zpracování a) – f) po dobu 5 let.
+</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U001_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011_B"></InlineField>
+        </Span>
+        <Span>
+         <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011_C"></InlineField>
+        </Span>
+        <Span>
+         <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011_D"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje spojené se smlouvou: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011_E"></InlineField>
+        </Span>
+        <Span>
+         <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U011_F"></InlineField>
+        </Span>
+        <Span>
+         <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="1"></NumberingRef>
+        <Style parentName="Gdpr_lvl1"></Style>
+        <Span></Span>
+        <Span>
+         <Text> přiznání slevového programu (produktu) pro držitele průkazu ZTP/P pro rozsah zpracování g) po dobu 3 let.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+         <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style>
+         <Role>Artifact</Role>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </Style>
+       </Par>
+       <Par>
+        <NumberingRef numberingId="Gdpr" level="3"></NumberingRef>
+        <Style parentName="Gdpr_lvl3"></Style>
+        <Span>
+         <InlineField dataNode="$form.parameters.GDPRSVYC_U012_G"></InlineField>
+        </Span>
+        <Span>
+         <Text>informace o ZTP/P zákazníka (týká se pouze informace o statusu ZTP/P zákazníka, nikoliv diagnózy).</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle></FontStyle>
+         </Style>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Text>Zákazník může poskytnutý souhlas kdykoli vcelku či zčásti odvolat, a to stejně jednoduchou formou, jako byl udělen, telefonicky, osobně na zákaznickém centru, důvěryhodnou formou elektronické komunikace či písemně v listinné materializované podobě. Zákazník tímto souhlasí s uvedeným zpracováním svých osobních údajů, tedy poskytnutím nepovinných osobních údajů pro uvedené účely. Zákazník dále výslovně prohlašuje, že souhlas s uvedeným zpracováním uděluje bezplatně a jeho udělením nebylo podmiňováno poskytnutí služby/zboží.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text>Poskytnutý souhlas je platný od okamžiku jeho udělení/podpisu. innogy rozsah zpracovávaných údajů po ukončení smluvního vztahu vyhodnocuje a omezí na nezbytně nutnou míru s ohledem na účely zpracování.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>9.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Informace o zpracování osobních údajů a právech zákazníka</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text>Osobní údaje zákazníka jsou zpracovávaný automatizovaně i manuálně a mohou být zpřístupněný zaměstnancům innogy, pokud je to nezbytné k plnění jejich pracovních povinností, a dále zpracovatelům, s nimiž má innogy uzavřenu smlouvu 
+o zpracování osobních údajů, společnostem innogy a případně dalším osobám v souladu s platnými právními předpisy. Zákazník má právo na přístup ke svým osobním údajům,jejich opravu, výmaz („právo být zapomenut"), omezení zpracování, blokování nesprávných osobních údajů, přenositelnost, právo vznést námitku proti zpracování a právo podat stížnost u dozorového úřadu, a dále na následující informace: kategorie dotčených osobních údajů; účely zpracování a jejich právní základ vč. oprávněných zájmů; příjemci nebo kategorie příjemců pro zpřístupnění (vč. příjemců ve třetích zemích či mezinárodních organizací); plánovaná doba uložení osobních údajů nebo, není-li ji možné určit, kritéria použitá ke stanovení této doby; informace o zdroji osobních údajů, pokud nejsou získány od zákazníka; skutečnost, že dochází k automatizovanému rozhodování, včetně profilování, a v těchto případech též informace týkající se použitého postupu, jakož i významu a předpokládaných důsledků takového zpracování pro zákazníka. Aktualizovaný seznam zpracovatelů osobních údajů, jakož i ucelené informace o zpracování osobních údajů a výčet práv a povinností zákazníka a innogy, včetně poučení o důsledcích částečného či úplného neudělení souhlasu, jsou zveřejněný na webové stránce innogy (</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>http://www.innogy.cz/sluzby/ochrana-osobnich-udaju/</Text>
+       </Span>
+       <Span>
+        <Text>) a na zákazníkovo vyžádání budou poskytnuty na kontaktních místech innogy. Zákazník prohlašuje, že tento souhlas přečetl, porozuměl mu a obdržel jeho jedno vyhotovení.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text>Zákazník prohlašuje, že tento souhlas přečetl, porozuměl mu a obdržel jeho jedno vyhotovení.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text>innogy je oprávněna provést neautorizovanou konverzi tohoto dokumentu do elektronické formy (v běžných formátech), s čímž subjekt údajů souhlasí. Má se za to, že konvertovaný dokument, který věrně zachycuje obraz originálu, má právní a důkazní sílu originálu a lze se jej dovolávat k důkazu samostatně. Originál je možné skartovat, ani ž by jeho absence byla účastníkům jakkoli k tíži. Konvertovaný dokument bude archivován s využitím dlouhodobé údržby pomocí elektronických pečetí v el. systému innogy podle jednotných interních pravidel, přičemž innogy disponuje kladným posudkem soudního znalce, že systém naplňuje požadavek spolehlivosti (systematičnost, posloupnost a ochrana proti změnám) podle § 562 z. č. 89/2012 Sb. Podrobnější podmínky digitalizaceupravuje „Technický standard innogy pro digitalizaci dokumentů" dostupný na webu innogy. Účastníci shodně považují konvertovaný el. dokument v souladu s pravidly innogy za ekvivalent originálu a jeho věrný obraz.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Zákazník elektronickým udělením tohoto souhlasu stvrzuje, že mu innogy s dostatečným předstihem sdělila veškeré potřebné informace týkající souhlasu se zpracováním osobních údajů tak, aby jeho elektronické udělení vyjadřovalo informovaný projev jeho vůle.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <ContainerPart resolvedUri="modely\FormularPodpisy_v3.model">
+       <DataDefinition>
+        <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+         <Output text-prefix="" text-suffix=""></Output>
+         <ResolvedParams>
+          <Param type="datanoderef"><![CDATA[$form]]></Param>
+         </ResolvedParams>
+        </DataNodeDef>
+       </DataDefinition>
+       <ContainerPart>
+        <DataDefinition></DataDefinition>
+        <Container id="Podpisy">
+         <Table>
+          <Columns>
+           <Column>
+            <Style>
+             <ColumnWidth>28980.0mpt</ColumnWidth>
+            </Style>
+           </Column>
+           <Column>
+            <Style>
+             <ColumnWidth>224594.0mpt</ColumnWidth>
+            </Style>
+           </Column>
+           <Column>
+            <Style>
+             <ColumnWidth>18996.0mpt</ColumnWidth>
+            </Style>
+           </Column>
+           <Column>
+            <Style>
+             <ColumnWidth>141041.0mpt</ColumnWidth>
+            </Style>
+           </Column>
+           <Column>
+            <Style>
+             <ColumnWidth>auto</ColumnWidth>
+            </Style>
+           </Column>
+          </Columns>
+          <Style parentName="Form">
+           <RowStyle>
+            <CellStyle>
+             <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+            </CellStyle>
+            <CellStyle name="Spacer">
+             <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+            </CellStyle>
+            <CellStyle name="LastCell">
+             <Padding top="0.05cm" right="0.3cm" bottom="0.05cm" left="0.05cm"></Padding>
+            </CellStyle>
+            <CellStyle name="IntroCell">
+             <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.05cm"></Padding>
+            </CellStyle>
+           </RowStyle>
+           <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+           <KeepTogether>true</KeepTogether>
+          </Style>
+          <Row>
+           <Cell>
+            <ColSpan><![CDATA[2]]></ColSpan>
+            <Style parentName="IntroCell"></Style>
+            <Container>
+             <Par>
+              <Span>
+               <Text></Text>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+           <Cell>
+            <Style parentName="Spacer"></Style>
+           </Cell>
+           <Cell>
+            <ColSpan><![CDATA[2]]></ColSpan>
+            <Style parentName="IntroCell"></Style>
+            <Container>
+             <Par>
+              <Span>
+               <Text>Místo a datum podpisu innogy</Text>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+          </Row>
+          <Row>
+           <Cell>
+            <ColSpan><![CDATA[2]]></ColSpan>
+            <Style parentName="Spacer"></Style>
+            <Container>
+             <Style parentName="InputArea">
+              <Margin top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Margin>
+              <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+              <Height>1.4cm</Height>
+             </Style>
+             <Par>
+              <Span>
+               <InlineSignature>
+                <Style>
+                 <FieldBorderColor>rgb(240,255,240)</FieldBorderColor>
+                 <Height>1.35cm</Height>
+                </Style>
+               </InlineSignature>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+           <Cell>
+            <Style parentName="LastCell">
+             <Padding top="0.05cm" right="0.3cm" bottom="0.05cm" left="0.0cm"></Padding>
+            </Style>
+            <Container>
+             <Style parentName="InputArea"></Style>
+            </Container>
+           </Cell>
+           <Cell>
+            <Style>
+             <Padding top="0.05cm" right="0.0cm" bottom="0.05cm" left="0.05cm"></Padding>
+            </Style>
+            <Container>
+             <Style parentName="InputArea"></Style>
+             <Par>
+              <Span>
+               <InlineField dataNode="$form.parameters.WHERE_SAL"></InlineField>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+           <Cell>
+            <Style>
+             <Padding top="0.05cm" right="0.15cm" bottom="0.05cm" left="0.0cm"></Padding>
+            </Style>
+            <Container>
+             <Style parentName="InputArea"></Style>
+             <Par>
+              <Span>
+               <InlineField dataNode="$form.parameters.DATE_SAL"></InlineField>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+          </Row>
+          <Row>
+           <Cell>
+            <ColSpan><![CDATA[5]]></ColSpan>
+            <Container>
+             <Par>
+              <Span>
+               <Text>  Datum a čas elektronického udělení souhlasu zákazníkem</Text>
+              </Span>
+             </Par>
+            </Container>
+           </Cell>
+          </Row>
+         </Table>
+        </Container>
+       </ContainerPart>
+      </ContainerPart>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style parentName="SectionTitle">
+        <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Container>
+    <StaticContainer>
+     <Style>
+      <RegionRef>Verze</RegionRef>
+     </Style>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>6.0pt</FontSize>
+       </Style>
+       <Text></Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>6.0pt</FontSize>
+       </Style>
+       <Text>verze 04</Text>
+      </Span>
+     </Par>
+    </StaticContainer>
+    <StaticContainer>
+     <Style>
+      <RegionRef>PatickaVlevoFormular</RegionRef>
+     </Style>
+     <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+    </StaticContainer>
+    <SectionPart resolvedUri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+     <DataDefinition>
+      <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+       <Description></Description>
+       <Output text-prefix="" text-suffix=""></Output>
+       <ResolvedParams>
+        <Param type="datanoderef"><![CDATA[$form]]></Param>
+       </ResolvedParams>
+      </DataNodeDef>
+     </DataDefinition>
+     <SectionPart>
+      <DataDefinition></DataDefinition>
+      <StaticContainer>
+       <Style>
+        <RegionRef>IdentOkpMark</RegionRef>
+       </Style>
+       <Par>
+        <Style>
+         <Align>center</Align>
+        </Style>
+        <Span>
+         <DynamicStyles>
+          <DynamicStyleRef></DynamicStyleRef>
+         </DynamicStyles>
+         <Style>
+          <FontSize>7.0pt</FontSize>
+         </Style>
+         <Data>$form.parameters.OKP_MARK</Data>
+        </Span>
+       </Par>
+      </StaticContainer>
+      <StaticContainer>
+       <Style>
+        <RegionRef>NewLc</RegionRef>
+       </Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>7.0pt</FontSize>
+         </Style>
+         <Data>$form.parameters.NEW_LC</Data>
+        </Span>
+       </Par>
+      </StaticContainer>
+      <StaticContainer>
+       <Style>
+        <RegionRef>KodRwe</RegionRef>
+       </Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>5.0pt</FontSize>
+         </Style>
+         <Text>kod_innogy </Text>
+         <Data>$form.parameters.KOD_RWE</Data>
+        </Span>
+       </Par>
+      </StaticContainer>
+      <StaticContainer>
+       <Style>
+        <RegionRef>TemplDesc</RegionRef>
+       </Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>5.0pt</FontSize>
+         </Style>
+         <Text>innogy formulář: </Text>
+         <Data>$form.parameters.TEMPL_CODE</Data>
+         <Text>_</Text>
+         <Data>$form.parameters.TEMPL_VER</Data>
+         <Data>$form.parameters.TEMPL_PDF</Data>
+        </Span>
+       </Par>
+      </StaticContainer>
+     </SectionPart>
+    </SectionPart>
+    <StaticContainer>
+     <Style>
+      <RegionRef>PatickaVpravoFormular</RegionRef>
+     </Style>
+     <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+    </StaticContainer>
+   </Section>
+  </DocumentPart>
+ </DocumentPart>
+</DocumentPart>

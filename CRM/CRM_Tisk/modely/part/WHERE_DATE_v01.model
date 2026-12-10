@@ -1,0 +1,257 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="CHECKBOX3" data-type="boolean">
+   <Description></Description>
+   <Input true-value="X" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>7.3cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column></Column>
+   <Column>
+    <Style>
+     <ColumnWidth>7.3cm</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Tabulka text8"></Style>
+  <Row>
+   <Cell>
+    <Style>
+     <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+    </Style>
+    <Container>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F gray background"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Místo a datum podpisu:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F gray background"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style parentName="Tabulka F gray background">
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F gray background"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F gray background"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Podpis</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </Cell>
+   <Cell></Cell>
+   <Cell>
+    <Style>
+     <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     <VerticalAlignment>last</VerticalAlignment>
+    </Style>
+    <Container>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana">
+       <VerticalPosition>first</VerticalPosition>
+      </Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F gray background"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Pokyny pro vyplnění: Políčka vyznačená </Text>
+           <InlineField>
+            <Style>
+             <Width>0.35cm</Width>
+            </Style>
+           </InlineField>
+           <Text> zakřížkujte, pokud má platit text za nimi uvedený. V příslušném odstavci vyberte vždy alespoň jednu volbu pokud je na výběr více možností.</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="Tabulka F hrana"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

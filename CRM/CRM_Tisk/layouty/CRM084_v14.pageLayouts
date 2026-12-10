@@ -1,0 +1,59 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\Logo.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="267590.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62646.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="0.63cm" anchorSide="same"></Top>
+   <Right distance="155906.0mpt" anchorSide="same"></Right>
+   <Bottom distance="790016.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="311811.0mpt" anchorSide="same"></Left>
+   <Top distance="233857.0mpt" anchorSide="same"></Top>
+   <Right distance="144567.0mpt" anchorSide="same"></Right>
+   <Bottom distance="596694.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="458929.0mpt" anchorSide="same"></Left>
+   <Top distance="233857.0mpt" anchorSide="same"></Top>
+   <Right distance="64346.0mpt" anchorSide="same"></Right>
+   <Bottom distance="596694.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVlevoFormular">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="110551.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVpravoFormular">
+   <Left distance="17.1cm" anchorSide="same"></Left>
+   <Top distance="27.85cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Adresa">
+   <Left distance="311811.0mpt" anchorSide="same"></Left>
+   <Top distance="158739.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="608032.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="28346.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="34016.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

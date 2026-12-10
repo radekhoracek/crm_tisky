@@ -1,0 +1,369 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="textAreaAdresa1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CORNAME + "\n" +
+$form.parameters.CORADDRESS1 +
+java.lang.System.lineSeparator() +
+$form.parameters.CORADDRESS2]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM_Individualni_heads.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/innogy-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text></Text>
+     <Data>$form.parameters.HEADER1</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+     <InlineField dataNode="$form.parameters_raw.HEADER2">
+      <Style parentName="ReadOnly">
+       <Multiline>true</Multiline>
+       <SuppressScrollbar>true</SuppressScrollbar>
+       <Height>1.2cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\section\ZakaznikObchodnikAdresaMatrixSpotreba.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <SectionPart>
+   <VisibleIf><![CDATA[['314'].includes(String($form.header.template.valueOf()))]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Container id="sf_BODY">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW25mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+   <Container id="sf_314">
+    <ContainerPart resolvedUri="modely\section\PlainEditableMultiline_v2.model">
+     <DataDefinition>
+      <ParamDef name="Value">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </ParamDef>
+      <DataNodeDef name="ValuePlain">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+return String(input)
+    .replace(/(?:<br\s*\/?>\s*)+/gi, function () {
+        return "\n";
+    })
+    .replace(/<[^>]+>/g, "")
+    .trim();
+
+}
+
+htmlToPlainText($form.parameters.BODY1.valueOf());]]></Script>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </DataNodeDef>
+      <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+       <Output text-prefix="" text-suffix=""></Output>
+       <ResolvedParams>
+        <Param type="datanoderef"><![CDATA[$form]]></Param>
+       </ResolvedParams>
+      </DataNodeDef>
+     </DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <SpanStyle>
+         <FontSize>8.0pt</FontSize>
+         <FontFamily>Arial</FontFamily>
+        </SpanStyle>
+       </Style>
+       <Span>
+        <InlineField dataNode="$ValuePlain">
+         <DynamicStyles>
+          <DynamicStyleRef name="AllowInput"></DynamicStyleRef>
+         </DynamicStyles>
+         <Style parentName="ReadOnly" fieldType="editfield">
+          <Margin top="0.0mpt" right="0.0cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+          <Multiline>true</Multiline>
+          <SuppressScrollbar>false</SuppressScrollbar>
+          <Height>1.5cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </Container>
+   <Container id="sf_BODY2">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW40mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </SectionPart>
+  <SectionPart>
+   <VisibleIf><![CDATA[['315'].includes(String($form.header.template.valueOf()))]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Container id="sf_BODY">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW25mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+   <Container id="sf_315">
+    <ContainerPart resolvedUri="modely\section\PlainEditableMultiline_v2.model">
+     <DataDefinition>
+      <ParamDef name="Value">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </ParamDef>
+      <DataNodeDef name="ValuePlain">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+return String(input)
+    .replace(/(?:<br\s*\/?>\s*)+/gi, function () {
+        return "\n";
+    })
+    .replace(/<[^>]+>/g, "")
+    .trim();
+
+}
+
+htmlToPlainText($form.parameters.BODY1.valueOf());]]></Script>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </DataNodeDef>
+      <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+       <Output text-prefix="" text-suffix=""></Output>
+       <ResolvedParams>
+        <Param type="datanoderef"><![CDATA[$form]]></Param>
+       </ResolvedParams>
+      </DataNodeDef>
+     </DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <SpanStyle>
+         <FontSize>8.0pt</FontSize>
+         <FontFamily>Arial</FontFamily>
+        </SpanStyle>
+       </Style>
+       <Span>
+        <InlineField dataNode="$ValuePlain">
+         <DynamicStyles>
+          <DynamicStyleRef name="AllowInput"></DynamicStyleRef>
+         </DynamicStyles>
+         <Style parentName="ReadOnly" fieldType="editfield">
+          <Multiline>true</Multiline>
+          <SuppressScrollbar>false</SuppressScrollbar>
+          <Height>1.5cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </Container>
+   <Container id="sf_BODY2">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW40mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </SectionPart>
+  <SectionPart>
+   <VisibleIf><![CDATA[['316'].includes(String($form.header.template.valueOf()))]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Container id="sf_BODY">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW25mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+   <Container id="sf_316">
+    <ContainerPart resolvedUri="modely\section\PlainEditableMultiline_v2.model">
+     <DataDefinition>
+      <ParamDef name="Value">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </ParamDef>
+      <DataNodeDef name="ValuePlain">
+       <Description></Description>
+       <Input text-prefix="" text-suffix=""></Input>
+       <Output text-prefix="" text-suffix=""></Output>
+       <Subtype></Subtype>
+       <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+return String(input)
+    .replace(/(?:<br\s*\/?>\s*)+/gi, function () {
+        return "\n";
+    })
+    .replace(/<[^>]+>/g, "")
+    .trim();
+
+}
+
+htmlToPlainText($form.parameters.BODY1.valueOf());]]></Script>
+       <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+        <Values></Values>
+       </Validation>
+      </DataNodeDef>
+      <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+       <Output text-prefix="" text-suffix=""></Output>
+       <ResolvedParams>
+        <Param type="datanoderef"><![CDATA[$form]]></Param>
+       </ResolvedParams>
+      </DataNodeDef>
+     </DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <SpanStyle>
+         <FontSize>8.0pt</FontSize>
+         <FontFamily>Arial</FontFamily>
+        </SpanStyle>
+       </Style>
+       <Span>
+        <InlineField dataNode="$ValuePlain">
+         <DynamicStyles>
+          <DynamicStyleRef name="AllowInput"></DynamicStyleRef>
+         </DynamicStyles>
+         <Style parentName="ReadOnly" fieldType="editfield">
+          <Multiline>true</Multiline>
+          <SuppressScrollbar>false</SuppressScrollbar>
+          <Height>1.5cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </Container>
+   <Container id="sf_BODY2">
+    <ContainerPartRef uri="\\CRM_Tisk\modely\DynamicContext\DynamicContent8pxW40mm.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </SectionPart>
+  <Container>
+   <Par id="podpis">
+    <Span>
+     <InlineImage uri="mtx:grafika/podpisy/kincl/podpis_Kincl-Pechman_funkce.png">
+      <Style>
+       <Height>2.8cm</Height>
+       <Stretch>keep_aspect_ratio</Stretch>
+      </Style>
+     </InlineImage>
+    </Span>
+   </Par>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

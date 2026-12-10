@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataModel>
+   <Node multiple="false" name="attachments">
+      <Settings>
+         <Script>load("//CRM/skripty/emailAttachments.js");
+try {
+	mapBase64Data($current, $binary_data);
+} catch(e) {
+	throw "APIGW-RC=-1 " + e.toString();
+}
+</Script>
+      </Settings>
+      <Node multiple="true"
+            name="offlineAttachment"
+            ref="\\CRM\data\offlineAttachment.datamodel">
+         <Settings>
+            <Script/>
+         </Settings>
+      </Node>
+      <Node multiple="true"
+            name="personalizedAttachment"
+            ref="\\CRM\data\personalizedAttachment.datamodel">
+         <Settings>
+            <Script/>
+         </Settings>
+      </Node>
+      <Node multiple="false"
+            name="CRM139"
+            ref="\\CRM\data\form.datamodel">
+         <Settings>
+            <Script/>
+         </Settings>
+      </Node>
+   </Node>
+   <Node data-type="TEXT"
+         hierarchical="FLAT"
+         multiple="true"
+         name="binary_data"
+         searchable="false">
+      <Settings>
+         <Validation allow-empty-value="true"
+                     dialog-field=""
+                     label=""
+                     operator="ANY"
+                     validation-type="ANY_VALUE">
+            <Values/>
+         </Validation>
+         <Script/>
+      </Settings>
+   </Node>
+</DataModel>

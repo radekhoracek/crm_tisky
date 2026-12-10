@@ -1,0 +1,48 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Par>
+  <Span>
+   <Text>vážíme si toho, že můžeme být Vaším dodavatelem energií právě my. Chceme Vám dát vědět, že se blíží termín prodloužení Vaší smlouvy a s předstihem Vám </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>posíláme souhrn všech důležitých informací pro další období.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Nemusíte nic dělat, Vaše smlouva platí, prodloužení nastane automaticky. Zálohy prosím hraďte i nadále tak, jak jste zvyklí. </Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Data>$form.parameters.COMMODITY_DESCRIPTION_XVI</Data>
+   <Text>. Vaše smlouva nadále zůstává na cenových podmínkách produktu </Text>
+   <Data>$form.parameters.COMMODITY_DESCRIPTION_IX</Data>
+   <Text> Standard. </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>V souvislosti s automatickým prodloužením Vaší smlouvy se výše ceny nemění.</Text>
+  </Span>
+  <Span>
+   <Text> Jen pro připomenutí Vám zasíláme ceník platný ke dni </Text>
+   <Data>$form.parameters.CONTRACT_START</Data>
+   <Text>.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>Ujišťujeme Vás, že pro Vaši spokojenost děláme maximum.</Text>
+  </Span>
+ </Par>
+</ContainerPart>

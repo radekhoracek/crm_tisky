@@ -1,0 +1,2298 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="WHERE_AND_DATE">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.WHERE + ", " + $form.parameters.DATE]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <First parentRef="layouty\CRM108.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </First>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <DynamicStyles>
+     <DynamicStyleRef></DynamicStyleRef>
+    </DynamicStyles>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>14.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>OPIS SMLUVNÍCH ÚDAJŮ</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\FormularObchodnik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Kody.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Container id="Zakaznik">
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>ZÁKAZNÍK </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+       <FontStyle></FontStyle>
+      </Style>
+      <Text>(ztotožněn dle občanského průkazu/obchodního rejstříku)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>58335.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>131250.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>65250.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>71250.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>93000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Kategorie</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField description="" dataNode="$form.parameters.CB_CUSTCAT_H">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Domácnost</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore"></Style>
+          <InlineField dataNode="$form.parameters.CB_CUSTCAT_B">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Podnikatel</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Číslo Zákazníka</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTNUMB"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Číslo obj. Zákazníka:*)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.ORDER_NUM"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>110085.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení / Firma:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTNAME"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>82335.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>63000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>57750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Datum narození / IČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTBDATEIC"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Zapsán v OR:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTREGISTER"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>33000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>268500.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Zastoupen:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_PROXY1">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>statut. orgán</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore"></Style>
+          <InlineField dataNode="$form.parameters.CB_PROXY3">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>plná moc</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore"></Style>
+          <InlineField dataNode="$form.parameters.CB_PROXY2">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>ze zákona</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>186750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>43165.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Telefon:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>*)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTTEL1"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+          </Style>
+          <Text>E-mail: </Text>
+         </Span>
+         <Span>
+          <Style>
+           <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0cm"></Margin>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>1)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTEMAIL">
+           <Style parentName="FormField"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>127039.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>104508.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle></FontStyle>
+          </Style>
+          <Text>Typ elektronické komunikace:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_SZK_INNO">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> innosvět</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Style>
+        <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_SZK_EMAIL">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> e-mail</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="LabelSpaceLeft"></Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Adresa_pro_dorucovani">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>138585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>123000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>99750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style>
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+      <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Style parentName="SectionTitleIndented"></Style>
+         <Span>
+          <Text>Adresa pro doručování</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <VerticalAlignment>center</VerticalAlignment>
+       </Style>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="FormText"></Style>
+          <InlineField dataNode="$form.parameters.CB_COR_CUST">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>stejná jako adresa zákazníka</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <VerticalAlignment>center</VerticalAlignment>
+       </Style>
+       <Container>
+        <Par>
+         <Style>
+          <LeftIndent>0.75cm</LeftIndent>
+         </Style>
+         <Span>
+          <Style parentName="FormText"></Style>
+          <InlineField dataNode="$form.parameters.CB_COR_OTHER">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text></Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>jiná:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <VerticalAlignment>center</VerticalAlignment>
+       </Style>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="FormText"></Style>
+          <InlineField dataNode="$form.parameters.CB_COR_ODPK">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text></Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>odlišný příjemce korespondence</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>125085.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení / Firma:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CORNAME"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CORADDRESSALL"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>54659.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Telefon:*)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CORTEL"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.5cm"></Margin>
+         </Style>
+         <Span>
+          <Text>E-mail:*)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.COREMAIL"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Platebni_podminky">
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>Platební podmínky</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>5.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Zálohy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_BBP_SIPO">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> SIPO</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="LabelSpaceLeft"></Style>
+          <Text>Spojovací číslo SIPO: </Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.SIPO"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.2cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.9cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_BBP_COLL">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> přímé inkaso</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Style>
+        <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_BBP_PAYM_ORD">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> příkaz k úhradě</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="LabelSpaceLeft"></Style>
+          <Text>Číslo účtu:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.BANKACCOUNT">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Style>
+          <Align>center</Align>
+         </Style>
+         <Span>
+          <Text>/</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.BANKCODE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>1.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.7cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Faktury:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Přeplatek:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_INV_DEP">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> převod do záloh</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.2cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.9cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_INV_ACCOUNT">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> převod na účet</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Style>
+        <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_INV_B">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> složenka "B"</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="LabelSpaceLeft"></Style>
+          <Text>Číslo účtu:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.OUTACCNO">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Style>
+          <Align>center</Align>
+         </Style>
+         <Span>
+          <Text>/</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.OUTACCBANK"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>1.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.7cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.2cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.9cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>1.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Nedoplatek:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_INV_COLL">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> přímé inkaso</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Style>
+        <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> </Text>
+          <InlineField dataNode="$form.parameters.CB_INV_A">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+          <Text> příkaz k úhradě</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Style parentName="LabelSpaceLeft"></Style>
+          <Text>Číslo účtu:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.INCACCNO">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Style>
+          <Align>center</Align>
+         </Style>
+         <Span>
+          <Text>/</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField description="" dataNode="$form.parameters.INCACCBANK"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>0.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>33911.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined">
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Číslo účtu innogy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField description="" dataNode="$form.parameters.BANKNUMBER_SALES"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Style>
+          <Align>center</Align>
+         </Style>
+         <Span>
+          <Text>/</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.BANKCODE_SALES"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <ColSpan><![CDATA[1]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Pro platby bankovním převodem si vyberte kód banky 0100, 0300 nebo 0800. </Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Smluvni_a_technicke_podminky">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="SectionTitleIndented"></Style>
+     <Span>
+      <Text>SMLUVNÍ A TECHNICKÉ PODMÍNKY</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>42585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>102750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Produkt:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PRODGROUP"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell></Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Odberne_misto">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="SectionTitleIndented"></Style>
+     <Span>
+      <Text>Odběrné místo Zákazníka</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>35000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>165835.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>86250.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>26496.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>58359.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>25751.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>55249.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>EAN:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMEAN"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Plánovaná spotřeba:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>VT:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.EYCH">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>/NT:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.EYCL">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>MWh/rok</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>1.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMADDRESS"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.8cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>5.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>144800.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>63972.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Způsob připojení:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_PREM_PH1">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>1fázové   </Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore"></Style>
+          <InlineField description="" dataNode="$form.parameters.CB_PREM_PH3">
+           <Style parentName="CheckboxMediumCentered"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>3fázové</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Hodnota jističe před elektroměrem:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CIRBRAKER">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>A</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.8cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>5.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Distribuční sazba:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.DISTRIBUTION_RATE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Typ měření:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_CONTI_TYPE">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>průběhové</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <InlineField description="" dataNode="$form.parameters.CB_NO_CONTI_TYPE">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text> neprůběhové</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>4.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Vaše upřesnění místa odběru:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>1)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMSPECIFY"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>254835.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>90247.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCombined"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Požadovaný termín zahájení dodávky - účinnost Smlouvy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CONTRVALIDFROM"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Container>
+     <Style>
+      <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+     </Style>
+     <Par>
+      <Style>
+       <SpanStyle>
+        <FontSize>6.0pt</FontSize>
+       </SpanStyle>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>superscript</FontStyle>
+       </Style>
+       <Text>1) </Text>
+      </Span>
+      <Span>
+       <Text>Nepovinné</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Container>
+   <Container id="ProhlaseniZakaznika">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+     <SpaceBefore resolution="combine">0.21cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.PRICELISTTEXT1]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Zvlastni_ujednani">
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>Zvláštní ujednání </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+       <FontStyle></FontStyle>
+      </Style>
+      <Text>(Zákazník dále sjednává a prohlašuje, že se seznámil s podmínkami služby / služeb)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns></Columns>
+     <Style parentName="Form"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.COMPLGOODSI">
+           <Style>
+            <Multiline>true</Multiline>
+            <Height>1.0cm</Height>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="NEKOMODITA_OTHER">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>495348.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.0cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+       </CellStyle>
+      </RowStyle>
+      <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.0mpt"></Padding>
+     </Style>
+     <Row>
+      <Cell>
+       <ColSpan><![CDATA[2]]></ColSpan>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Místo a datum:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <InlineField dataNode="$WHERE_AND_DATE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Container>
+    <Style>
+     <VerticalPosition>center</VerticalPosition>
+    </Style>
+    <Par>
+     <Style parentName="Paticka"></Style>
+     <Span>
+      <Text>Jsme tu pro Vás: </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>800 11 33 55</Text>
+     </Span>
+     <Span>
+      <Text> • </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>www.innogy.cz</Text>
+     </Span>
+     <Span>
+      <Text> • hustá síť poboček</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,192 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom" activeTestCase="testcase">
+ <TestCase name="testcase" includeInRegressionTool="false">
+  <Root base="CRM_Kampane">
+   <RootPartInstance partIndex="0" documentName=";">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="oms">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="sms" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="email" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="medium_type" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="parameters">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="SOURCE">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="PROCESS">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="SMS_FROM">
+         <Value><![CDATA[string:420736370202]]></Value>
+        </DataNode>
+        <DataNode name="SUBJECT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CCM_ID" alreadyComputed="true"></DataNode>
+        <DataNode name="SEND_AFTER">
+         <Value><![CDATA[date:May 6, 2024, 3:20:51 PM]]></Value>
+        </DataNode>
+        <DataNode name="PRIORITY">
+         <Value><![CDATA[number:10]]></Value>
+        </DataNode>
+        <DataNode name="STATUS_REPORT">
+         <Value><![CDATA[number:0]]></Value>
+        </DataNode>
+        <DataNode name="SPOOL_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CAMPAIGN_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="useGsm0338" valueChanged="fromDataSource">
+       <Value><![CDATA[bool:true]]></Value>
+      </DataNode>
+      <DataNode name="sender">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="phone" valueChanged="fromDataSource">
+        <Value><![CDATA[string:420736370202]]></Value>
+       </DataNode>
+       <DataNode name="name" valueChanged="fromDataSource">
+        <Value><![CDATA[string:innogy Energie, s.r.o.]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="general_header">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="source" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="process" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="priority" valueChanged="fromDataSource">
+        <Value><![CDATA[number:10]]></Value>
+       </DataNode>
+       <DataNode name="subject" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="status_report" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="spool_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="campaign_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="system">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="testOnly" valueChanged="fromDataSource">
+        <Value><![CDATA[bool:false]]></Value>
+       </DataNode>
+       <DataNode name="isProd" valueChanged="fromDataSource">
+        <Value><![CDATA[bool:true]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="State" valueChanged="fromDataSource">
+       <Value><![CDATA[string:Created]]></Value>
+      </DataNode>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+      <DataNode name="Editor">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="DefaultDocumentName" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="DefaultDocumentDescription" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="DocumentLanguage" valueChanged="fromDataSource">
+       <Value><![CDATA[string:]]></Value>
+      </DataNode>
+      <DataNode name="InitialDataBinding" valueChanged="fromDataSource">
+       <Value><![CDATA[string:\library\CRM_Kampane\modely\IdentifikaceFormulare.model.template]]></Value>
+      </DataNode>
+      <DataNode name="email">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="header">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="footer">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="main">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="width" valueChanged="fromDataSource">
+         <Value><![CDATA[number:680]]></Value>
+        </DataNode>
+        <DataNode name="widthLeftPerc" valueChanged="fromDataSource">
+         <Value><![CDATA[number:75]]></Value>
+        </DataNode>
+        <DataNode name="widthPadding" valueChanged="fromDataSource">
+         <Value><![CDATA[number:20]]></Value>
+        </DataNode>
+        <DataNode name="design_theme_color" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </DataNode>
+    </Data>
+    <SectionPartInstance partIndex="0">
+     <Data>
+      <DataNode name="form">
+       <DataNode name="header">
+        <DataNode name="template_path">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="doc_id_barcode">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="parameters">
+        <DataNode name="texty">
+         <DataNode name="body">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </Data>
+     <SectionPartInstance partIndex="0"></SectionPartInstance>
+    </SectionPartInstance>
+   </RootPartInstance>
+  </Root>
+ </TestCase>
+</TestCases>

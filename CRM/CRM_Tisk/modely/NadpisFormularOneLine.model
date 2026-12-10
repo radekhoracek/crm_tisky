@@ -1,0 +1,82 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="nadpisText1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="nadpisText2">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="nadpisText3">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="line1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container>
+  <DynamicStyles>
+   <DynamicStyleRef></DynamicStyleRef>
+  </DynamicStyles>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>14.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Data>$nadpisText1</Data>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>9.9pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text> </Text>
+    <Data>$nadpisText2</Data>
+   </Span>
+  </Par>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$nadpisText3.notEmpty()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>9.9pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Data>$nadpisText3</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </ContainerPart>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <Data>$line1</Data>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

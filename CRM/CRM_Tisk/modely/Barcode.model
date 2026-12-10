@@ -1,0 +1,13 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Barcode</RegionRef>
+  </Style>
+  <ContainerPartRef uri="modely\BarcodeContent.model">
+   <Param name="form">$form</Param>
+  </ContainerPartRef>
+ </StaticContainer>
+</SectionPart>

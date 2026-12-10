@@ -1,0 +1,10 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\Logo.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Adresa">
+  <Left distance="317479.0mpt" anchorSide="same"></Left>
+  <Top distance="119054.0mpt" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="647717.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

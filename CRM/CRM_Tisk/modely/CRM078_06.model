@@ -1,0 +1,533 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM078_v01.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>PŘIHLÁŠKA </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>k innogy Pojištění domácnosti</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>TextBlok</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>dle pojistné smlouvy </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>HORWE 1/2016</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>, uzavřené dne 31.5.2016 (dále jen "Pojistná smlouva"), ve znění Dodatku č. 1 a 2 mezi </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>BNP Paribas Cardif Pojišťovna, a.s.</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>, se sídlem Boudníkova 2506/1, 180 00 Praha 8, IČO: 25080954, DIČ: CZ25080954, zapsanou v obchodním rejstříku vedeném Městským soudem v Praze, oddíl B, vložka č. 4327 (dále jen "Pojistitel"),</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text> jako Pojistitelem</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>, a (dále jen "Pojistník"),</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text> jako Pojistníkem</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>.</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Text>dle pojistné smlouvy HORWE 1/2016, uzavřené dne 31.5.2016 (dále jen "Pojistná smlouva"), ve znění Dodatku č. 1 a 2 mezi BNP Paribas Cardif Pojišťovna, a.s., se sídlem Boudníkova 2506/1, 180 00 Praha 8, IČO: 25080954, DIČ: CZ25080954, zapsanou v obchodním rejstříku vedeném Městským soudem v Praze, oddíl B, vložka č. 4327 (dále jen "Pojistitel"), jako Pojistitelem, a (dále jen "Pojistník"), jako Pojistníkem.</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Numbering id="1">
+    <Style parentName="OdrážkyPomlčka">
+     <Levels>
+      <Level number="1" firstLineIndent="-0.4cm" indent="0.6cm">
+       <Symbol>bullet</Symbol>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+      <Level number="2" firstLineIndent="-0.6cm" indent="1.2cm">
+       <Text pattern="—"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+      <Level number="3" firstLineIndent="-0.6cm" indent="1.5cm">
+       <Text pattern="—"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+     </Levels>
+    </Style>
+   </Numbering>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Zájemce o pojištění (dále též "pojištěný")</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CUST_v06.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Adresa pro doručování</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\COR_v03.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Adresa místa pojištění</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CBTYPENEM_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>*V případě, že nebude uvedeno místo, kde se nachází pojištěná domácnost, má se za to, že se jedná o byt</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>italics</FontStyle>
+     </Style>
+     <Text>Pojištění se vztahuje na zákazníka pojistníka, který s ním uzavřel smlouvu o sdružených službách dodávky plynu a/nebo elektřiny (dále jen „Smlouva o dodávce“), a dále příbuzného pojištěného nebo jeho osobou blízkou, která se zákazníkem pojistníka bydlí v místě pojištění a podílí se na chodu společné domácnosti (např. děti, manžel/ka, druh/družka, rodiče apod.).</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CBTYPEPOJ_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Kompletní přehled pojistných nebezpečí, rozsahu krytí a limitů pojistného plnění je v Pojistné smlouvě.</Text>
+    </Span>
+   </Par>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>50000.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>102312.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form"></Style>
+    <Row>
+     <Cell>
+      <ColSpan><![CDATA[2]]></ColSpan>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Datum počátku pojištění</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Podpisem této přihlášky vyjadřuji souhlas s innogy Pojištění domácnosti ve zvolené variantě, které poskytuje BNP Paribas Cardif Pojišťovna, a.s., se sídlem Boudníkova 2506/1, 180 00 Praha 8, IČO 25080954, zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl B, vložka č. 4327, dle Pojistné smlouvy č. </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>HORWE 1/2016</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text> (dále jen „Pojistná smlouva“).</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Jsem si vědom, že pojištění nelze sjednat odděleně od Smlouvy o dodávce, ale sjednání pojištění není povinné a Smlouvu o dodávce lze uzavřít i bez něj.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Beru na vědomí, že Pojistná smlouva je uzavřena mezi BNP Paribas Cardif Pojišťovnou, a.s. jako pojistitelem a innogy Energie s.r.o., se sídlem Limuzská 3135/12, 100 00 Praha 10, IČO: 49903209, DIČ: CZ49903209, zapsanou v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka č. 220583 jako pojistníkem.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Byl jsem seznámen s tím, že přistoupením k pojištění se stávám pojištěným, nikoli pojistníkem, a že tedy nemůžu disponovat s Pojistnou smlouvou (např. ji ukončit nebo měnit); informaci o skutečnosti, která se týká změny nebo zániku pojištění, mi oznámí pojistník.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Pokud se budu domáhat svého práva na plnění z pojištění u soudu nebo jiného orgánu s obdobnou působností, poskytne mi pojistník potřebnou součinnost, abych mohl svůj nárok řádně uplatňovat. Pokud nebude pojistník řádně platit pojistné, nahradí mi veškerou případnou škodu tím způsobenou.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Dále prohlašuji, že:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>jsem zákazníkem Pojistníka, se kterým jsem platně uzavřel Smlouvu o dodávce;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>jsem před sjednáním pojištění poskytl pojistníkovi informace týkající se mých požadavků, cílů a potřeb, získal jsem dostatek informací, abych se mohl rozhodnout, zda a v jaké variantě k pojištění přistoupím a pojištění odpovídá mým požadavkům, cílům a potřebám;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>obdržel jsem v mnou zvolené formě všechny povinné informace týkající se pojištění a byly mi poskytnuty přesným, jasným a srozumitelným způsobem;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>převzal jsem Pojistnou smlouvu, Informační dokument o pojištění (IPID) a Záznam z jednání (v případě osobního jednání nebo jednání vedeného po telefonu), měl jsem možnost si je prostudovat, seznámil jsem se s nimi, rozumím jim a souhlasím s nimi;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>místo pojištění uvedené v této přihlášce je trvale obydlené;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>seznámím všechny další osoby, na které se pojištění vztahuje, s podmínkami pojištění;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>jsem se seznámil s informacemi o zpracování osobních údajů. Podrobné informace o zpracování osobních údajů, včetně poučení subjektu údajů o jeho právech, jsou uvedeny v Informaci o zpracování osobních údajů, která je zveřejněna na webové stránce innogy (https:// www.innogy.cz/sluzby/ochranaosobnich-udaju/) a na Ochrana osobních údajů (cardif.cz v sekci Osobní údaje), kde je vždy aktuálně platná verze, nebo na žádost v tištěné podobě na kontaktním místě innogy.
+</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Beru na</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>9.0pt</FontSize>
+     </Style>
+     <Text> </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>vědomí, že:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>vznik pojištění je podmíněn souhlasem pojistitele. Pojistitel souhlas udělí, pokud se místo pojištění nachází jinde než ve třetí nebo čtvrté povodňové zóně a pojištěný není uveden v interním seznamu osob, na které se vztahují mezinárodní sankce; informaci o souhlasu nebo nesouhlasu pojistitele obdržím prostřednictvím pojistníka;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>počátek pojištění nemůže nastat dříve než účinnost Smlouvy o dodávce. V případě, že Smlouva o dodávce není účinná k datu počátku pojištění uvedenému v této přihlášce, Pojistník datum počátku pojištění posune na 15. den kalendářního měsíce následujícího po kalendářním měsíci, ve kterém Smlouva o dodávce nabude účinnosti, současně za podmínky, že k nabytí účinnosti Smlouvy o dodávce došlo nejpozději 7 dní přede nově stanoveným dnem počátku pojištění (jinak je počátek pojištění posunut na 15. dne následujícího kalendářního měsíce); Pokud počátek pojištění nenastane do 10 měsíců od data doručení souhlasu pojistitelé s pojištěním, pojištění zaniká; </Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>úhrada za pojištění mi bude účtována pojistníkem měsíčně spolu se zálohou za služby poskytované na základě Smlouvy o dodávce;</Text>
+    </Span>
+   </Par>
+   <Par>
+    <NumberingRef numberingId="1" level="1"></NumberingRef>
+    <Span>
+     <Text>mám právo odstoupit od pojištění bez udání důvodu ve lhůtě 14 dnů od data počátku pojištění. Pro dodržení uvedené lhůty postačuje odeslat odstoupení od smlouvy před jejím uplynutím. Odstoupení se podává v písemné formě na adresu zmocněnce pojistníka, kterým je innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava – Moravská Ostrava. Včasným odstoupením od pojištění se pojištění od počátku zrušuje a pojistníkovi vzniká povinnost vrátit pojištěnému úhradu za pojištění, kterou již případně obdržel. </Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>italics</FontStyle>
+     </Style>
+     <Text>Pojištění se sjednává na pojistnou dobu 12 měsíců od počátku pojištění s opakovaným automatickým prodloužením o stejnou dobu. Pokud pojištěný nejpozději 6 týdnů před uplynutím pojistné doby sdělí pojistníkovi, že nemá zájem na prodloužení a dalším trvání pojištění, pojištění zanikne. Pojištění zaniká také z dalších důvodů uvedených v Pojistné smlouvě.</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\FormularPodpisy_v3_2026.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

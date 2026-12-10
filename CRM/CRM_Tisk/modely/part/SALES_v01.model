@@ -1,0 +1,21 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="FormMini"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Data>$form.parameters.SALESALL</Data>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

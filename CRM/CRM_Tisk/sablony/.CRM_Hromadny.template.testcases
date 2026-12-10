@@ -1,0 +1,1190 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom">
+ <TestCase name="CRM001_v19" includeInRegressionTool="false" isDefault="false">
+  <Root base="Campaign">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v19" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM001_v19_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v19" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Kampane">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM003_v19" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM003_v19_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v19_plus_022_v06" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Kampane">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v19_plus_022_v06" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM_001_v19_plus_022_v06.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM008_v19" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM008_v19_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM038_v13" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM038_v13">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM038_v13_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM046_v07" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM046_v07">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM046_v07_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v41_C18" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM045_v41_C18">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v41_C18_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v43_C95" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM045_v43_C95">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v43_C95_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v49_C08" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName=";">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v49_C08_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v52_C10" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM045_v52_C10">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v52_C10_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v53_C67" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM045_v53_C67">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v53_C67_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v54_C78" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM045_v54_C78" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v54_C78_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v55_C28" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v55_C28_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v56_C53" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM045_v56_C53_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM002_v03_CAD_ZSJ" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM002_v03_CAD_ZSJ">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM002_v03_CAD_ZSJ_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM002_v03_CAY_ZSJ" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM002_v03_CAY_ZSJ_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM002_v03_COV_OBM" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM002_v03_COV_OBM_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM048_v04_CAP_ACP" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM048_v04_CAP_ACP">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM048_v04_CAP_ACP_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v14" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM009_v14" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM009_v14_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM021_v04" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM021_v04" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM021_v04_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM022_v06" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM022_v06">
+    <Data>
+     <DataNode name="campaign">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="Customer">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="form">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="parameters">
+         <Value><![CDATA[string:]]></Value>
+         <DataNode name="CORADDRESS2" valueChanged="manually">
+          <Value><![CDATA[string:709 00 Mariánské Hory a Hulváky - Mariánské Hory 1234567890]]></Value>
+         </DataNode>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </DataNode>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\\CRM022_v06_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v14_months_hrom" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v14_months_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="LC-20240815" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="LC-20240815">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\LC-20240815-084833-748-CRT-77-DT-KADEL_05-00001-Test_kadela-001_CP.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v20" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM003_v20" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v20_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM046_v08" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM046_v08">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM046_v08_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM082_v11" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM082_v11">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM082_v11_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM084_v14" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM084_v14">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM084_v14_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM090_v06" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM090_v06" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM090_v06_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM101_v07" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM101_v07">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM101_v07_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v23" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName=";" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v23_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v21" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v21_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM008_v20" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM008_v20" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM008_v20_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v18" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v18_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v17" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM009_v17" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v17_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM082_v12" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM082_v12">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM082_v12_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="BUG_8198" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="BUG_8198" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM_BUG_8497.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v19_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v19_campaign" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v19_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v23_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v23_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v19_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v19_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v20_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v20_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v21_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v21_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM008_v19_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM008_v19_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM008_v20_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM008_v20_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v14_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v14_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v17_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v17_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v18_campaign" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM009_v18_campaign">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v18_hrom_campaign.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="Compare" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="Compare">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\DM-20241206-093939-360-CRT-82-C-00036465-00001-TEST_2410_DM_LC_ZP_FIX_Kadel_04_CP.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v24_hrom" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM001_v24_hrom">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v24_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v19_hrom_att_test" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v19_hrom_att_test" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v19_hrom_att_test.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM045_v72_C67" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM045_v72_C67">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM045_v72_C67_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="adresa1" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="adresa1">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\24efb7d8-74df-47f0-b907-de0f3707e58e.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="adresa2" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName=";">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\b6ad4b7c-13f6-4794-8341-d57e2556dc87.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="adresa3" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="adresa3">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\c7c8d867-f6ab-43b0-bd2b-92729e7e0b73.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v25_hrom" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v25_hrom" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v25_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM003_v22_hrom" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM003_v22_hrom">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM003_v22_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM009_v19" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM009_v19" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM009_v19_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM008_v21" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM008_v21">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM008_v21_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM046_v09" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="CRM046_v09">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM046_v09_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM038_v15" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM038_v15" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM038_v15_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="DM-20250812-083449-478-CRT-56-C-00040934-00001-040000000140-TEST_2508_DM_LC_EE_St24_dodatek_PP" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="DM-20250812-083449-478-CRT-56-C-00040934-00001-040000000140-TEST_2508_DM_LC_EE_St24_dodatek_PP">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\kolekce\DM-20250812-083449-478-CRT-56-C-00040934-00001-040000000140-TEST_2508_DM_LC_EE_St24_dodatek_PP.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="DM-20250812-083723-558-CRT-16-C-00040933-00001-040000000141-TEST_2508_DM_LC_ZP_Ben+_dodatek_PP" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="DM-20250812-083723-558-CRT-16-C-00040933-00001-040000000141-TEST_2508_DM_LC_ZP_Ben+_dodatek_PP">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\kolekce\DM-20250812-083723-558-CRT-16-C-00040933-00001-040000000141-TEST_2508_DM_LC_ZP_Ben+_dodatek_PP.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM001_v26_hrom_ATT5" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM001_v26_hrom_ATT5" systemEnvPropertiesHash="a2f1f9b734e524760e9d044b040b89d7b12dc821">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM001_v26_hrom_ATT5.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM021_v06" includeInRegressionTool="true" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM021_v06" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM021_v06_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM102_v05_F0B" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM102_v05_F0B" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM102_v05_F0B_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM106_v07" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM106_v07" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM106_v07_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM118_v04" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM118_v04" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM118_v04_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM048_v05_CAP_ACP" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM048_v05_CAP_ACP" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM048_v05_CAP_ACP_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM108_v09" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName="CRM108_v09" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM108_v09_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="CRM109_v07" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName=";" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\CRM_Tisk\testdata\CRM109_v07_hrom.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+</TestCases>

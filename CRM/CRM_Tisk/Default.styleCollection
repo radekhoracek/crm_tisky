@@ -1,0 +1,553 @@
+<StyleCollection xmlns="urn:kwsoft:mtext:tonic:dom">
+ <AttachmentSectionStyle></AttachmentSectionStyle>
+ <NumberingStyle name="OdrážkyPomlčka">
+  <ParStyle>
+   <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+  </ParStyle>
+  <Levels>
+   <Level number="1" firstLineIndent="-0.6cm" indent="0.9cm">
+    <Text pattern="—"></Text>
+    <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+   </Level>
+   <Level number="2" firstLineIndent="-0.6cm" indent="1.2cm">
+    <Text pattern="—"></Text>
+    <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+   </Level>
+   <Level number="3" firstLineIndent="-0.6cm" indent="1.5cm">
+    <Text pattern="—"></Text>
+    <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+   </Level>
+  </Levels>
+ </NumberingStyle>
+ <ParStyle name="OdsazeniZa" parentName="Standard">
+  <SpaceAfter resolution="combine">0.42cm</SpaceAfter>
+ </ParStyle>
+ <SpanStyle name="Text8">
+  <FontSize>8.0pt</FontSize>
+ </SpanStyle>
+ <SpanStyle name="Text9">
+  <FontSize>9.0pt</FontSize>
+ </SpanStyle>
+ <ParStyle name="Odstavec bezOdsazeniZa">
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </ParStyle>
+ <ParStyle name="OdstavecMinimalizm">
+  <LineSpacing type="fixed" value="0.3cm"></LineSpacing>
+ </ParStyle>
+ <ParStyle name="Odstavec text8">
+  <SpanStyle parentName="Text8"></SpanStyle>
+ </ParStyle>
+ <RowStyle name="Radek background gray">
+  <BackgroundColor>const(gray)</BackgroundColor>
+ </RowStyle>
+ <TableStyle name="StripesNegative">
+  <RowStyle index="odd">
+   <BackgroundColor>rgb(237,237,237)</BackgroundColor>
+  </RowStyle>
+ </TableStyle>
+ <ParStyle name="Paticka">
+  <SpanStyle>
+   <FontSize>8.3pt</FontSize>
+  </SpanStyle>
+ </ParStyle>
+ <ParStyle name="NadpisOdsazeniZa" parentName="OdsazeniZa">
+  <SpanStyle>
+   <FontStyle>bold</FontStyle>
+  </SpanStyle>
+  <KeepWithNext>true</KeepWithNext>
+ </ParStyle>
+ <ContainerStyle name="LetterNotes">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>8.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+  </ParStyle>
+ </ContainerStyle>
+ <SpanStyle name="FormText">
+  <FontSize>8.0pt</FontSize>
+  <FontFamily>Arial</FontFamily>
+ </SpanStyle>
+ <SpanStyle name="FormTextBigger">
+  <FontSize>8.0pt</FontSize>
+  <FontFamily>Arial</FontFamily>
+ </SpanStyle>
+ <TableStyle name="FormMini" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.07cm" right="0.1cm" bottom="0.07cm" left="0.1cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+  <Padding top="0.0cm" right="0.1cm" bottom="0.0cm" left="0.1cm"></Padding>
+ </TableStyle>
+ <TableStyle name="Tabulka text9">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle parentName="Odstavec bezOdsazeniZa">
+      <SpanStyle parentName="Text9"></SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.1cm" right="0.15cm" bottom="0.1cm" left="0.15cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <TableStyle name="Form">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle parentName="FormText"></SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.05cm"></Padding>
+    <Border></Border>
+   </CellStyle>
+  </RowStyle>
+  <BackgroundColor>rgb(212,210,210)</BackgroundColor>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </TableStyle>
+ <TableStyle name="FormCombined" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <Padding top="0.03cm" right="0.0cm" bottom="0.02cm" left="0.0cm"></Padding>
+    </ContainerStyle>
+    <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.05cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+  <RowStyle name="PushUpCheckboxes">
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle>
+       <InlineFieldStyle name="PushUpCheckbox"></InlineFieldStyle>
+      </SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <CellStyle name="Cell background white">
+  <ContainerStyle>
+   <ParStyle>
+    <LeftIndent>0.0cm</LeftIndent>
+   </ParStyle>
+  </ContainerStyle>
+  <BackgroundColor>cmyk(0,0,0,0)</BackgroundColor>
+ </CellStyle>
+ <TableStyle name="Tabulka text8" parentName="Bez ohraniceni">
+  <TableHeaderStyle></TableHeaderStyle>
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle parentName="Odstavec text8">
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.15cm" right="0.15cm" bottom="0.15cm" left="0.15cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <TableStyle name="Tabulka F hrana" parentName="Bez ohraniceni">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle parentName="BezOdsazeni">
+      <SpanStyle>
+       <FontSize>1.5pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+   </CellStyle>
+   <BackgroundColor>cmyk(0,0,0,16000)</BackgroundColor>
+   <Padding top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+  </RowStyle>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </TableStyle>
+ <TableStyle name="Tabulka F gray background" parentName="Bez ohraniceni">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle parentName="BezOdsazeni">
+      <SpanStyle>
+       <FontSize>8.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </ContainerStyle>
+   </CellStyle>
+   <BackgroundColor>cmyk(0,0,0,16000)</BackgroundColor>
+   <Padding top="0.0cm" right="0.05cm" bottom="0.0cm" left="0.05cm"></Padding>
+  </RowStyle>
+  <Border>
+   <Left width="0.05cm" color="cmyk(0,0,0,16000)" style="solid"></Left>
+   <Right width="0.05cm" color="cmyk(0,0,0,16000)" style="solid"></Right>
+  </Border>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </TableStyle>
+ <TableStyle name="Tabulka formular seda" parentName="Tabulka text9">
+  <RowStyle parentName="Radek background gray">
+   <CellStyle>
+    <Border>
+     <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+     <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+     <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+     <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+    </Border>
+   </CellStyle>
+   <Padding top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+  </RowStyle>
+ </TableStyle>
+ <TableStyle name="TableWindow" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <TableStyle name="FormCrmobs" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle>
+       <InlineFieldStyle parentName="ReadOnly">
+        <Margin top="0.0mpt" right="0.0cm" bottom="0.0mpt" left="0.0cm"></Margin>
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+        <Border>
+         <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+         <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+         <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+         <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+        </Border>
+        <FieldBackgroundColor>rgb(212,212,212)</FieldBackgroundColor>
+        <Align>left</Align>
+        <Height>0.37cm</Height>
+        <VerticalAlignment>center</VerticalAlignment>
+       </InlineFieldStyle>
+       <Margin top="0.0cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       <Padding top="0.0mpt" right="0.0cm" bottom="0.0mpt" left="0.0mpt"></Padding>
+       <FontSize>8.0pt</FontSize>
+       <FontFamily>Arial</FontFamily>
+      </SpanStyle>
+      <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+     </ParStyle>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     <Border>
+      <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+      <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+      <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+      <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+     <Height>auto</Height>
+    </ContainerStyle>
+    <BackgroundColor>none</BackgroundColor>
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+    <Border>
+     <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+     <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+     <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+     <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+    </Border>
+    <VerticalAlignment>center</VerticalAlignment>
+   </CellStyle>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+   <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+   <Border>
+    <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+    <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+    <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+    <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+   </Border>
+  </RowStyle>
+  <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+  <Margin top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+  <Border>
+   <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+   <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+   <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+   <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+  </Border>
+ </TableStyle>
+ <TableStyle name="TableFullCrmobs" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <BackgroundColor>rgb(215,215,215)</BackgroundColor>
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    <Padding top="0.03cm" right="0.0cm" bottom="0.03cm" left="0.05cm"></Padding>
+    <Border>
+     <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+     <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+     <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+     <Bottom width="0.06cm" color="rgb(255,255,255)" style="solid"></Bottom>
+    </Border>
+   </CellStyle>
+   <CellStyle index="odd">
+    <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+    <Border>
+     <Left width="0.0cm" color="rgb(0,0,0)" style="solid"></Left>
+     <Top width="0.0cm" color="rgb(0,0,0)" style="solid"></Top>
+     <Right width="0.0cm" color="rgb(0,0,0)" style="solid"></Right>
+     <Bottom width="0.06cm" color="rgb(215,215,215)" style="solid"></Bottom>
+    </Border>
+   </CellStyle>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+   <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+  </RowStyle>
+  <Margin top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+ </TableStyle>
+ <CellStyle name="CellLastFullCrmobs">
+  <Border>
+   <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+  </Border>
+ </CellStyle>
+ <TableStyle name="FormBigger">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle parentName="FormTextBigger"></SpanStyle>
+     </ParStyle>
+     <Padding top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Padding>
+    </ContainerStyle>
+    <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.06cm"></Padding>
+    <Border></Border>
+   </CellStyle>
+  </RowStyle>
+  <BackgroundColor>rgb(212,210,210)</BackgroundColor>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </TableStyle>
+ <SpanStyle name="CheckboxLabel" parentName="FormText">
+  <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+ </SpanStyle>
+ <ContainerStyle name="InputArea">
+  <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+ </ContainerStyle>
+ <ContainerStyle name="LogicalContainer">
+  <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+ </ContainerStyle>
+ <InlineFieldStyle name="Checkbox">
+  <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+ </InlineFieldStyle>
+ <ParStyle name="SectionTitleBase">
+  <SpanStyle>
+   <FontSize>9.0pt</FontSize>
+   <FontStyle>bold</FontStyle>
+  </SpanStyle>
+ </ParStyle>
+ <ParStyle name="SectionTitle" parentName="SectionTitleBase">
+  <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+ </ParStyle>
+ <ParStyle name="SectionTitleIndented" parentName="SectionTitleBase">
+  <LeftIndent>0.05cm</LeftIndent>
+ </ParStyle>
+ <ParStyle name="OdstavecNadpisCrmobs" parentName="Standard">
+  <SpanStyle>
+   <FontSize>8.0pt</FontSize>
+   <FontFamily>Arial</FontFamily>
+   <FontStyle>bold</FontStyle>
+  </SpanStyle>
+  <Border>
+   <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+  </Border>
+ </ParStyle>
+ <SpanStyle name="CheckboxSpaceBefore">
+  <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+ </SpanStyle>
+ <ParStyle name="CheckboxSpaceAbove">
+  <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+ </ParStyle>
+ <InlineFieldStyle name="CheckboxSmall" parentName="Checkbox">
+  <Width>0.23cm</Width>
+  <Height>0.23cm</Height>
+ </InlineFieldStyle>
+ <InlineFieldStyle name="CheckboxMediumCentered" parentName="Checkbox">
+  <Margin top="0.0mpt" right="0.0mpt" bottom="0.03cm" left="0.05cm"></Margin>
+  <Width>0.28cm</Width>
+  <Height>0.28cm</Height>
+ </InlineFieldStyle>
+ <InlineFieldStyle name="CheckboxCrmobs" parentName="Checkbox">
+  <Margin top="0.02cm" right="0.04cm" bottom="0.02cm" left="0.08cm"></Margin>
+  <Border>
+   <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+   <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+   <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+   <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+  </Border>
+  <FieldBackgroundColor>rgb(255,255,255)</FieldBackgroundColor>
+  <Width>0.3cm</Width>
+  <Height>0.3cm</Height>
+ </InlineFieldStyle>
+ <SpanStyle name="CheckboxSmallLabel" parentName="CheckboxLabel">
+  <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+ </SpanStyle>
+ <TableStyle name="NoSpace">
+  <RowStyle>
+   <CellStyle>
+    <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+    <Border>
+     <Left width="0.0cm" color="rgb(0,0,0)" style="none"></Left>
+     <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+     <Right width="0.0cm" color="rgb(0,0,0)" style="none"></Right>
+     <Bottom width="0.0cm" color="rgb(0,0,0)" style="none"></Bottom>
+    </Border>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <ParStyle name="Standard">
+  <SpanStyle>
+   <Hyphenation>false</Hyphenation>
+  </SpanStyle>
+ </ParStyle>
+ <ParStyle name="IdentText">
+  <SpanStyle>
+   <FontSize>7.0pt</FontSize>
+  </SpanStyle>
+ </ParStyle>
+ <ParStyle>
+  <SpanStyle title="Default par style (no hyphenation)">
+   <Hyphenation>false</Hyphenation>
+   <FontSize>9.0pt</FontSize>
+   <FontFamily>Arial</FontFamily>
+  </SpanStyle>
+ </ParStyle>
+ <InlineFieldStyle name="CombField">
+  <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+  <Comb>comb</Comb>
+ </InlineFieldStyle>
+ <ContainerStyle name="DynamicContentFormText">
+  <ParStyle>
+   <SpanStyle parentName="FormText"></SpanStyle>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="DynamicContentFormTextCrmobs">
+  <ParStyle>
+   <SpanStyle parentName="FormText"></SpanStyle>
+  </ParStyle>
+  <Border>
+   <Left width="426.0mpt" color="rgb(0,0,0)" style="none"></Left>
+   <Top width="426.0mpt" color="rgb(0,0,0)" style="none"></Top>
+   <Right width="426.0mpt" color="rgb(0,0,0)" style="none"></Right>
+   <Bottom width="426.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+  </Border>
+ </ContainerStyle>
+ <ContainerStyle name="DynamicContentTwoCols">
+  <ParStyle>
+   <SpanStyle parentName="FormText">
+    <FontSize>7.0pt</FontSize>
+   </SpanStyle>
+  </ParStyle>
+  <ColumnsDefinition>
+   <ColumnDefinition gap="0.42cm">
+    <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+   </ColumnDefinition>
+   <ColumnDefinition>
+    <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+   </ColumnDefinition>
+  </ColumnsDefinition>
+ </ContainerStyle>
+ <InlineFieldStyle name="FieldTransparent">
+  <Transparent>true</Transparent>
+ </InlineFieldStyle>
+ <StaticContainerStyle name="AdresaPrijemce">
+  <ParStyle>
+   <LineSpacing type="at_least" value="0.45cm"></LineSpacing>
+  </ParStyle>
+ </StaticContainerStyle>
+ <InlineFieldStyle>
+  <ReadOnly>true</ReadOnly>
+ </InlineFieldStyle>
+ <InlineFieldStyle name="SmallMargins">
+  <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.1cm"></Margin>
+ </InlineFieldStyle>
+ <TableStyle name="FormCondensed" parentName="Form">
+  <RowStyle>
+   <CellStyle>
+    <Padding top="0.1cm" right="0.02cm" bottom="0.1cm" left="0.02cm"></Padding>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <SectionStyle name="Letter">
+  <ContainerStyle>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>9.0pt</FontSize>
+     <FontFamily>Arial</FontFamily>
+    </SpanStyle>
+   </ParStyle>
+  </ContainerStyle>
+ </SectionStyle>
+ <ContainerStyle name="BodyText10">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>10.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+   <LineSpacing type="fixed" value="0.35cm"></LineSpacing>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="ContainerCrmObchodnikZakaznik">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>7.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+   <LineSpacing type="fixed" value="0.38cm"></LineSpacing>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="ContainerCrmAdresa">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>7.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+   <LineSpacing type="fixed" value="0.45cm"></LineSpacing>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="BodyText7">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>7.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+   <LineSpacing type="fixed" value="0.35cm"></LineSpacing>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="BodyText7Crmobs">
+  <ParStyle>
+   <SpanStyle>
+    <FontSize>7.0pt</FontSize>
+    <FontFamily>Arial</FontFamily>
+   </SpanStyle>
+   <LineSpacing type="fixed" value="0.29cm"></LineSpacing>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+   <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+  </ParStyle>
+ </ContainerStyle>
+ <InlineFieldStyle name="ReadOnly">
+  <ReadOnly>true</ReadOnly>
+ </InlineFieldStyle>
+ <InlineFieldStyle name="AllowInput">
+  <ReadOnly>false</ReadOnly>
+ </InlineFieldStyle>
+ <SpanStyle name="LabelSpaceLeft">
+  <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+ </SpanStyle>
+
+</StyleCollection>

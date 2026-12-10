@@ -1,0 +1,324 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM069_v01.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="fixed" value="0.3cm"></LineSpacing>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <InlineField>
+      <Style>
+       <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+       <Width>0.32cm</Width>
+       <Height>0.32cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>9.0pt</FontSize>
+     </Style>
+     <Text>Ukončení smlouvy s přerušením dodávky a demontáží</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <InlineField dataNode="$form.parameters.CB_REASON_T">
+      <Style>
+       <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+       <Width>0.32cm</Width>
+       <Height>0.32cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+    <Span>
+     <Text> </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.8pt</FontSize>
+     </Style>
+     <Text>Ukončení smlouvy s přepisem na jinou osobu bez demontáže a bez současné změny dodavatele</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <InlineField>
+      <Style>
+       <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+       <Width>0.32cm</Width>
+       <Height>0.32cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.8pt</FontSize>
+     </Style>
+     <Text> </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>8.8pt</FontSize>
+     </Style>
+     <Text>Ukončení smlouvy s přepisem na jinou osobu bez demontáže a se současnou změnou dodavatele</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\SALES_v02.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\CUST_v04.model">
+    <Param name="form">$form</Param>
+    <Param name="NULL">''</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Adresa místa spotřeby</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\PREM_v03.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>*) nepovinný údaj - jeho poskytnutím však umožníte významné zkvalitnění komunikace s Vámi a zvýšení úrovně poskytovaných služeb</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Adresa pro zaslání ukončovací faktury</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\COR_v02.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Platební podmínky ukončovací faktury</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CBINV_v02.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Údaje o měřidle (</Text>
+     <Data>$form.parameters.METPROD</Data>
+     <Text>)</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\COMMODITY_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\FormularPodpisy_v7.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Barcode</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>NÁVRH NA</Text>
+     <Data>$form.parameters.COMMODITY_DESCRIPTION_II</Data>
+     <Text> UKONČENÍ SMLOUVY O SDRUŽENÝCH SLUŽBÁCH DODÁVKY  DOHODOU</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisMain</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>NÁVRH </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>NA UKONČENÍ SMLOUVY O SDRUŽENÝCH SLUŽBÁCH DODÁVKY </Text>
+     <Data>$form.parameters.COMMODITY_DESCRIPTION_II</Data>
+     <Text> DOHODOU</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

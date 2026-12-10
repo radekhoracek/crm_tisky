@@ -1,0 +1,70 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="Value">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <DataNodeDef name="ValuePlain">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+/*  return String(input)
+    .replace(/<br\s*\/?>/gi, "\r\n")
+    .replace(/<\/p\s*>/gi, "\r\n\r\n")
+    .replace(/<[^>]+>/g, "")
+    .trim();*/
+
+return String(input)
+    .replace(/(?:<br\s*\/?>\s*)+/gi, function () {
+        return "\n";
+    })
+    .replace(/<[^>]+>/g, "")
+    .trim();
+
+}
+
+htmlToPlainText($Value.valueOf());]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Container>
+  <DynamicStyles>
+   <DynamicStyleRef></DynamicStyleRef>
+  </DynamicStyles>
+  <Style parentName="InputArea"></Style>
+  <Par>
+   <Style>
+    <SpanStyle>
+     <FontSize>8.0pt</FontSize>
+     <FontFamily>Arial</FontFamily>
+    </SpanStyle>
+   </Style>
+   <Span>
+    <InlineField dataNode="$ValuePlain">
+     <DynamicStyles>
+      <DynamicStyleRef name="AllowInput"><![CDATA[$form.parameters.ZCIN_NO_REFER.valueOf() == true]]></DynamicStyleRef>
+     </DynamicStyles>
+     <Style parentName="ReadOnly" fieldType="editfield">
+      <Multiline>true</Multiline>
+      <SuppressScrollbar>false</SuppressScrollbar>
+      <Height>12.8cm</Height>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

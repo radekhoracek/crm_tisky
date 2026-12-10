@@ -1,0 +1,336 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <DocumentPartRef uri="\\CRM_Tisk\modely\CRM022_06.model">
+  <Extensions>
+   <ContainerExtension id="Obsah">
+    <Container>
+     <Par>
+      <Style parentName="NadpisOdsazeniZa"></Style>
+      <Span>
+       <Text>Vítejte u innogy</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Data>$form.parameters.CUSTTITLELET</Data>
+       <Text>,</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>velmi nás těší Vaše rozhodnutí využívat </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION_VIII</Data>
+       <Text> od innogy. Pro Vaši spokojenost s našimi službami uděláme maximum.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Pro kontrolu uvádíme </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>kontaktní údaje</Text>
+      </Span>
+      <Span>
+       <Text>, které od Vás máme.</Text>
+      </Span>
+     </Par>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="StripesNegative">
+       <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+      </Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Telefon</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.CUSTTEL1</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Email</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.CUSTEMAIL</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Korespondenční adresa</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.CORADDRESSALL</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Par>
+      <Style parentName="Standard"></Style>
+      <Span>
+       <Text>Zároveň přikládáme číslo zákazníka a kód. Tyto údaje si prosím uschovejte, můžeme se na ně zeptat během komunikace s Vámi.</Text>
+      </Span>
+     </Par>
+     <Table>
+      <Columns></Columns>
+      <Style parentName="StripesNegative"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>Číslo zákazníka (OP)</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Data>$form.parameters.CUSTNUMB</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Data>$form.parameters.PREMLABEL</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Data>$form.parameters.PREMLABEL</Data>
+           <Data>$form.parameters.PREMEIC</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Adresa odběrného místa</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.PREMADDRESS</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Číslo odběrného místa</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.PREMNUMBER</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Předběžný termín zahájení dodávky*</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.CONTRACT_START_IJOIN</Data>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Par>
+      <Span>
+       <Text>Možná si kladete otázky, co bude dál. Připravili jsme pro Vás odpovědi na některé z nich.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="NadpisOdsazeniZa"></Style>
+      <Span>
+       <Text>Co teď bude následovat?</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Pokud od Vás máme plnou moc, podáme za Vás výpověď Vašemu původnímu dodavateli. Potvrdíme si s ním termín ukončení Vaší smlouvy, a tedy i termín zahájení dodávky </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION</Data>
+       <Text> od innogy. Změna dodavatele sice může chvíli trvat, ale Vy se nemusíte ničeho obávat. Celý proces budeme pečlivě sledovat a v případě potřeby, nebo změny termínu zahájení dodávky energií se s Vámi spojíme.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="NadpisOdsazeniZa"></Style>
+      <Span>
+       <Text>Nebudu bez dodávek </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION</Data>
+       <Text>?</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Termín zahájení dodávky nastavujeme tak, aby plynule navázal na ukončení dodávky u původního dodavatele. Samozřejmě hlídáme i to, aby Vám od původního dodavatele nehrozila žádná sankce.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="NadpisOdsazeniZa"></Style>
+      <Span>
+       <Text>Jak to bude s vyúčtováním?</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Jakmile se stanete naším zákazníkem, zašleme Vám údaje pro nastavení plateb ve prospěch innogy. Termíny pravidelných odečtů ani fakturace se nijak nemění, vyúčtování tedy od nás budete dostávat v termínech, jak jste zvyklí.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="NadpisOdsazeniZa"></Style>
+      <Span>
+       <Text>Kdy dostanu rozpis záloh?</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Rozpis záloh obdržíte krátce poté, co zahájíme dodávku </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION</Data>
+       <Text>.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Chcete svůj zákaznický účet u nás spravovat online, podobně jako třeba internetové bankovnictví? Stačí se z pohodlí domova zaregistrovat do portálu innosvět nebo si stáhnout mobilní aplikaci innosvět. Více se dozvíte na webu innogy.cz/innosvet.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdsazeniZa"></Style>
+      <Span>
+       <Text>Chcete se na něco zeptat? Využijte chat na webu innogy.cz, případně zavolejte na bezplatnou linku 800 11 33 55. Nebo nás navštivte v nejbližší pobočce.</Text>
+      </Span>
+     </Par>
+     <ContainerPartRef uri="modely\PodpisIngDavidKonvalina.model"></ContainerPartRef>
+     <Par>
+      <Style parentName="OdsazeniZa">
+       <SpaceBefore resolution="combine">1.2cm</SpaceBefore>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>italics</FontStyle>
+       </Style>
+       <Text>* Pokud neuvádíme předběžný termín zahájení dodávky, neměli jsme v době uzavření smlouvy dostatek podkladů, abychom jej mohli společně určit. Na základě plné moci se na termín dotážeme původního dodavatele a jakmile ho zjistíme, budeme Vás informovat.</Text>
+      </Span>
+     </Par>
+    </Container>
+   </ContainerExtension>
+  </Extensions>
+  <Param name="form">$form</Param>
+ </DocumentPartRef>
+</DocumentPart>

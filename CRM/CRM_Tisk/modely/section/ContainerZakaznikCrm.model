@@ -1,0 +1,89 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style parentName="ContainerCrmObchodnikZakaznik">
+   <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+   <VerticalPosition>first</VerticalPosition>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>Zákazník č.</Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text> </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Data>$form.parameters.CUSTNUMB</Data>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.CUSTNAME</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.CUSTADDRESS1</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.CUSTADDRESS2</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <Tabs>
+     <Tab position="4.0cm" tabType="left" underlineStyle="default"></Tab>
+    </Tabs>
+   </Style>
+  </Par>
+  <Par></Par>
+  <Par>
+   <Style>
+    <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Text></Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

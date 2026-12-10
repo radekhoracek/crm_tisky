@@ -1,0 +1,83 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\Adresa.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Header1">
+   <Left distance="2.5cm" anchorSide="same"></Left>
+   <Top distance="2.0cm" anchorSide="same"></Top>
+   <Right distance="141732.0mpt" anchorSide="same"></Right>
+   <Bottom distance="762520.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Header2">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="2.8cm" anchorSide="same"></Top>
+   <Right distance="141732.0mpt" anchorSide="same"></Right>
+   <Bottom distance="722834.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Obchodnik">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="4.2cm" anchorSide="same"></Top>
+   <Right distance="277795.0mpt" anchorSide="same"></Right>
+   <Bottom distance="643464.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="334488.0mpt" anchorSide="same"></Top>
+   <Right distance="56695.0mpt" anchorSide="same"></Right>
+   <Bottom distance="63781.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="110552.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zakaznik">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="198424.0mpt" anchorSide="same"></Top>
+   <Right distance="277796.0mpt" anchorSide="same"></Right>
+   <Bottom distance="532914.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="317479.0mpt" anchorSide="same"></Left>
+   <Top distance="10.5cm" anchorSide="same"></Top>
+   <Right distance="138899.0mpt" anchorSide="same"></Right>
+   <Bottom distance="532914.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="456375.0mpt" anchorSide="same"></Left>
+   <Top distance="297636.0mpt" anchorSide="same"></Top>
+   <Right distance="66900.0mpt" anchorSide="same"></Right>
+   <Bottom distance="532915.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="0.63cm" anchorSide="same"></Top>
+   <Right distance="155906.0mpt" anchorSide="same"></Right>
+   <Bottom distance="790016.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zprostredkovatel">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="812125.0mpt" anchorSide="same"></Top>
+   <Right distance="56695.0mpt" anchorSide="same"></Right>
+   <Bottom distance="16725.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaLogo">
+   <Left distance="484724.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="2.0cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62363.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

@@ -1,0 +1,28 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\Logo.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="NadpisFormular">
+  <Left distance="70866.0mpt" anchorSide="same"></Left>
+  <Top distance="1.51cm" anchorSide="same"></Top>
+  <Right distance="131528.0mpt" anchorSide="same"></Right>
+  <Bottom distance="719716.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="70866.0mpt" anchorSide="same"></Left>
+  <Top distance="5.0cm" anchorSide="same"></Top>
+  <Right distance="56693.0mpt" anchorSide="same"></Right>
+  <Bottom distance="62362.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVlevoFormular">
+  <Left distance="70866.0mpt" anchorSide="same"></Left>
+  <Top distance="785479.0mpt" anchorSide="same"></Top>
+  <Right distance="110551.0mpt" anchorSide="same"></Right>
+  <Bottom distance="33733.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravoFormular">
+  <Left distance="17.1cm" anchorSide="same"></Left>
+  <Top distance="27.71cm" anchorSide="same"></Top>
+  <Right distance="56693.0mpt" anchorSide="same"></Right>
+  <Bottom distance="33732.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

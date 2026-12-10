@@ -1,0 +1,700 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>SMLOUVA </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>O ZAJIŠTĚNÍ SLUŽBY SERVIS PLYNOVÝCH SPOTŘEBIČŮ</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text>(strana 1/2)</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>(dále jen „Smlouva“)</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>uzavřená dle § 1746, odst. 2 zákona č. 89/2012 Sb., občanský zákoník, ve znění pozdějších předpisů mezi:</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Numbering id="1">
+    <Style parentName="OdrážkyPomlčka">
+     <Levels>
+      <Level number="1" firstLineIndent="-1.0cm" indent="1.0cm">
+       <Text pattern="%1."></Text>
+       <Tab position="-0.4cm" tabType="left" underlineStyle="default"></Tab>
+       <FontSize>8.0pt</FontSize>
+      </Level>
+      <Level number="2" firstLineIndent="-0.6cm" indent="0.6cm">
+       <Text pattern="%1.%2."></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       <FontSize>7.0pt</FontSize>
+      </Level>
+      <Level number="3" firstLineIndent="-0.6cm" indent="1.0cm">
+       <Text pattern="—"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+     </Levels>
+    </Style>
+   </Numbering>
+   <ContainerPartRef uri="modely\part\SALES_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Text>(dále jen "innogy")</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>a</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CUST_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Adresa pro doručování</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\COR_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Text>(dále jen "Zákazník")</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\OFFERVALIDTO_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Container>
+    <Style>
+     <ParStyle name="CislovanySeznam">
+      <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+     </ParStyle>
+    </Style>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Předmět smlouvy</Text>
+     </Span>
+     <Span>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Style parentName="CislovanySeznam"></Style>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Předmětem této Smlouvy je závazek innogy zajišťovat pro Zákazníka pravidelnou roční kontrolu plynového spotřebiče v místě plnění, to vše za podmínek a v rozsahu uvedených v této Smlouvě a závazek Zákazníka poskytnout součinnost a hradit innogy cenu za službu ve výši a způsobem uvedeným v čl. 4 této Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Sjednanou kontrolou se pro účely této Smlouvy rozumí realizace pravidelného ročního servisu plynového spotřebiče, tj. jednorázová kontrola prováděná v rozsahu dle zákona č. 250/2021 Sb., o bezpečnosti práce v souvislosti s provozem vyhrazených technických zařízení a o změně souvisejících zákonů, ve znění pozdějších předpisů (dále jen „servis“ nebo „služba“).</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Style>
+      <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Specifikace místa plnění</Text>
+     </Span>
+    </Par>
+    <ContainerPartRef uri="modely\part\BOILERADDRESS_v01.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>(dále jen "místo plnění")</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Specifikace plynového spotřebiče</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Padding top="0.0mpt" right="0.6cm" bottom="0.0cm" left="0.6cm"></Padding>
+      <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>innogy se zavazuje zajistit provedení servisu u níže uvedeného spotřebiče:</Text>
+     </Span>
+    </Par>
+    <ContainerPartRef uri="modely\part\BOILERTYPE_v01.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Cena služby, platební podmínky
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Cena služby Servis plynových spotřebičů je uvedena v Ceníku platném k datu podpisu této Smlouvy za innogy. Ceník služby servis plynových spotřebičů (dále jen „Ceník“) obsahuje celkovou cenu služby, cenu měsíčního předplatného, poplatek za marný výjezd technika a jiné platby. Ceník je přílohou této Smlouvy a je její nedílnou součástí. Ceník je k dispozici na webových stránkách www.innogy.cz/sluzby/servis-kotlu/.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Měsíční předplatné bude hrazeno počínaje prvním dnem měsíce následujícího po účinnosti této Smlouvy. V ceně služby Servis plynových spotřebičů jsou zahrnuty i náklady na dopravu do místa plnění služby.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Cena měsíčního předplatného bude Zákazníkem hrazena v pravidelných po sobě jdoucích měsíčních splátkách na základě rozpisu plateb. Splatnost každé jednotlivé splátky je do 15. dne příslušného kalendářního měsíce. Řádným zaplacením každé jednotlivé splátky se rozumí připsání předepsané částky na bankovní účet innogy nejpozději k poslednímu dni splatnosti.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>innogy je oprávněna Ceník měnit z důvodu změn v nákladech innogy souvisejících s poskytovanou službou, změn cen a poplatků účtovaných innogy třetími osobami v souvislosti s poskytováním a zajištěním kvalifikované služby. Změnu Ceníku innogy Zákazníkovi oznámí nejméně 1 měsíc přede dnem její účinnosti. Vyrozumění o navrhované změně cen může být realizováno písemně zasláním listiny, e-mailem, SMS, oznámením na webu www.innogy.cz, prostřednictvím aplikace či ústně/telefonicky, přičemž innogy je oprávněna je spojit s jiným právním jednáním. Zvýší-li innogy cenu služby, má Zákazník právo na odstoupení od Smlouvy do dne účinnosti změny ceny.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Po provedení servisu bude Zákazníkovi do 10 dnů vystaven daňový doklad (faktura), ve kterém budou vyúčtovány poskytnuté služby, poplatky nebo jiné platby související se službou. Současně bude Zákazníkovi zaslán rozpis plateb na další období trvání Smlouvy. V případě, že faktura bude vykazovat nedoplatek, je Zákazník povinen jej uhradit ve lhůtě splatnosti uvedené na faktuře.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Má-li innogy vůči Zákazníkovi splatnou pohledávku, je oprávněna bez dalšího na základě této dohody použít přeplatek z vyúčtování k započtení proti její splatné pohledávce vůči Zákazníkovi. Strany se dohodly, že přijatá platba bude vždy započítávána nejprve na doplňkové služby nesouvisející s dodávkou elektřiny/plynu, a teprve následně na cenu za dodávku elektřiny/plynu včetně souvisejících služeb.
+</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Zákazník je povinen zaplatit innogy smluvní pokutu ve výši 100 Kč za každý jednotlivý případ prodlení s jakoukoli platbou dle této Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>V případě, že Zákazník nedodrží termín splatnosti jakékoli platby, je povinen uhradit innogy úrok z prodlení z dlužné částky v zákonné výši.</Text>
+     </Span>
+     <Span>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Četnost a čerpání servisu</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Servis bude realizován vždy jedenkrát za dvanáct (12) bezprostředně po sobě jdoucích kalendářních měsíců v termínu v předstihu stanoveném innogy po dohodě se Zákazníkem (to znamená, že ve skutečnosti se nebude jednat o přesně den výročí provádění servisu, ale o den stanovený v rozmezí + - 60 dnů), nedohodnou-li se Smluvní strany jinak.</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> </Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Zákazník je oprávněn kdykoli v průběhu platnosti této Smlouvy požádat písemně, telefonicky nebo osobně innogy o provedení servisu, přičemž innogy sama bude též kontaktovat Zákazníka za účelem sjednání termínu servisu. Termín servisu stanovuje innogy po dohodě se Zákazníkem. Zákazník je povinen poskytnout při provádění servisu innogy veškerou nezbytnou součinnost. V případě, že servis nebude z důvodů ležících na straně Zákazníka realizován do dvaceti čtyř (24) měsíců od uzavření této Smlouvy, je innogy oprávněna dát Zákazníkovi výpověď z této Smlouvy v souladu s čl. 6, odst. 5.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>V případě, že na základě žádosti Zákazníka bude servis realizován dříve než za dvanáct (12) měsíců, je Zákazník povinen uhradit zbývající neuhrazenoučást ceny do celkové výše ceny za poskytnutý servis, která mu bude vyúčtována ve faktuře. V případě, že na základě žádosti Zákazníka bude servis realizován později než za dvanáct (12) měsíců, přeplatek na účtu Zákazníka může být použit do dalšího zúčtovacího období nebo na úhradu splatné pohledávky za provedený servis.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Podmínkou pro čerpání servisu podle této Smlouvy je řádné plnění všech platebních závazků Zákazníka vůči innogy vyplývajících z této Smlouvy neboz jakékoli jiné smlouvy uzavřené mezi innogy a Zákazníkem.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Zjistí-li technik na místě při provádění servisu, že servisovaný plynový spotřebič vyžaduje opravu, po dohodě se Zákazníkem sjedná technik na místě způsob a čas její realizace. Oprava není součástí prováděného servisu a bude Zákazníkovi vyúčtována samostatně. Po provedené opravě technik vydá kladný protokol o údržbě plynového spotřebiče. Provedený servis plynového spotřebiče bude Zákazníkovi vyúčtován v souladu s čl. 4, odst. 5 této Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Zjistí-li technik na místě při provádění servisu, že servisovaný plynový spotřebič není způsobilý provozu nebo že plynový spotřebič vyžaduje opravu, kterou Zákazník odmítne, vydá negativní protokol o údržbě plynového spotřebiče. Zákazník je povinen uhradit manipulační poplatek pokrývající náklady spojené s výjezdem technika a posouzením stavu spotřebiče dle Ceníku. Manipulační poplatek bude Zákazníkovi vyúčtován v souladu s čl. 4, odst. 5 této Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>V případě, že Zákazník neposkytne v místě plnění technikovi součinnost, zejména odmítne provedení servisu, odmítne technika vpustit do objektu, nebude ve sjednaný termín přítomen a nezajistí jinak přístupnost plynového spotřebiče nebo plynový spotřebič bude z jiného důvodu zcela nepřístupný, je innogy oprávněna vyúčtovat Zákazníkovi dle Ceníku poplatek za marný výjezd technika v souladu s čl. 4, odst. 5 této Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>innogy je oprávněna realizovat servis zcela či zčásti subdodavatelem disponujícím způsobilými pracovníky. V případě plnění s využitím subdodavatele innogy vůči Zákazníkovi odpovídá za provedení servisu stejně, jako by jej prováděla sama.</Text>
+     </Span>
+     <Span>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Doba trvání smlouvy, odstoupení od Smlouvy
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Smlouva je uzavřena na dobu neurčitou.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Tato Smlouva je uzavírána na základě písemného podepsaného návrhu Smlouvy ze strany innogy. V případě, že je Smlouva uzavírána osobně na kterémkoli zákaznickém centru innogy, nabývá platnosti a účinnosti dnem jejího podpisu oběma smluvními stranami.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>V případě, že je tato Smlouva uzavírána distančním způsobem nebo mimo obchodní prostory innogy, nabývá platnosti dnem podpisu oběma smluvními stranami a účinnosti dnem doručení do innogy. Lhůta pro přijetí návrhu Zákazníkem a doručení podepsané Smlouvy do innogy končí dnem uvedeným v záhlaví Smlouvy. Smlouva doručená počínaje dnem následujícím po uplynutí této lhůty se považuje za neuzavřenou. V takovém případě strany sjednávají, že pokud innogy ve lhůtě třiceti dnů ode dne pozdního doručení Smlouvy písemně sdělí Zákazníkovi, že ji akceptuje, považuje se Smlouva za uzavřenou.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Za jednání Zákazníka vedoucí k uzavření Smlouvy se považuje též jednání, které nepochybně svědčí o jeho vůli být Smlouvou vázán, např. uhrazením prvního měsíčního předplatného, přičemž jeho úhradou nastává účinnost Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Tuto Smlouvu lze ukončit dohodou smluvních stran nebo vypovědět kteroukoli ze smluvních stran bez uvedení důvodu. Výpověď musí být písemná a Zákazník ji může podat osobně na kterémkoli zákaznickém centru innogy nebo poslat na adresu innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava – Moravská Ostrava prostřednictvím poskytovatele poštovních služeb nebo podat elektronicky na e-mail: info@innogy.cz. innogy výpověď doručuje na adresu uvedenou v záhlaví této Smlouvy, nedohodnou-li se smluvní strany jinak. Účinky výpovědi nastávají okamžikem jejího doručení druhé smluvní straně. Po doručení výpovědi je innogy povinna do 10 dnů vystavit Zákazníkovi vyúčtování čerpaných služeb. V případě, že Zákazník službu před podáním výpovědi ještě nečerpal, účtuje si innogy poplatek spojený s ukončením této Smlouvy dle Ceníku. Tento poplatek bude vyúčtován v konečné faktuře.
+6.6 Porušení platebních podmínek je považováno za porušení této Smlouvy podstatným způsobem. innogy je oprávněna při porušení Smlouvy podstatným způsobem od ní odstoupit.</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Zánik Smlouvy</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Tato Smlouva může být ukončena způsobem stanoveným v čl. 5., odst. 2 této Smlouvy, v čl. 6 této Smlouvy nebo v zákoně.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Zákazník, je-li spotřebitelem a je-li zároveň tato Smlouva uzavírána distančním způsobem nebo mimo obchodní prostory innogy, je navíc oprávněn odstoupit od Smlouvy bez uvedení důvodu a bez jakékoli sankce ve lhůtě do 14 dnů od uzavření Smlouvy. Zákazník může v takovém případě odstoupení od Smlouvy učinit též pomocí formuláře odstoupení, který je je uveden na INFORMACI PRO ZÁKAZNÍKA – SPOTŘEBITELE.</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Zpracování osobních údajů</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Informace o zpracování osobních údajů vyžadované platnými právními předpisy, včetně jejich rozsahu a účelů zpracování, přehledu práv a povinností Zákazníka a innogy a aktualizovaného seznamu kategorií zpracovatelů osobních údajů, jsou zveřejněny na webové stránce innogy (http://www.innogy.cz/ ochrana-osobnich-udaju/) a při uzavírání Smlouvy nebo kdykoli v průběhu jejího trvání budou Zákazníkovi poskytnuty na jeho vyžádání na kontaktních místech innogy.</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Závěrečná ustanovení
+</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Bližší informace jsou vedeny ke službě Servis plynových spotřebičů na www.innogy.cz/sluzby/servis-kotlu/.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Smlouvu včetně všech jejích součástí a změn lze uzavřít pouze v podobě a formě předložené innogy. Jakékoliv jednostranné úpravy (tj. zejména opravy, vpisky, přepisy a škrty) v textu Smlouvy včetně všech jejích součástí vyjma doplnění údajů, které formulář Smlouvy předpokládá, jsou považovány za nový návrh Smlouvy vyžadující akceptaci druhé smluvní strany.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Změny a dodatky této Smlouvy lze činit pouze písemně, na základě souhlasu obou smluvních stran. Změny údajů, které nemají podstatný vliv na platnost Smlouvy, např. změnu identifikačních údajů si strany poskytují bezodkladně.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Strany se dohodly, že tato Smlouva a vztahy z ní vyplývající se řídí ustanoveními zákona č. 89/2012 Sb., občanský zákoník, ve znění pozdějších předpisů.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>Smlouva je uzavřena ve dvou vyhotoveních s platností originálu, z nichž každá smluvní strana obdrží jeden výtisk.</Text>
+     </Span>
+     <Span>
+      <Text>
+</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <VerticalPosition>last</VerticalPosition>
+   </Style>
+   <ContainerPartRef uri="modely\FormularPodpisy_v3_2026.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,48 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Zakaznik</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <LineSpacing type="fixed" value="0.45cm"></LineSpacing>
+   </Style>
+   <Span>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <LineSpacing type="fixed" value="0.45cm"></LineSpacing>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>9.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>Zákazník</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <LineSpacing type="fixed" value="0.45cm"></LineSpacing>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>9.0pt</FontSize>
+     <FontStyle></FontStyle>
+    </Style>
+    <Text>Zákaznické číslo: </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>9.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.CUSTNUMB</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

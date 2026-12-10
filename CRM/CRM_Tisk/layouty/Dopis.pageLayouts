@@ -1,0 +1,59 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="\library\innogy\layouty\adresa_prijemce.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="243777.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="85325.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="765354.0mpt" anchorSide="same"></Top>
+   <Right distance="140598.0mpt" anchorSide="same"></Right>
+   <Bottom distance="53858.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="234710.0mpt" anchorSide="same"></Left>
+   <Top distance="228045.0mpt" anchorSide="same"></Top>
+   <Right distance="182550.0mpt" anchorSide="same"></Right>
+   <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="412725.0mpt" anchorSide="same"></Left>
+   <Top distance="228045.0mpt" anchorSide="same"></Top>
+   <Right distance="56692.0mpt" anchorSide="same"></Right>
+   <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Logo">
+   <Left distance="481889.0mpt" anchorSide="same"></Left>
+   <Top distance="32415.0mpt" anchorSide="same"></Top>
+   <Right distance="56694.0mpt" anchorSide="same"></Right>
+   <Bottom distance="724435.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka_logo">
+   <Left distance="460628.0mpt" anchorSide="same"></Left>
+   <Top distance="27.0cm" anchorSide="same"></Top>
+   <Right distance="56695.0mpt" anchorSide="same"></Right>
+   <Bottom distance="53858.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ <Region name="DocIdent">
+  <Left distance="28393.0mpt" anchorSide="same"></Left>
+  <Top distance="0.0cm" anchorSide="same"></Top>
+  <Right distance="28300.0mpt" anchorSide="same"></Right>
+  <Bottom distance="813543.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="28346.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="28347.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

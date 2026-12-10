@@ -1,0 +1,11 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="months" ref="\\CRM\data\months.datamodel" provided="true">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <DocumentPartRef uri="modely\CRM009_22_formular.model">
+  <Param name="form" type="datanoderef">$form</Param>
+ </DocumentPartRef>
+</DocumentPart>

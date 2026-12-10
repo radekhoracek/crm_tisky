@@ -1,0 +1,1119 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <Section id="OznameniOProlongaci">
+  <OutputSettingsRef uri="modely\DocumentParameters.outputSettings"></OutputSettingsRef>
+  <Style>
+   <PageLayouts>
+    <First parentRef="\\CRM\layouty\A14_Podminky_pokracovani_smlouvy.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </First>
+   </PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Title</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>16.0pt</FontSize>
+      <FontFamily>Calibri</FontFamily>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>PODMÍNKY</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>11.0pt</FontSize>
+      <FontFamily>Calibri</FontFamily>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>POKRAČOVÁNÍ SMLOUVY NA </Text>
+     <Data>$form.parameters.COMMODITY_DESCRIPTION_XV</Data>
+     <Text> PLATNÉ OD </Text>
+     <Data>$form.parameters.CONTRACT_START</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Barcode</RegionRef>
+   </Style>
+   <Image type="de.kwsoft.mtext.tonic.barcode">
+    <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>2</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>CODE128</Code>
+</Barcode>]]></InlineImageData>
+    <InlineImageParams>
+     <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+    </InlineImageParams>
+    <Style>
+     <Height>0.5cm</Height>
+     <Stretch>keep_aspect_ratio</Stretch>
+    </Style>
+   </Image>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>7.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.DOC_ID_BARCODE</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>HeaderLogo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo.png">
+    <Style>
+     <Padding top="0.3cm" right="0.3cm" bottom="0.3cm" left="0.3cm"></Padding>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <Padding top="0.0mpt" bottom="0.0mpt"></Padding>
+    <RegionRef>Header</RegionRef>
+   </Style>
+   <Table>
+    <Columns></Columns>
+    <Style parentName="TableGray"></Style>
+    <Row>
+     <Cell>
+      <Style parentName="CellTitleGray"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>OBCHODNÍK</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALESADDRESSF</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALES_PART_II</Data>
+         <Text> (dále jen „innogy“)</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Adresa pro doručování: </Text>
+         <Data>$form.parameters.SALES_PART_III</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Content</RegionRef>
+   </Style>
+   <Table>
+    <Columns>
+     <Column>
+      <Style parentName="Pictograph"></Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>5.8cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="TableOrange"></Style>
+    <Row>
+     <Cell rowSpan="2">
+      <Style parentName="CellTitleOrange">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-person.png">
+        <Style>
+         <ShiftY>0.6cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+         <FillContainerHeight>false</FillContainerHeight>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellTitleOrange">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>ZÁKAZNÍK</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellTitleOrange"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>SJEDNANÁ ADRESA PRO DORUČOVÁNÍ</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Style>
+      <Margin top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+     </Style>
+     <Cell>
+      <Style>
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Zákaznické číslo: </Text>
+         <Data>$form.parameters.CUSTNUMB</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Data>$form.parameters.CUSTNAME</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Style>
+          <Hyphenation>false</Hyphenation>
+         </Style>
+         <Data>$form.parameters.CUSTADDRESS1</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Style>
+          <Hyphenation>false</Hyphenation>
+         </Style>
+         <Data>$form.parameters.CUSTADDRESS2</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Style parentName="ParSpaceAfterSmall"></Style>
+        <Span>
+         <Text>Titul, jméno, příjmení / Firma: </Text>
+         <Data>$form.parameters.CORNAME</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="ParSpaceAfterSmall">
+         <LeftIndent>1.0cm</LeftIndent>
+         <FirstIndent>-1.0cm</FirstIndent>
+        </Style>
+        <Span>
+         <Style>
+          <Hyphenation>false</Hyphenation>
+         </Style>
+         <Text>Adresa:	</Text>
+         <Data>$form.parameters.CORADDRESSALL</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>E-mail: </Text>
+         <Data>$form.parameters.ANNOUNC_EMAIL</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell colSpan="2">
+      <Style parentName="CellTitleOrange">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>MÍSTO SPOTŘEBY</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellTitleOrange"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>ODBĚRNÉ MÍSTO</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell colSpan="2">
+      <Style>
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Číslo místa spotřeby: </Text>
+         <Data>$form.parameters.ANNOUNC_PREMISE</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <LeftIndent>2.9cm</LeftIndent>
+         <FirstIndent>-2.9cm</FirstIndent>
+        </Style>
+        <Span>
+         <Text>Adresa místa spotřeby:	</Text>
+         <Data>$form.parameters.PREMADDRESS1</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <LeftIndent>2.9cm</LeftIndent>
+         <FirstIndent>-2.9cm</FirstIndent>
+        </Style>
+        <Span>
+         <Style>
+          <Hyphenation>false</Hyphenation>
+         </Style>
+         <Text>	</Text>
+         <Data>$form.parameters.PREMADDRESS2</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.PREMLABEL</Data>
+         <Text>: </Text>
+         <Data>$form.parameters.PREMEXT</Data>
+        </Span>
+       </Par>
+       <ContainerPart>
+        <VisibleIf><![CDATA[$form.parameters.COMMODITY.valueOf() == "E"]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Par>
+         <Span>
+          <Text>Distribuční sazba/jistič: </Text>
+          <Data>$form.parameters.ANNOUNC_DIST_RATE_BRAKER</Data>
+         </Span>
+        </Par>
+       </ContainerPart>
+       <ContainerPart>
+        <VisibleIf><![CDATA[else]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Par>
+         <Span>
+          <Text>Předpokládaná spotřeba pro zařazení do odběrného pásma: </Text>
+          <Data>$form.parameters.ANNOUNC_ZMOROK</Data>
+         </Span>
+         <Span>
+          <Text> kWh/rok</Text>
+         </Span>
+        </Par>
+       </ContainerPart>
+       <Par>
+        <Span>
+         <Text>Distribuční území: </Text>
+         <Data>$form.parameters.DISTAREA</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style parentName="Pictograph"></Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>3.9cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style parentName="Pictograph"></Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="TableLayout">
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Row>
+     <Cell rowSpan="2">
+      <Style parentName="CellTitleDarkOrange">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Style>
+        <Height>2.1cm</Height>
+       </Style>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-thumb.png">
+        <Style>
+         <ShiftY>0.5cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+     <Cell rowSpan="2">
+      <Style parentName="CellContentDarkOrange">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Podmínky budou platné  od </Text>
+         <Data>$form.parameters.CONTRACT_START</Data>
+         <Text> v případě automatického prodloužení smlouvy.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.21cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Text>Doba fixace se </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>prodlužuje o </Text>
+         <Data>$form.parameters.ANNOUNC_PROLONG_LENGHT</Data>
+         <Text> měsíců</Text>
+        </Span>
+        <Span>
+         <Text>, počínaje dnem </Text>
+         <Data>$form.parameters.CONTRACT_START</Data>
+         <Text>.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style>
+       <BackgroundColor>cmyk(100000,0,40000,0)</BackgroundColor>
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-calc.png">
+        <Style>
+         <ShiftY>0.5cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellContentCyan"></Style>
+      <Container>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>Název ceníku: </Text>
+         <Data>$form.parameters.ANNOUNC_PRICE_LIST_NAME</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>Cena za dodávku: Viz přiložený ceník</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Zálohy hraďte i nadále tak, jak jste zvyklí. Pokud bude potřeba, zašleme Vám včas nový plán záloh. Přehled Vašich platebních údajů najdete níže.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell colSpan="2" rowSpan="2">
+      <Style parentName="CellContentCyan">
+       <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Table>
+        <Columns>
+         <Column>
+          <Style>
+           <ColumnWidth>130456.0mpt</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>auto</ColumnWidth>
+          </Style>
+         </Column>
+        </Columns>
+        <Style parentName="TableLayout"></Style>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Způsob úhrady záloh:</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Data>$form.parameters.BBP_TYPE</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Frekvence úhrady záloh:</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Data>$form.parameters.BBP_PER</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Splatnost záloh:</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Data>$form.parameters.BBP_DUE_DATE</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Způsob úhrady faktur (nedoplatek):</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Data>$form.parameters.INV_OUTSTANDING</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Splatnost úhrady faktur:</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>21. den od vystavení faktury</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Způsob úhrady faktur (přeplatek):</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Data>$form.parameters.INV_OVERPAYMENT</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Style parentName="ParSpaceAfterSmall"></Style>
+            <Span>
+             <Text>Číslo účtu innogy: </Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Span>
+             <Data>$form.parameters.ANNOUNC_SALES_ACCOUNT</Data>
+             <Text></Text>
+            </Span>
+           </Par>
+           <ContainerPart>
+            <VisibleIf><![CDATA[$form.parameters.ANNOUNC_SALES_ACCOUNT_NOTICE.toString() == "X"]]></VisibleIf>
+            <DataDefinition></DataDefinition>
+            <Par>
+             <Span>
+              <Text>(číslo účtu je stejné, kód banky si můžete vybrat)</Text>
+             </Span>
+            </Par>
+           </ContainerPart>
+          </Container>
+         </Cell>
+        </Row>
+       </Table>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell colSpan="2">
+      <Style parentName="CellContentGray">
+       <Margin top="0.1cm" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+       <Padding top="0.3cm" right="0.3cm" bottom="0.3cm" left="0.3cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Máme pro Vás tip.</Text>
+        </Span>
+        <Span>
+         <Text> Zadávejte pravidelně stav svého měřidla do innosvěta a sledujte vývoj své spotřeby i nákladů  v přehledných grafech.</Text>
+        </Span>
+       </Par>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-nb.png">
+        <Style>
+         <ShiftX>3.8cm</ShiftX>
+         <ShiftY>0.0cm</ShiftY>
+         <VerticalAlignment>center</VerticalAlignment>
+         <HorizontalAlignment>center</HorizontalAlignment>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style parentName="Pictograph">
+       <ColumnWidth>1.9cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>3.0cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="TableGreen">
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Row>
+     <Cell>
+      <Style parentName="CellTitleGreen">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-doc.png">
+        <Style>
+         <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+         <ShiftY>0.2cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+     <Cell colSpan="2">
+      <Container>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Obchodní podmínky</Text>
+        </Span>
+        <Span>
+         <Text> sdružených služeb dodávky </Text>
+         <Data>$form.parameters.ANNOUNC_VOP_ALL</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>V případě předčasného ukončení smlouvy ze strany zákazníka platí beze změny sankce uvedené ve smlouvě:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <TablePart>
+     <VisibleIf><![CDATA[$form.parameters.COMMODITY.valueOf() == "P"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Row>
+      <Style>
+       <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Cell colSpan="2">
+       <Container>
+        <Par>
+         <Span>
+          <Text>Pásmo roční spotřeby (kWh/rok)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Pokuta/způsob určení</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <TablePart>
+      <VisibleIf><![CDATA[$form.parameters.ANNOUNC_GAS_BAND_1.valueOf() == "X"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Row>
+       <Style parentName="RowData"></Style>
+       <Cell colSpan="2">
+        <Container>
+         <Par>
+          <Span>
+           <Text>0 – 1 890 (včetně)</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.ANNOUNC_FINE_BAND_1</Data>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </TablePart>
+     <TablePart>
+      <VisibleIf><![CDATA[$form.parameters.ANNOUNC_GAS_BAND_2.valueOf() == "X"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Row>
+       <Style parentName="RowData"></Style>
+       <Cell colSpan="2">
+        <Container>
+         <Par>
+          <Span>
+           <Text>nad 1 890</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.ANNOUNC_FINE_BAND_2</Data>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </TablePart>
+     <TablePart>
+      <VisibleIf><![CDATA[$form.parameters.ANNOUNC_GAS_BAND_3.valueOf() == "X"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Row>
+       <Style parentName="RowData"></Style>
+       <Cell colSpan="2">
+        <Container>
+         <Par>
+          <Span>
+           <Text>Pro všechna pásma spotřeby</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Data>$form.parameters.ANNOUNC_FINE_BAND_1</Data>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </TablePart>
+    </TablePart>
+    <TablePart>
+     <VisibleIf><![CDATA[$form.parameters.COMMODITY.valueOf() == "E"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Row>
+      <Style>
+       <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Cell colSpan="2">
+       <Container>
+        <Par>
+         <Span>
+          <Text>Distribuční sazba</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Pokuta/způsob určení</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Style parentName="RowData"></Style>
+      <Cell colSpan="2">
+       <Container>
+        <Par>
+         <Span>
+          <Data>$form.parameters.ANNOUNC_DIST_RATE</Data>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Data>$form.parameters.ANNOUNC_FINE_BAND_1</Data>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </TablePart>
+    <Row>
+     <Style parentName="RowData">
+      <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Cell colSpan="3">
+      <Container>
+       <Par>
+        <Span>
+         <Text>innogy má navíc též právo na náhradu škody v rozsahu převyšujícím uhrazenou pokutu vyplývající z porušení téže povinnosti.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <TablePart>
+     <VisibleIf><![CDATA[$form.parameters.ANNOUNC_FINE_MONTH.valueOf() == "X"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Row>
+      <Style>
+       <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Cell colSpan="3">
+       <Container>
+        <Par>
+         <Span>
+          <Text>* vč. započatých a nedokončených, následujících po dni ukončení nebo přerušení dodávky od innogy</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </TablePart>
+    <Row>
+     <Style>
+      <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Cell colSpan="3">
+      <Style parentName="CellTitleGreen"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>POUČENÍ</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell colSpan="3">
+      <Container>
+       <Par>
+        <Span>
+         <Text>Pokud nesouhlasíte s prodloužením Vaší smlouvy, máte ze zákona právo závazek ze smlouvy bez postihu vypovědět. Buď písemnou výpovědí 
+nebo osobně v pobočce (dle Vašich obchodních podmínek), a to až do 20. dne před uplynutím původní sjednané doby trvání závazku ze smlouvy. Pak by smlouva skončila </Text>
+         <Data>$form.parameters.CONTSTART_MINUS1</Data>
+         <Text>.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style parentName="Pictograph"></Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>7.05cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>7.2cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="TableRed">
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Row>
+     <Cell>
+      <Style parentName="CellTitleRed">
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-calendar.png">
+        <Style>
+         <Padding top="0.0cm" right="0.3cm" bottom="0.0cm" left="0.3cm"></Padding>
+         <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+         <ShiftY>0.7cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+         <FillContainerHeight>false</FillContainerHeight>
+         <Stretch>keep_aspect_ratio</Stretch>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style>
+       <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Container>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>Uvedené údaje jsou platné k: </Text>
+         <Data>$form.parameters.ANNOUNC_TIME_STAMP</Data>
+         <Text>.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>Tímto dokumentem nejsou dotčena jakákoli právní
+jednání týkající se Vaší smlouvy, která evidujeme a jsou
+případně ve zpracování (například změna produktu
+nebo přepis apod.).</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellContentGray">
+       <Padding top="0.3cm" right="0.3cm" bottom="0.3cm" left="0.3cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>Zajímá Vás, co se děje v innogy? Podívejte se občas na stránky </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+          <TextColor>rgb(237,19,95)</TextColor>
+         </Style>
+         <Text>innogy.cz</Text>
+        </Span>
+        <Span>
+         <Text>, kde najdete vždy čerstvé informace. </Text>
+        </Span>
+        <Span>
+         <Text>Děkujeme, že jste s námi.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="CellContentGray"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+       <Image uri="mtx://innogy/grafika/piktogramy/pikto-hearth.png">
+        <Style>
+         <Padding top="0.0cm" right="0.2cm" bottom="0.0cm" left="0.2cm"></Padding>
+         <WrapText>start</WrapText>
+         <ShiftX>0.0cm</ShiftX>
+         <ShiftY>0.5cm</ShiftY>
+         <FillContainerWidth>true</FillContainerWidth>
+        </Style>
+       </Image>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Footer</RegionRef>
+   </Style>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>FooterLogo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/mvm-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>false</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

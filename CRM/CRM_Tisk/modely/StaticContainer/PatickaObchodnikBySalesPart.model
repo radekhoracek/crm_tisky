@@ -1,0 +1,45 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Paticka</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>Obchodník:</Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text> </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.SALES_PART_I</Data>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <Data>$form.parameters.SALES_PART_II</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

@@ -1,0 +1,235 @@
+<StyleCollection xmlns="urn:kwsoft:mtext:tonic:dom">
+ <ParStyle name="ParSpaceAfter">
+  <SpaceAfter resolution="combine">0.4cm</SpaceAfter>
+ </ParStyle>
+ <ParStyle name="emailPrStandardUp">
+  <Margin top="0.3cm" right="0.0mpt" bottom="0.0cm" left="0.0mpt"></Margin>
+ </ParStyle>
+ <ParStyle name="emailPrStandardUp2x">
+  <Margin top="0.6cm" right="0.0mpt" bottom="0.0cm" left="0.0mpt"></Margin>
+ </ParStyle>
+ <SpanStyle name="noMarginPadding">
+  <Margin top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Margin>
+  <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+ </SpanStyle>
+ <CellStyle name="noMarginPadding">
+  <Margin top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Margin>
+  <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+ </CellStyle>
+ <ParStyle name="ParTitlePicto">
+  <SpanStyle>
+   <FontFamily>InnogyMedium</FontFamily>
+   <FontStyle></FontStyle>
+  </SpanStyle>
+  <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+ </ParStyle>
+ <TableStyle name="TableInfoGreen">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>9.0pt</FontSize>
+       <FontFamily>InnogyLight</FontFamily>
+      </SpanStyle>
+      <LineSpacing type="at_least" value="0.35cm"></LineSpacing>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.3cm"></Padding>
+    <Border></Border>
+   </CellStyle>
+  </RowStyle>
+  <Border>
+   <Left width="0.03cm" color="rgb(100,185,45)" style="solid"></Left>
+   <Top width="0.03cm" color="rgb(100,180,45)" style="solid"></Top>
+   <Right width="0.03cm" color="rgb(100,180,45)" style="solid"></Right>
+   <Bottom width="0.03cm" color="rgb(100,180,45)" style="solid"></Bottom>
+  </Border>
+  <KeepTogether>true</KeepTogether>
+ </TableStyle>
+ <TableStyle name="TableInfoBlock">
+  <RowStyle>
+   <CellStyle>
+    <ContainerStyle>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>9.0pt</FontSize>
+       <FontFamily>InnogyLight</FontFamily>
+      </SpanStyle>
+      <LineSpacing type="at_least" value="0.35cm"></LineSpacing>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </ParStyle>
+    </ContainerStyle>
+    <Padding top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.3cm"></Padding>
+    <Border></Border>
+   </CellStyle>
+  </RowStyle>
+  <Border>
+   <Left width="0.03cm" color="cmyk(40000,100000,0,45000)" style="solid"></Left>
+   <Top width="0.03cm" color="cmyk(40000,100000,0,45000)" style="solid"></Top>
+   <Right width="0.03cm" color="cmyk(40000,100000,0,45000)" style="solid"></Right>
+   <Bottom width="0.03cm" color="cmyk(40000,100000,0,45000)" style="solid"></Bottom>
+  </Border>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+  <KeepTogether>true</KeepTogether>
+ </TableStyle>
+ <SpanStyle name="SpanHighlightOrange">
+  <TextColor>cmyk(0,45000,100000,0)</TextColor>
+ </SpanStyle>
+ <ContainerStyle name="ContainerCoverLetter">
+  <ParStyle parentName="ParSpaceAfter">
+   <SpanStyle parentName="SpanCoverLetter"></SpanStyle>
+   <SpaceAfter resolution="combine">0.35cm</SpaceAfter>
+  </ParStyle>
+ </ContainerStyle>
+ <ContainerStyle name="borderGreen">
+  <Border>
+   <Left width="426.0mpt" color="rgb(100,180,45)" style="none"></Left>
+   <Top width="0.02cm" color="rgb(100,180,45)" style="none"></Top>
+   <Right width="426.0mpt" color="rgb(100,180,45)" style="none"></Right>
+   <Bottom width="426.0mpt" color="rgb(100,180,45)" style="none"></Bottom>
+  </Border>
+ </ContainerStyle>
+ <StaticContainerStyle name="StaticContainerAddress">
+  <ParStyle>
+   <SpanStyle parentName="SpanCoverLetter"></SpanStyle>
+  </ParStyle>
+ </StaticContainerStyle>
+ <ParStyle name="ParDetails">
+  <SpanStyle>
+   <FontSize>9.0pt</FontSize>
+   <FontFamily>Calibri</FontFamily>
+  </SpanStyle>
+  <Tabs>
+   <Tab position="0.3cm" tabType="left" underlineStyle="default"></Tab>
+   <Tab position="0.6cm" tabType="left" underlineStyle="default"></Tab>
+  </Tabs>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+ </ParStyle>
+ <SpanStyle name="SpanCoverLetter">
+  <Hyphenation>false</Hyphenation>
+  <FontSize>11.0pt</FontSize>
+  <FontFamily>Calibri</FontFamily>
+ </SpanStyle>
+ <TableStyle name="Form">
+  <RowStyle>
+   <CellStyle>
+    <BackgroundColor>rgb(215,215,215)</BackgroundColor>
+   </CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <InlineFieldStyle>
+  <FieldBorderColor>none</FieldBorderColor>
+ </InlineFieldStyle>
+ <!-- CRM-139 -->
+ <ParStyle name="ParTableText">
+  <SpanStyle>
+   <FontSize>8.5pt</FontSize>
+   <FontFamily>Calibri</FontFamily>
+  </SpanStyle>
+ </ParStyle>
+ <TableStyle name="TableLayout">
+  <RowStyle>
+   <CellStyle parentName="CellContent">
+    <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+    <Border>
+     <Top width="0.0cm" color="rgb(0,0,0)" style="none"></Top>
+    </Border>
+   </CellStyle>
+   <KeepTogether>true</KeepTogether>
+  </RowStyle>
+  <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+  <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+  <KeepTogether>true</KeepTogether>
+ </TableStyle>
+ <ParStyle name="ParTableTitle">
+  <SpanStyle>
+   <FontSize>10.0pt</FontSize>
+   <FontFamily>Calibri</FontFamily>
+   <FontStyle>bold</FontStyle>
+   <TextColor>rgb(255,255,255)</TextColor>
+  </SpanStyle>
+ </ParStyle>
+ <CellStyle name="CellTitle">
+  <ContainerStyle>
+   <ParStyle parentName="ParTableTitle"></ParStyle>
+  </ContainerStyle>
+  <Padding top="0.1cm" right="0.15cm" bottom="0.1cm" left="0.15cm"></Padding>
+ </CellStyle>
+ <CellStyle name="CellTitleGray" parentName="CellTitle">
+  <BackgroundColor>cmyk(0,0,0,80000)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellContent">
+  <ContainerStyle>
+   <ParStyle parentName="ParTableText"></ParStyle>
+  </ContainerStyle>
+  <Padding top="0.1cm" right="0.15cm" bottom="0.1cm" left="0.15cm"></Padding>
+ </CellStyle>
+ <CellStyle name="CellContentGray" parentName="CellContent">
+  <BackgroundColor>cmyk(0,0,0,20000)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellTitleOrange" parentName="CellTitle">
+  <BackgroundColor>cmyk(0,45000,100000,0)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellContentOrange" parentName="CellContent">
+  <BackgroundColor>cmyk(0,9000,20000,0)</BackgroundColor>
+ </CellStyle>
+ <TableStyle name="TableOrange" parentName="TableLayout">
+  <RowStyle>
+   <CellStyle parentName="CellContentOrange"></CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <TableStyle name="TableGray" parentName="TableLayout">
+  <RowStyle>
+   <CellStyle parentName="CellContentGray"></CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <CellStyle name="CellContentCyan" parentName="CellContent">
+  <BackgroundColor>cmyk(20000,0,8000,0)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellContentGreen" parentName="CellContent">
+  <BackgroundColor>cmyk(13000,0,20000,0)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellTitleGreen" parentName="CellTitle">
+  <BackgroundColor>cmyk(65000,0,100000,0)</BackgroundColor>
+ </CellStyle>
+ <TableStyle name="TableGreen" parentName="TableLayout">
+  <RowStyle>
+   <CellStyle parentName="CellContentGreen"></CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <CellStyle name="CellContentRed" parentName="CellContent">
+  <BackgroundColor>cmyk(0,20000,10000,5000)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellTitleRed" parentName="CellTitle">
+  <BackgroundColor>cmyk(0,100000,50000,25000)</BackgroundColor>
+ </CellStyle>
+ <TableStyle name="TableRed" parentName="TableLayout">
+  <RowStyle>
+   <CellStyle parentName="CellContentRed"></CellStyle>
+  </RowStyle>
+ </TableStyle>
+ <CellStyle name="CellContentDarkOrange" parentName="CellContent">
+  <BackgroundColor>cmyk(0,16000,20000,0)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellTitleDarkOrange" parentName="CellTitle">
+  <BackgroundColor>cmyk(0,80000,100000,0)</BackgroundColor>
+ </CellStyle>
+ <CellStyle name="CellTitleCyan" parentName="CellTitle"></CellStyle>
+ <ColumnStyle name="Pictograph">
+  <ColumnWidth>1.9cm</ColumnWidth>
+ </ColumnStyle>
+ <ParStyle name="ParSpaceAfterSmall">
+  <SpaceAfter resolution="combine">0.15cm</SpaceAfter>
+ </ParStyle>
+ <RowStyle name="RowData">
+  <CellStyle>
+   <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+   <Padding top="0.0cm" right="0.15cm" bottom="0.0cm" left="0.15cm"></Padding>
+  </CellStyle>
+ </RowStyle>
+</StyleCollection>

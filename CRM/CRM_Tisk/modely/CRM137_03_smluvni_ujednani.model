@@ -1,0 +1,92 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\SmluvniUjednani_v2.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Hlavicka</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\NadpisSmluvniPodminky.model">
+    <Param name="nadpisText1">"PODMÍNKY DODÁVKY PLYNU PRO PRODUKT PLYN PATRON"</Param>
+    <Param name="nadpisText3">"(„Podmínky“)"</Param>
+    <Param name="nadpisText4">""</Param>
+    <Param name="nadpisText2">''</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\TextPricelistWideH75.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Smlouva pokračuje na další straně.</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\PatickaJsmeTuProVasCrmobs.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Page</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>center</Align>
+     <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Style>
+      <Padding top="0.0mpt" right="0.2cm" bottom="0.0mpt" left="0.0cm"></Padding>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>Strana </Text>
+     <PageNumber></PageNumber>
+     <Text>/2</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\DocIdent.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

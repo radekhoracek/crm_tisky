@@ -1,0 +1,9 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Image uri="mtx://innogy/grafika/podpisy/kincl/podpis_Kincl-Pechman_funkce.png">
+  <Style>
+   <Height>2.4cm</Height>
+   <Stretch>keep_aspect_ratio</Stretch>
+  </Style>
+ </Image>
+</ContainerPart>

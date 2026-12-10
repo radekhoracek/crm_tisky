@@ -1,0 +1,28 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\Zaklad.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="NadpisFormular">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="45921.0mpt" anchorSide="same"></Top>
+  <Right distance="156756.0mpt" anchorSide="same"></Right>
+  <Bottom distance="746929.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Obchodnik">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="94960.0mpt" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="715748.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="5.12cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="48190.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Kody">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="4.46cm" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="697606.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

@@ -1,0 +1,40 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\ZakladCrmobs.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="NadpisFormular">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="45635.0mpt" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="748348.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Obchodnik">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="3.5cm" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="25.2cm" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="149100.0mpt" anchorSide="same"></Top>
+  <Right distance="40252.0mpt" anchorSide="same"></Right>
+  <Bottom distance="49325.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Kody">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="4.52cm" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="698740.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="14455.0mpt" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="796253.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="TemplDesc">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="822614.0mpt" anchorSide="same"></Top>
+  <Right distance="359717.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

@@ -1,0 +1,150 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="nadpisText1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="nadpisText2">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="kompaktniZobrazeni" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="textVZavorce">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="doplnujiciText">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="strana">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container>
+  <DynamicStyles>
+   <DynamicStyleRef></DynamicStyleRef>
+  </DynamicStyles>
+  <Style>
+   <VerticalPosition>center</VerticalPosition>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>14.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Data>$nadpisText1</Data>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>9.9pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text> </Text>
+    <Data>$nadpisText2</Data>
+   </Span>
+   <ParPart>
+    <VisibleIf><![CDATA[$kompaktniZobrazeni.valueOf()]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text> (</Text>
+    </Span>
+    <ParPart>
+     <VisibleIf><![CDATA[$textVZavorce.notEmpty()]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$textVZavorce</Data>
+     </Span>
+    </ParPart>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>strana </Text>
+     <Data>$strana</Data>
+     <Text>)</Text>
+    </Span>
+   </ParPart>
+  </Par>
+  <ContainerPart>
+   <VisibleIf><![CDATA[!$kompaktniZobrazeni.valueOf()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Style>
+     <SpaceAfter resolution="combine">0.08cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>(</Text>
+    </Span>
+    <ParPart>
+     <VisibleIf><![CDATA[$textVZavorce.notEmpty()]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$textVZavorce</Data>
+     </Span>
+    </ParPart>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>strana </Text>
+     <Data>$strana</Data>
+     <Text>)</Text>
+    </Span>
+   </Par>
+  </ContainerPart>
+  <ContainerPart>
+   <VisibleIf><![CDATA[!$doplnujiciText.isEmpty()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Data>$doplnujiciText</Data>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </Container>
+</ContainerPart>

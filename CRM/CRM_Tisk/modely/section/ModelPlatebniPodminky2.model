@@ -1,0 +1,753 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container id="Platebni_podminky">
+  <Style parentName="SectionContainer"></Style>
+  <Par>
+   <Style parentName="SectionTitle"></Style>
+   <Span>
+    <Text>Platební podmínky</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>5.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.1cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Zálohy:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_BBP_SIPO.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>SIPO</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="LabelSpaceLeft"></Style>
+        <Text>Spojovací číslo SIPO: </Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Text></Text>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_SIPO"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.2cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.9cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_BBP_COLL.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text> přímé inkaso</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Style>
+      <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_BBP_PAYM_ORD.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>příkaz k úhradě</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="LabelSpaceLeft"></Style>
+        <Text>Číslo účtu:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_BANKACCOUNT">
+         <Style>
+          <Align>right</Align>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Style>
+        <Align>center</Align>
+       </Style>
+       <Span>
+        <Text>/</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Text></Text>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_BANKCODE"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>1.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.7cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Faktury:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Přeplatek:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_INV_DEP.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text> převod do záloh</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.2cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.9cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_INV_ACCOUNT.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text> převod na účet</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Style>
+      <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_BBP_PAYM_ORD.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>složenka "B"</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="LabelSpaceLeft"></Style>
+        <Text>Číslo účtu:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_OUTACCNO">
+         <Style>
+          <Align>right</Align>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Style>
+        <Align>center</Align>
+       </Style>
+       <Span>
+        <Text>/</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Text></Text>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_OUTACCBANK"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>1.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.7cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.2cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.9cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Nedoplatek:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.07cm" right="0.0cm" bottom="0.08cm" left="0.05cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_INV_COLL.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text> přímé inkaso</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Style>
+      <Padding top="0.07cm" right="0.05cm" bottom="0.08cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPartRef uri="modely\Checkbox.model">
+        <Param name="Value">$SZS_CHANGE_RECORD.SZS_CB_INV_A.valueOf()</Param>
+        <Param name="Variant">'MediumCentered'</Param>
+       </ParPartRef>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>příkaz k úhradě</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="LabelSpaceLeft"></Style>
+        <Text>Číslo účtu:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_INCACCNO">
+         <Style>
+          <Align>right</Align>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Style>
+        <Align>center</Align>
+       </Style>
+       <Span>
+        <Text>/</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Text></Text>
+        <InlineField description="" dataNode="$SZS_CHANGE_RECORD.SZS_INCACCBANK"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.9cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCombined">
+    <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Číslo účtu innogy:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField description="" dataNode="$SZS_CHANGE_RECORD.SZS_BANKNUMBER_SALES"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Style>
+        <Align>center</Align>
+       </Style>
+       <Span>
+        <Text>/</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$SZS_CHANGE_RECORD.SZS_BANKCODE_SALES"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[1]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Pro platby bankovním převodem si vyberte kód banky 0100, 0300 nebo 0800. </Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

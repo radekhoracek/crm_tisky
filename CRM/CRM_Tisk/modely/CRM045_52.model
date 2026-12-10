@@ -1,0 +1,42 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="\library\CRM_Tisk\layouty\CRM045_v52.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\CRM045Zaklad.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>10.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+   <entry name="/dataProviders/Metadata">
+      <SerializedDataProvider providerClass="de.kwsoft.mtext.format.dataprovider.MetadataNodeInstance">
+         <DataModelResourceName name=""/>
+         <NodeInst name="Metadata" value="">
+            <Children>
+               <NodeInst name="oms" value="">
+                  <Children>
+                     <NodeInst name="email" value="true"/>
+                  </Children>
+               </NodeInst>
+               <NodeInst name="general_header" value="">
+                  <Children>
+                     <NodeInst name="subject" value="Konec fixačního období"/>
+                  </Children>
+               </NodeInst>
+               <NodeInst name="email" value="">
+                  <Children>
+                     <NodeInst name="header" value="">
+                        <Children>
+                           <NodeInst name="logoUrl"
+                                     value="https://cdn-ml.net/f/WXoB/e_con_ZP_horaky_1300x400.jpg"/>
+                        </Children>
+                     </NodeInst>
+                  </Children>
+               </NodeInst>
+            </Children>
+         </NodeInst>
+      </SerializedDataProvider>
+   </entry>
+</content>

@@ -1,0 +1,49 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\Adobe\sablony\CRM045.template">
+ <DataDefinition>
+  <ParamDef name="campaign" ref="\\CRM\data\campaign.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\campaign.mapping" constantDataRef="">
+   <Description></Description>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="data\common.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="\\innogy\modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <DocumentPart>
+      <ForEach><![CDATA[$campaign.Customer.form]]></ForEach>
+      <DataDefinition></DataDefinition>
+      <DocumentPartRef>
+       <DataUri alternativeUri=""><![CDATA[$form.header.template_path]]></DataUri>
+       <Param name="form">$form</Param>
+      </DocumentPartRef>
+     </DocumentPart>
+     <DocumentPart>
+      <ForEach><![CDATA[$campaign.Customer.MetadataCustomer.ATTACHMENTS.ITEM]]></ForEach>
+      <DataDefinition></DataDefinition>
+      <DocumentPart>
+       <DataDefinition></DataDefinition>
+       <AttachmentSection>
+        <DataUri alternativeUri=""><![CDATA[$ITEM.NAME]]></DataUri>
+        <Style>
+         <OriginalPageSizes>true</OriginalPageSizes>
+        </Style>
+       </AttachmentSection>
+      </DocumentPart>
+     </DocumentPart>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common">$common</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

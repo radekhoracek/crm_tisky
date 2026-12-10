@@ -1,0 +1,250 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom" activeTestCase="testcase">
+ <TestCase name="testcase" includeInRegressionTool="false">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName="testcase">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="email">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="header">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="footer">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="main">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="width" valueChanged="fromDataSource">
+         <Value><![CDATA[number:680]]></Value>
+        </DataNode>
+        <DataNode name="widthLeftPerc" valueChanged="fromDataSource">
+         <Value><![CDATA[number:75]]></Value>
+        </DataNode>
+        <DataNode name="widthPadding" valueChanged="fromDataSource">
+         <Value><![CDATA[number:20]]></Value>
+        </DataNode>
+        <DataNode name="design_theme_color" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="State" valueChanged="fromDataSource">
+       <Value><![CDATA[string:Created]]></Value>
+      </DataNode>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+      <DataNode name="Editor">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="DefaultDocumentName" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="DefaultDocumentDescription" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="DocumentLanguage" valueChanged="fromDataSource">
+       <Value><![CDATA[string:]]></Value>
+      </DataNode>
+      <DataNode name="InitialDataBinding" valueChanged="fromDataSource">
+       <Value><![CDATA[string:\library\CRM_Tisk\modely\PodpisKinclFunkce.model.template]]></Value>
+      </DataNode>
+      <DataNode name="oms">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="sms" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="email" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="elfa" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="medium_type" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="export" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="parameters">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="SOURCE">
+         <Value><![CDATA[string:CRM]]></Value>
+        </DataNode>
+        <DataNode name="PROCESS">
+         <Value><![CDATA[string:Campaign]]></Value>
+        </DataNode>
+        <DataNode name="SMS_FROM">
+         <Value><![CDATA[string:420736370202]]></Value>
+        </DataNode>
+        <DataNode name="SUBJECT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CCM_ID">
+         <Value><![CDATA[string:testcase]]></Value>
+        </DataNode>
+        <DataNode name="SEND_AFTER">
+         <Value><![CDATA[date:Dec 12, 2025, 10:03:41 AM]]></Value>
+        </DataNode>
+        <DataNode name="PRIORITY">
+         <Value><![CDATA[number:10]]></Value>
+        </DataNode>
+        <DataNode name="STATUS_REPORT">
+         <Value><![CDATA[number:0]]></Value>
+        </DataNode>
+        <DataNode name="SPOOL_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CAMPAIGN_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_PATH">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_DATE">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_MERGE_LEVEL">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="COLOR_PRINT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="PRINT_SEND_TYPE">
+         <Value><![CDATA[string:OLZ]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_ESTAMP_CODE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_DOCTYPE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_COMPANY_NAME" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_SHRED_FROM_DATE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CPG_ID" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CPG_DESC" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="sender">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="phone" valueChanged="fromDataSource">
+        <Value><![CDATA[string:420736370202]]></Value>
+       </DataNode>
+       <DataNode name="name" valueChanged="fromDataSource">
+        <Value><![CDATA[string:innogy Energie, s.r.o.]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="general_header">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="source" valueChanged="fromDataSource">
+        <Value><![CDATA[string:CRM]]></Value>
+       </DataNode>
+       <DataNode name="process" valueChanged="fromDataSource">
+        <Value><![CDATA[string:Campaign]]></Value>
+       </DataNode>
+       <DataNode name="priority" valueChanged="fromDataSource">
+        <Value><![CDATA[number:10]]></Value>
+       </DataNode>
+       <DataNode name="subject" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="status_report" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="spool_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="campaign_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_path" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_date" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_merge_level" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="color_print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="send">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="eSignature" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="registered_letter" valueChanged="fromDataSource">
+         <Value><![CDATA[bool:false]]></Value>
+        </DataNode>
+        <DataNode name="envelopeType" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="previewConfirmation" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="printPriority" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ppChannel" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="notificationLevel" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="spoolNumber" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="sms">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="useGsm0338" valueChanged="fromDataSource">
+         <Value><![CDATA[bool:true]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </DataNode>
+    </Data>
+    <ContainerPartInstance partIndex="0">
+     <ContainerPartInstance partIndex="0"></ContainerPartInstance>
+    </ContainerPartInstance>
+   </RootPartInstance>
+  </Root>
+ </TestCase>
+</TestCases>

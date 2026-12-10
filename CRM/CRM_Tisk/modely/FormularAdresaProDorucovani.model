@@ -1,0 +1,252 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Adresa_pro_dorucovani">
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>138585.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>123000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>96750.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style>
+    <RowStyle>
+     <CellStyle>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+      <Border></Border>
+     </CellStyle>
+    </RowStyle>
+    <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+    <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Text>Adresa pro doručování</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <VerticalAlignment>center</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="FormText"></Style>
+        <InlineField dataNode="$form.parameters.CB_COR_CUST">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>stejná jako adresa zákazníka</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <VerticalAlignment>center</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Style>
+        <LeftIndent>0.75cm</LeftIndent>
+       </Style>
+       <Span>
+        <Style parentName="FormText"></Style>
+        <InlineField dataNode="$form.parameters.CB_COR_OTHER">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+        <Text></Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>jiná:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <VerticalAlignment>center</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="FormText"></Style>
+        <InlineField dataNode="$form.parameters.CB_COR_ODPK">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+        <Text></Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>odlišný příjemce korespondence</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>113835.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Titul, jméno, příjmení / Firma:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORNAME"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Adresa:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORADDRESSALL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>54659.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Telefon:*)</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORTEL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>E-mail:*)</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.COREMAIL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

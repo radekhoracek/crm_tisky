@@ -1,0 +1,127 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style>
+   <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+  </Style>
+  <Par>
+   <Style parentName="SectionTitle"></Style>
+   <Span>
+    <Text>SMLUVNÍ A TECHNICKÉ PODMÍNKY</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>42585.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>102750.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>210000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Produkt:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PRODGROUP"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Lhůta pro přijetí Nabídky a doručení podepsané Smlouvy:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.OFFERVALIDTO"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>71835.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>73500.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Účinnost Dodatku:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CONTRVALIDFROM"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

@@ -1,0 +1,279 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>50000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>138312.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>2.5cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>63750.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>3.2cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormBigger"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Kategorie:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField description="" dataNode="$form.parameters.CB_CUSTCAT_H">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel">
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Domácnost</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_CUSTCAT_B">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel">
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Maloodběratel</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+      </Style>
+      <Span>
+       <Text>Číslo Zákazníka:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTNUMB"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+      </Style>
+      <Span>
+       <Text>Číslo obj. Zákazníka:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>superscript</FontStyle>
+       </Style>
+       <Text>1)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.ORDER_NUM"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>110085.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormBigger"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Titul, jméno, příjmení / Firma:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTNAME"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>3.0cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>63000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>55500.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormBigger"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Datum narození / IČO:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTBDATEIC"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Zapsán v OR:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTREGISTER"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>50000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormBigger"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Adresa:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>superscript</FontStyle>
+       </Style>
+       <Text>2)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <ContainerPartRef uri="modely\part\CUSTPROXY_132_v01.model">
+  <Param name="form">$form</Param>
+  <Param name="form">$form</Param>
+ </ContainerPartRef>
+</ContainerPart>

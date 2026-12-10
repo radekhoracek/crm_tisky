@@ -1,0 +1,22 @@
+<Guidelines>
+ <Guidelines>
+  <Guideline position="56693" type="horizontal">
+   <AttachedIds>
+    <AttachedId>4</AttachedId>
+    <AttachedId>1</AttachedId>
+   </AttachedIds>
+  </Guideline>
+  <Guideline position="566929" type="horizontal">
+   <AttachedIds>
+    <AttachedId>1</AttachedId>
+    <AttachedId>0</AttachedId>
+   </AttachedIds>
+  </Guideline>
+  <Guideline position="42520" type="vertical">
+   <AttachedIds>
+    <AttachedId>4</AttachedId>
+    <AttachedId>1</AttachedId>
+   </AttachedIds>
+  </Guideline>
+ </Guidelines>
+</Guidelines>

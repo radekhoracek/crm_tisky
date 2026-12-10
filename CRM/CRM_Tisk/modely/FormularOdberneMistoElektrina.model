@@ -1,0 +1,120 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style>
+   <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+  </Style>
+  <Par>
+   <Style parentName="SectionTitle"></Style>
+   <Span>
+    <Text>Odběrné místo</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>35000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>165835.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <ParPart>
+        <VisibleIf><![CDATA[$form.parameters.COMMODITY.valueOf().toUpperCase() == "E"]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <Text>EAN:</Text>
+        </Span>
+       </ParPart>
+       <ParPart>
+        <VisibleIf><![CDATA[else]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <Text>EIC:</Text>
+        </Span>
+       </ParPart>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <ParPart>
+        <VisibleIf><![CDATA[$form.parameters.COMMODITY.valueOf().toUpperCase() == "E"]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <InlineField dataNode="$form.parameters.PREMEAN"></InlineField>
+        </Span>
+       </ParPart>
+       <ParPart>
+        <VisibleIf><![CDATA[else]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <InlineField dataNode="$form.parameters.PREMEIC"></InlineField>
+        </Span>
+       </ParPart>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par></Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>35000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Adresa:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PREMADDRESS"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

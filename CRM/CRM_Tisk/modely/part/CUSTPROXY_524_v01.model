@@ -1,0 +1,75 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>62750.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column></Column>
+   <Column></Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Zastoupen:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_PROXY1">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>statut. orgán</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_PROXY3">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>plná moc</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_PROXY2">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>ze zákona</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

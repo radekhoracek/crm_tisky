@@ -1,0 +1,30 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <DocumentPart>
+  <VisibleIf><![CDATA[$form.header.FROM_CAMPAIGN.valueOf()]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPartRef uri="modely\CRM008_20_formular.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+  <DocumentPartRef uri="modely\CRM008_20_smluvni_ujednani.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+ </DocumentPart>
+ <DocumentPart>
+  <VisibleIf><![CDATA[else]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPartRef uri="modely\CRM008_20_smluvni_ujednani.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+  <DocumentPartRef uri="modely\CRM008_20_formular.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+ </DocumentPart>
+ <DocumentPartRef uri="modely\Teploty.model">
+  <Param name="form" type="datanoderef">$form</Param>
+ </DocumentPartRef>
+</DocumentPart>

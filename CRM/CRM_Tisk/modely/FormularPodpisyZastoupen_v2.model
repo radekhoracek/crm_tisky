@@ -1,0 +1,287 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Podpisy">
+  <Style>
+   <SpaceBefore resolution="combine">0.4cm</SpaceBefore>
+  </Style>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>40000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>18000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>78755.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>56901.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>18000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>50000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>80000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell rowSpan="4">
+     <Style>
+      <BackgroundColor>rgb(0,0,0)</BackgroundColor>
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+      <VerticalAlignment>last</VerticalAlignment>
+     </Style>
+     <Container>
+      <Image uri="mtx:grafika/signature_title_plain.png">
+       <Style>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+        <Height>3.0cm</Height>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell colSpan="3">
+     <Container>
+      <Par>
+       <Span>
+        <Text>Datum podpisu Zákazníka:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="4">
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell colSpan="2">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.WHERE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.DATE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Zastoupen:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="3">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <Style>
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Image uri="mtx:grafika/black_triangle_plain.svg">
+       <Style>
+        <Width>0.6cm</Width>
+        <FillContainerWidth>false</FillContainerWidth>
+        <FillContainerHeight>false</FillContainerHeight>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell colSpan="2">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineSignature fieldId="PODPIS_ZAKANIKA">
+         <Style>
+          <Height>1.0cm</Height>
+         </Style>
+        </InlineSignature>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span></Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="3">
+     <Container>
+      <Style parentName="InputArea">
+       <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+      </Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CB_PROXY1">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+        <Text> statut. orgán</Text>
+       </Span>
+       <Span>
+        <Style>
+         <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1.5cm"></Margin>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_PROXY3">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+        <Text> plná moc</Text>
+       </Span>
+       <Span>
+        <Style>
+         <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1.5cm"></Margin>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_PROXY2">
+         <Style parentName="Checkbox"></Style>
+        </InlineField>
+        <Text> ze zákona</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell colSpan="3">
+     <Container>
+      <Par>
+       <Style>
+        <Align>left</Align>
+        <LineSpacing type="at_least" value="0.0cm"></LineSpacing>
+       </Style>
+       <Span>
+        <Text>Podpis Zákazníka</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="2">
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

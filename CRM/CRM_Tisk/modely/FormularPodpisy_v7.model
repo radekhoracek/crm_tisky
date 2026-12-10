@@ -1,0 +1,148 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Podpisy">
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>0.98cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>4.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>2.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>0.7cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>4.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form">
+    <RowStyle>
+     <CellStyle>
+      <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Padding>
+     </CellStyle>
+     <CellStyle name="Spacer">
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     </CellStyle>
+     <CellStyle name="LastCell">
+      <Padding top="0.05cm" right="0.3cm" bottom="0.05cm" left="0.05cm"></Padding>
+     </CellStyle>
+     <CellStyle name="IntroCell">
+      <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.05cm"></Padding>
+     </CellStyle>
+    </RowStyle>
+    <KeepTogether>true</KeepTogether>
+   </Style>
+   <Row>
+    <Cell>
+     <RowSpan><![CDATA[4]]></RowSpan>
+     <Style>
+      <Padding top="0.2cm" right="0.15cm" bottom="0.2cm" left="0.15cm"></Padding>
+     </Style>
+     <Container>
+      <Style>
+       <Height>2.8cm</Height>
+       <ContentRotation>90</ContentRotation>
+      </Style>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[2]]></ColSpan>
+     <Style parentName="IntroCell"></Style>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Zákazník - místo a datum:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style parentName="Spacer"></Style>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <Style>
+      <Padding top="0.05cm" right="0.0cm" bottom="0.05cm" left="0.05cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.WHERE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.DATE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style parentName="Spacer"></Style>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <ColSpan><![CDATA[2]]></ColSpan>
+     <Container>
+      <Style parentName="InputArea">
+       <Height>1.4cm</Height>
+      </Style>
+      <Par>
+       <Span></Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style parentName="Spacer"></Style>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <ColSpan><![CDATA[2]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Podpis/e-podpis/elektronická akceptace</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style parentName="Spacer"></Style>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

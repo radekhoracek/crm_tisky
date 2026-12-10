@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Mapping alwaysAddRootElement="true">
+   <DataModel root-path="">\\CRM\data\months.datamodel</DataModel>
+   <Rules>
+      <Rule copySubtree="false"
+            name="/months/MONTH1"
+            xpath="/form/parameters/*[starts-with(name(), 'MONTH1')]"/>
+      <Rule copySubtree="false"
+            name="/months/MONTH2"
+            xpath="/form/parameters/*[starts-with(name(), 'MONTH2')]"/>
+      <Rule copySubtree="false"
+            name="/months/MONTH3"
+            xpath="/form/parameters/*[starts-with(name(), 'MONTH3')]"/>
+      <Rule copySubtree="false"
+            name="/months/MONTH4"
+            xpath="/form/parameters/*[starts-with(name(), 'MONTH4')]"/>
+   </Rules>
+   <Params/>
+   <Namespaces/>
+</Mapping>

@@ -1,0 +1,36 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom">
+ <TestCase name="LEX_OZ2_konecFixObdobi_M2" includeInRegressionTool="false" isDefault="true">
+  <Root base="CRM">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\testy_CRM\CRM\email\LEX_OZ2_konecFixObdobi_M2.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+ <TestCase name="LEX_OZ1_CRM139_v04" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\testy_CRM\CRM\email\LEX_OZ1_CRM139_v04.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+</TestCases>

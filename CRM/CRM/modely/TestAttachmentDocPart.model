@@ -1,0 +1,50 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Container>
+   <Par>
+    <Span>
+     <Text>This is an M/Text model width some data from the root datasource.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>common.general_header.source: </Text>
+     <Data>$common.general_header.source</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>common.general_header.process: </Text>
+     <Data>$common.general_header.process</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>common.recipient.name1: </Text>
+     <Data>$common.recipient.name1</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>common.recipient.email_to.instance(0): </Text>
+     <Data>$common.recipient.email_to.instance(0)</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text></Text>
+    </Span>
+   </Par>
+  </Container>
+ </Section>
+</DocumentPart>

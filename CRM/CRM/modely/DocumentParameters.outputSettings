@@ -1,0 +1,22 @@
+<OutputSettings xmlns="urn:kwsoft:mtext:tonic:dom" staple="false">
+ <Parameters></Parameters>
+ <DataDefinition></DataDefinition>
+ <RendererMetadata></RendererMetadata>
+ <UserData></UserData>
+ <Target medium="PRINT">
+  <VisibleIf><![CDATA[$Metadata.oms.print == true]]></VisibleIf>
+  <Replacements></Replacements>
+  <Parameter>
+   <Name type="string"><![CDATA['CCM_ID']]></Name>
+   <Expression><![CDATA[$form.parameters.DOC_ID_BARCODE]]></Expression>
+  </Parameter>
+  <Parameter>
+   <Name type="string"><![CDATA['DOC_ID_BARCODE']]></Name>
+   <Expression><![CDATA[$form.header.doc_id_barcode]]></Expression>
+  </Parameter>
+  <Parameter>
+   <Name type="string"><![CDATA['XEROX_2D_CODE']]></Name>
+   <Expression><![CDATA[$form.COMMON.general_header.xerox_2d_code]]></Expression>
+  </Parameter>
+ </Target>
+</OutputSettings>

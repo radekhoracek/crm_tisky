@@ -1,0 +1,58 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="5.04cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="48190.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NadpisFormular">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="1.66cm" anchorSide="same"></Top>
+  <Right distance="156756.0mpt" anchorSide="same"></Right>
+  <Bottom distance="740976.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVlevoFormular">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="221953.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravoFormular">
+  <Left distance="13.18cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentNazev">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="29.02cm" anchorSide="same"></Top>
+  <Right distance="410740.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentVerze">
+  <Left distance="204944.0mpt" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="339308.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentKod">
+  <Left distance="10.36cm" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="212599.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10774.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentForm">
+  <Left distance="14.72cm" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="140599.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10774.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

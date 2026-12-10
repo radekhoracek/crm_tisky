@@ -1,0 +1,164 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom" activeTestCase="testcase">
+ <TestCase name="testcase" includeInRegressionTool="false">
+  <Root base="innogy-attachments">
+   <RootPartInstance partIndex="0" documentName="testcase">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="oms">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="sms" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="email" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="medium_type" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="parameters">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="SOURCE">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="PROCESS">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="SMS_FROM">
+         <Value><![CDATA[string:420736370202]]></Value>
+        </DataNode>
+        <DataNode name="SUBJECT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CCM_ID">
+         <Value><![CDATA[string:testcase]]></Value>
+        </DataNode>
+        <DataNode name="SEND_AFTER">
+         <Value><![CDATA[date:Jan 30, 2024, 4:03:27 PM]]></Value>
+        </DataNode>
+        <DataNode name="PRIORITY">
+         <Value><![CDATA[number:10]]></Value>
+        </DataNode>
+        <DataNode name="STATUS_REPORT">
+         <Value><![CDATA[number:0]]></Value>
+        </DataNode>
+        <DataNode name="SPOOL_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CAMPAIGN_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="useGsm0338" valueChanged="fromDataSource">
+       <Value><![CDATA[bool:true]]></Value>
+      </DataNode>
+      <DataNode name="sender">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="phone" valueChanged="fromDataSource">
+        <Value><![CDATA[string:420736370202]]></Value>
+       </DataNode>
+       <DataNode name="name" valueChanged="fromDataSource">
+        <Value><![CDATA[string:innogy Energie, s.r.o.]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="general_header">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="source" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="process" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="priority" valueChanged="fromDataSource">
+        <Value><![CDATA[number:10]]></Value>
+       </DataNode>
+       <DataNode name="subject" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="status_report" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="spool_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="campaign_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="system">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="testOnly" valueChanged="fromDataSource">
+        <Value><![CDATA[bool:false]]></Value>
+       </DataNode>
+       <DataNode name="isProd" valueChanged="fromDataSource">
+        <Value><![CDATA[bool:true]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="State" valueChanged="fromDataSource">
+       <Value><![CDATA[string:Created]]></Value>
+      </DataNode>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+      <DataNode name="Editor">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="DefaultDocumentName" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="DefaultDocumentDescription" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="DocumentLanguage" valueChanged="fromDataSource">
+       <Value><![CDATA[string:]]></Value>
+      </DataNode>
+      <DataNode name="InitialDataBinding" valueChanged="fromDataSource">
+       <Value><![CDATA[string:\library\innogy-attachments\modely\TestAttachmentDocPart.model.template]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+    <DocumentPartInstance partIndex="0">
+     <Data>
+      <DataNode name="common">
+       <DataNode name="general_header">
+        <DataNode name="coll_id" alreadyComputed="true"></DataNode>
+        <DataNode name="template_path">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="spool_id" alreadyComputed="true"></DataNode>
+        <DataNode name="spool_doc_count" alreadyComputed="true"></DataNode>
+        <DataNode name="termite_headers">
+         <DataNode name="header_list">
+          <Value><![CDATA[string:{}]]></Value>
+         </DataNode>
+        </DataNode>
+       </DataNode>
+       <DataNode name="recipient">
+        <DataNode name="houseNumResolved">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="email_to_list">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="email_cc_list">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="email_bcc_list">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </Data>
+     <DocumentPartInstance partIndex="0"></DocumentPartInstance>
+    </DocumentPartInstance>
+   </RootPartInstance>
+  </Root>
+ </TestCase>
+</TestCases>

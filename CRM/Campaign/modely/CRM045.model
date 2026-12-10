@@ -1,0 +1,272 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <OutputSettingsRef uri="modely\DocumentParameters.outputSettings"></OutputSettingsRef>
+  <Style>
+   <ContainerStyle>
+    <ParStyle parentName="Text"></ParStyle>
+   </ContainerStyle>
+   <StaticContainerStyle>
+    <ParStyle parentName="Text"></ParStyle>
+   </StaticContainerStyle>
+   <PageLayouts parentRef="\library\CRM\layouty\PruvodniDopisPlusBanner.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/innogy-logo.png">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Dorucenka</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text>*</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>DataMatrix</RegionRef>
+   </Style>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.doc_id_barcode.notEmpty()]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Image type="de.kwsoft.mtext.tonic.barcode">
+     <InlineImageData><![CDATA[<Barcode>
+<Input>$DOC_ID_BARCODE</Input>
+<Size>3</Size>
+<TilesizeX>1</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>ECC200</Code>
+</Barcode>]]></InlineImageData>
+     <InlineImageParams>
+      <InlineImageParam name="DOC_ID_BARCODE"><![CDATA[$form.parameters.DOC_ID_BARCODE]]></InlineImageParam>
+     </InlineImageParams>
+     <Style>
+      <FillContainerWidth>true</FillContainerWidth>
+      <FillContainerHeight>true</FillContainerHeight>
+     </Style>
+    </Image>
+   </ContainerPart>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Barcode</RegionRef>
+   </Style>
+   <Image type="de.kwsoft.mtext.tonic.barcode">
+    <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>1</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>CODE128</Code>
+</Barcode>]]></InlineImageData>
+    <InlineImageParams>
+     <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+    </InlineImageParams>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style parentName="StaticContainerAddress">
+    <RegionRef>AdresaPrijemce</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORNAME</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS1</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS2</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style parentName="StaticContainerAddress">
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+     <Margin top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.WHERE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style parentName="StaticContainerAddress">
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.DATE</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style parentName="ContainerCoverLetter">
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CUSTTITLELET</Data>
+     <Text>,</Text>
+    </Span>
+   </Par>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A15' && ['99'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_v99_A15.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A13' && ['100'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_v100_A13.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A13' && ['102'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_v102_A13.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A15' && ['103'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_v103_A15.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A16' && ['104'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_v104_A16.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A15' && !['99','103'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_A15.model">
+     <Param name="form">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A13' && !['100','102'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_A13.model">
+     <Param name="form">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A16' && !['104'].includes(String($form.header.verze_alc))]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <ContainerPartRef uri="modely\CRM045_A16.model">
+     <Param name="form">$form</Param>
+    </ContainerPartRef>
+   </ContainerPart>
+   <Par>
+    <Span>
+     <Text>Vaše innogy</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style parentName="ParDetails">
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Nedílnou součástí tohoto dopisu jsou přílohy:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style parentName="ParDetails"></Style>
+    <Span>
+     <Text>	-	Podmínky pokračování smlouvy</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style parentName="ParDetails"></Style>
+    <Span>
+     <Text>	-	Ceník
+</Text>
+    </Span>
+   </Par>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.header.template=='A13']]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Par>
+     <Style>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <Hyphenation>false</Hyphenation>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>* Smlouva se v části „Cenové podmínky“ mění tak, že tam, kde se v ní v rámci sjednání ceny pro prolongaci stanoví, že taková cena bude určena platným ceníkem ve Vaší Smlouvě definované produktové řady platným v kalendářním měsíci, jenž předchází kalendářní měsíc, do něhož spadá poslední den příslušného období trvání Smlouvy, se toto pravidlo neuplatní, ruší se a nahrazuje se novým ujednáním, že taková cena pro prolongaci bude určena ceníkem ve Vaší Smlouvě definovaného produktu platným pro prolongace smluv na dobu určitou a/nebo veřejné nabídky na uzavření smlouvy na dobu určitou v den, který o dva měsíce předchází poslední den příslušného období trvání Smlouvy, a který bude zveřejněn nejpozději k takovému dni na webu innogy.cz v sekci Ceníky a obchodní podmínky. Zákazník je povinen se s tímto ceníkem seznámit do 20. dne před takovým posledním dnem příslušného období trvání Smlouvy. Veškerá ujednání Smlouvy nedotčená shora uvedenou změnou zůstávají nadále platná.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <Hyphenation>false</Hyphenation>
+       <FontSize>7.0pt</FontSize>
+       <FontStyle>italics</FontStyle>
+      </Style>
+      <Text>Pozn. Jedná se o změnu smluvních podmínek vyvolanou změnou právního předpisu, která je ve prospěch zákazníka, právo na výpověď smlouvy tedy v takovém případě zákazníkovi ze zákona nenáleží.</Text>
+     </Span>
+    </Par>
+   </ContainerPart>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Banner</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\mPsInfo.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka_logo</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>false</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

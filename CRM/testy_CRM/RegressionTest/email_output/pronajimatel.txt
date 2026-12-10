@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Innogy</title>
+<!--[if gte mso 9]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+<!--Mailnatives builder [2.0];2234;2.3.8;2.3.4;21/5/2025 13:17:45--><style type="text/css">:root {
+color-scheme: light dark;
+supported-color-schemes: light dark;
+}
+html, body {
+margin: 0 auto !important;
+padding: 0 !important;
+height: 100% !important;
+width: 100% !important;
+mso-hyphenate: none;
+}
+* {
+-ms-text-size-adjust: 100%;
+-webkit-text-size-adjust: 100%;
+}
+div[style*="margin: 16px 0"] {
+margin: 0 !important;
+}
+#MessageViewBody, #MessageWebViewDiv {
+width: 100% !important;
+}
+table, td {
+mso-table-lspace: 0pt !important;
+mso-table-rspace: 0pt !important;
+}
+th {
+font-weight: normal;
+}
+table {
+border-spacing: 0 !important;
+border-collapse: collapse !important;
+table-layout: fixed !important;
+margin: 0 auto !important;
+}
+a {
+text-decoration: none;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a[x-apple-data-detectors], .unstyle-auto-detected-links a, .aBn {
+border-bottom: 0 !important;
+cursor: default !important;
+color: inherit !important;
+text-decoration: none !important;
+font-size: inherit !important;
+font-family: inherit !important;
+font-weight: inherit !important;
+line-height: inherit !important;
+}
+.im {
+color: inherit !important;
+}
+.a6S {
+display: none !important;
+opacity: 0.01 !important;
+}
+img.g-img+div {
+display: none !important;
+}
+.dark-img {
+display: none !important;
+}
+.button-td, .button-a {
+transition: all 100ms ease-in;
+}
+.button-td-primary:hover, .button-a-primary:hover {
+background: #b9280a !important;
+border-color: #b9280a !important;
+}
+.button-td-secondary:hover, .button-a-secondary:hover {
+background: #00875a !important;
+border-color: #00875a !important;
+}
+.button-td-tertiary:hover, .button-a-tertiary:hover {
+background: #143c8c !important;
+border-color: #143c8c !important;
+}
+[data-ogsc] .dark-img {
+display: block !important;
+}
+[data-ogsc] .light-img {
+display: none !important;
+}
+@media screen and (max-width: 650px) {
+.email-container {
+width: 100% !important;
+margin: auto !important;
+}
+.stack-column,
+.stack-column-center {
+display: block !important;
+width: 100% !important;
+max-width: 100% !important;
+direction: ltr !important;
+}
+.stack-column-center {
+text-align: center !important;
+}
+.center-on-narrow {
+text-align: center !important;
+display: block !important;
+margin-left: auto !important;
+margin-right: auto !important;
+float: none !important;
+}
+table.center-on-narrow {
+display: inline-block !important;
+}
+.fu-img img {
+height: auto !important;
+}
+.half img {
+height: 100px !important;
+width: 100px !important;
+}
+}
+@media only screen and (min-device-width: 414px) {
+u~div .email-container {
+min-width: 414px !important;
+}
+}
+@media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+u~div .email-container {
+min-width: 375px !important;
+}
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+u~div .email-container {
+min-width: 320px !important;
+}
+}
+@media screen and (prefers-color-scheme:dark) {
+h1,
+p,
+ul,
+li {
+color: #ffffff !important;
+}
+.email-body {
+background-color: #151515 !important;
+color: #ffffff !important;
+}
+.email-container td {
+background-color: #151515 !important;
+color: #ffffff !important;
+}
+.email-container p {
+background-color: #151515 !important;
+color: #ffffff !important;
+}
+.email-container B {
+background-color: #151515 !important;
+color: #ffffff !important;
+}
+.dark-img {
+display: block !important;
+}
+.light-img {
+display: none !important;
+}
+}
+</style><!--Mailnatives builder [2.0.1];2454;2.3.9;2.3.4;9/4/2026 15:30:7--></head>
+<body class="email-body" width="100%" style="margin:0;padding:0 !important;mso-line-height-rule:exactly;background-color:#eeecec">
+<center class="email-body" role="article" aria-roledescription="email" lang="cs" style="width:100%;background-color:#eeecec">
+<!--[if mso | IE]>
+<table class="email-body" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #eeecec;">
+<tr>
+<td>
+<![endif]-->
+<div style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family:Inter,arial,sans-serif">&#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847; &#847;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="650" style="margin:auto" class="email-container">
+<tr>
+<td style="padding:11px 11px 11px 20px;background-color:#64b42d" bgcolor="rgb(100, 180, 45)">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="rtl" width="100%">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<th width="23.33%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="padding:0">
+<a href="https://www.innogy.cz/" style="text-decoration:none;text-decoration:none !important; display: inline;" target="_blank">
+<img src="https://cdn-ml.net/f/WXoB/780/logo-s-ramem-190x190-negativni.png" width="100" height="100" alt="logo_innogy" border="0" class="center-on-narrow" style="height:auto;font-family:Verdana, sans-serif;font-size:14px;line-height:14px;color:#ffffff">
+</a>
+</td>
+</tr>
+</table>
+</th>
+<th width="76.66%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="font-family:Verdana, sans-serif;font-size:30px;line-height:38px;color:#ffffff;padding:0px;text-align:left" class="center-on-narrow">
+<h1 style="margin:0px 0px 10px;font-family:Verdana, sans-serif;font-size:28px;line-height:38px;color:rgb(255, 255, 255);font-weight:bold">Nové exkluzivní výhody pro Vás</h1>
+</td>
+</tr>
+</table>
+</th>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="background-color:#ffffff" bgcolor="rgb(255, 255, 255)">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+<tr>
+<td style="padding:20px 20px 0px;font-family:Verdana, sans-serif;font-size:14px;line-height:22px;color:rgb(60, 55, 50)">
+<p style="margin:0 0 20px;color:#3c3732">Vážený Pane Olszowy,
+<br><br>vítáme Vás mezi uživateli služby innogy pro pronajímatele k&nbsp;odběrnému místu&nbsp;859182400403324135. Díky tomu můžete čerpat řadu exkluzivních výhod. <br><br>
+Dobře si přečtěte (a&nbsp;případně uschovejte) informace níže, budou se Vám v&nbsp;budoucnu hodit.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td dir="ltr" width="100%" style="padding:10px 20px 0px;background-color:rgb(255, 255, 255);border-color:rgb(100, 180, 45);border-style:solid;border-width:1px" bgcolor="rgb(255, 255, 255)"><p style="width: 100%; min-height: 10px; font-size: 14px; line-height: 22px; padding-top: 0px; margin: 0px;"><b style="font-family:verdana, sans-serif;font-size:14px;line-height:1px;color:rgb(60, 55, 50)" class="center-on-narrow" color="rgb(60, 55, 50)">Využijte právo na přednostní obsluhu:</b></p>
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<th width="8.33%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="padding:0 10px">
+<img src="https://cdn-ml.net/f/WXoB/innogy_picto_phone_p_RGB.png" width="31" height="31" alt="telefon" border="0" class="center-on-narrow" style="height:auto;font-family:Verdana, sans-serif;font-size:14px;line-height:14px;color:#3c3732">
+</td>
+</tr>
+</table>
+</th>
+<th width="91.66%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="font-family:Verdana, sans-serif;font-size:14px;line-height:22px;color:#3c3732;padding:10px;text-align:left" class="center-on-narrow">
+<p style="margin:0;color:#3c3732" color="#3c3732">Na zákaznické lince <b>800&nbsp;11&nbsp;33&nbsp;55</b>
+<br>volejte z&nbsp;telefonního čísla evidovaného u&nbsp;innogy
+</p>
+</td>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th width="8.33%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="padding:0 10px">
+<img src="https://cdn-ml.net/f/WXoB/innogy_picto_envelope_at_p_RGB.png" width="31" height="31" alt="e-mail" border="0" class="center-on-narrow" style="height:auto;font-family:Verdana, sans-serif;font-size:14px;line-height:14px;color:#3c3732">
+</td>
+</tr>
+</table>
+</th>
+<th width="91.66%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="font-family:Verdana, sans-serif;font-size:14px;line-height:22px;color:#3c3732;padding:10px;text-align:left" class="center-on-narrow">
+<p style="margin:0;color:#3c3732" color="#3c3732">E-mailem
+<br>Vaši zprávu vyřídíme přednostně, pokud v&nbsp;předmětu uvedete <b>„Pronajímatel“</b>
+</p>
+</td>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th width="8.33%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="padding:0 10px">
+<img src="https://cdn-ml.net/f/WXoB/innogy_picto_home_large_p_RGB.png" width="31" height="31" alt="pobocka" border="0" class="center-on-narrow" style="height:auto;font-family:Verdana, sans-serif;font-size:14px;line-height:14px;color:#3c3732">
+</td>
+</tr>
+</table>
+</th>
+<th width="91.66%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="font-family:Verdana, sans-serif;font-size:14px;line-height:22px;color:#3c3732;padding:10px;text-align:left" class="center-on-narrow">
+<p style="margin:0;color:#3c3732" color="#3c3732">Na vybraných pobočkách
+<br>ve vyvolávacím systému zvolte volbu „<b>Objednaní zákazníci</b>“&nbsp;a&nbsp;poté volbu <b>„Pronajímatel“</b>
+</p>
+</td>
+</tr>
+</table>
+</th>
+</tr>
+</table>
+</td>
+</tr><tr>
+<td style="background-color:#ffffff" bgcolor="rgb(255, 255, 255)">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+<tr>
+<td style="padding:20px;font-family:Verdana, sans-serif;font-size:14px;line-height:22px;color:#3c3732">
+<p style="margin:0 0 20px;color:#3c3732"><b>Mějte platby nájemníků pod kontrolou</b><br>Pokud máte podepsanou Dohodu o&nbsp;informování o&nbsp;pohledávkách nájemce, budeme Vám zdarma zasílat informace o&nbsp;případných problémových platbách Vašeho nájemníka.</p>
+<p style="margin:0 0 20px;color:#3c3732"><b>Řešení pro přechodné období</b> <br>Nastane-li situace, kdy Váš nájemník odejde, připravíme Vám nabídku na míru –&nbsp;např. pro přepsání smlouvy na Vás nebo možnost snížení záloh na minimum, pokud Vaše nemovitost zůstane na čas prázdná apod. Stačí, když nám dáte vědět.</p>
+<p style="margin:0 0 20px;color:#3c3732"><b>Pomůžeme Vám s vyúčtováním</b> <br>Energie jsou vždy psané na Vás jako pronajímatele? Po skončení nájmu Vám na základě Vašeho požadavku připravíme přehled spotřeby za přesné období, kdy nemovitost užíval nájemník. Vyúčtování mezi Vámi tak vyřešíte jednoduše a spravedlivě.</p>
+<p style="margin:0 0 20px;color:#3c3732"><br>Věříme, že nové služby přispějí k&nbsp;Vaší spokojenosti.
+<br><br>Děkujeme, že jste s&nbsp;námi.
+<br><br>
+<b style="font-size:16px">Vaše innogy</b>
+</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="650" style="margin:auto" class="email-container">
+<tr>
+<td dir="ltr" width="100%" style="padding:2px 10px 10px;background-color:rgb(238, 236, 236)" bgcolor="rgb(238, 236, 236)">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<th width="76.66%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="font-family:Verdana, sans-serif;font-size:12px;line-height:15px;color:#3c3732;padding:10px;text-align:left">
+<p style="margin:0 0 10px 0">Tento e-mail Vám byl zaslán jako servisní sdělení na základě služby&nbsp;jménem společnosti innogy Energie,&nbsp;s.r.o., Limuzská 3135/12, 100&nbsp;00 Praha&nbsp;10, IČ:&nbsp;49903209, zápis v&nbsp;OR: Městský soud v&nbsp;Praze, oddíl&nbsp;C, vložka 220583.<br><br>Bližší informace o&nbsp;zpracování osobních údajů <a href="https://www.innogy.cz/ochrana-osobnich-udaju/?utm_source=crm&amp;utm_medium=email&amp;utm_campaign=CCM" target="_blank" style="color: rgb(245, 155, 0); text-decoration:none;text-decoration:none !important; display: inline;">naleznete zde</a>.<br><br>Kód pro komunikaci: 9512938371</p>
+</td>
+</tr>
+</table>
+</th>
+<th width="23.33%" class="stack-column-center">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td dir="ltr" valign="top" style="padding:0 10px">
+<img src="https://cdn-ml.net/f/WXoB/sirka292px_innogy-a-endorsement.png" alt="logo_innogy" border="0" class="light-img center-on-narrow" style="height:auto;font-family:Verdana, sans-serif;font-size:14px;line-height:14px;color:rgb(255, 255, 255);width:100px" width="100" height="67"><!--[if !mso]><! --><img class="dark-img" src="https://cdn-ml.net/f/WXoB/logo-s-ramem-309x190-negativni_innogy%20a%20MVM.png" width="120" height="74" alt="logo_innogy" style="width:100%;max-width:120px;height:auto;margin:auto;display:none" border="0"><!--<![endif]-->
+</td>
+</tr>
+</table>
+</th>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<!--[if mso | IE]>
+</td>
+</tr>
+</table>
+<![endif]-->
+</center>
+</body></html>

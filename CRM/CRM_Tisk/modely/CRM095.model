@@ -1,0 +1,843 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="textAreaAdresa1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CORNAME + "\n" +
+$form.parameters.CORADDRESS1 +
+java.lang.System.lineSeparator() +
+$form.parameters.CORADDRESS2]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM_Individualni_heads.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text></Text>
+     <Data>$form.parameters.HEADER1</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text></Text>
+     <Data>$form.parameters_raw.HEADER2</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\section\ZakaznikObchodnikAdresaMatrixSpotreba.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Table>
+    <Columns></Columns>
+    <Style parentName="Bez ohraniceni">
+     <Border>
+      <Left width="426.0mpt" color="rgb(0,0,0)" style="none"></Left>
+      <Top width="426.0mpt" color="rgb(0,0,0)" style="none"></Top>
+      <Right width="426.0mpt" color="rgb(0,0,0)" style="none"></Right>
+      <Bottom width="0.05cm" color="rgb(0,0,0)" style="solid"></Bottom>
+     </Border>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Border>
+        <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+        <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+        <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+        <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+       </Border>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Údaje pro korespondenci</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>139457.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Bez ohraniceni">
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.3cm" left="0.0mpt"></Margin>
+    </Style>
+    <Row>
+     <Style>
+      <BreakBefore>none</BreakBefore>
+     </Style>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Titul, jméno, příjmení / obchodní firma: </Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Data>$form.parameters.CORNAME</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns></Columns>
+    <Style parentName="Bez ohraniceni">
+     <RowStyle>
+      <CellStyle>
+       <Padding top="0.1cm" right="0.0cm" bottom="0.1cm" left="0.0cm"></Padding>
+       <Border>
+        <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+        <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+        <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+        <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+       </Border>
+      </CellStyle>
+     </RowStyle>
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+     <Border>
+      <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+     </Border>
+    </Style>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Ulice: </Text>
+         <Data>$form.parameters.CORSTREET</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Číslo pop./orient.: </Text>
+         <Data>$form.parameters.CORSTRNUMBER</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Obec: </Text>
+         <Data>$form.parameters.CORCITY</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>PSČ: </Text>
+         <Data>$form.parameters.CORPOSTALCODE</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Tel. č.1: </Text>
+         <Data>$form.parameters.CUSTTEL1</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Tel. č.2: </Text>
+         <Data>$form.parameters.CUSTTEL2</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Fax: </Text>
+         <Data>$form.parameters.FAX</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Email: </Text>
+         <Data>$form.parameters.CUSTEMAIL</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>E - faktura: </Text>
+         <Data>$form.parameters.CUSTEINVOICE</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <ContainerPart resolvedUri="modely\PlainEditableMultiline.model">
+    <DataDefinition>
+     <DataNodeDef name="ValuePlain">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+  return String(input)
+    .replace(/<br\s*\/?>/gi, "\r\n")
+    .replace(/<\/p\s*>/gi, "\r\n\r\n")
+    .replace(/<[^>]+>/g, "")
+    .trim();
+}
+
+htmlToPlainText($Value.valueOf());]]></Script>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+     </DataNodeDef>
+     <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+      <Output text-prefix="" text-suffix=""></Output>
+      <ResolvedParams>
+       <Param type="datanoderef"><![CDATA[$form]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="Value">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA[$form.parameters.BODY]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <SpanStyle>
+         <FontSize>8.0pt</FontSize>
+         <FontFamily>Arial</FontFamily>
+        </SpanStyle>
+       </Style>
+       <Span>
+        <InlineField dataNode="$ValuePlain">
+         <DynamicStyles>
+          <DynamicStyleRef></DynamicStyleRef>
+         </DynamicStyles>
+         <Style parentName="AllowInput" fieldType="editfield">
+          <Multiline>true</Multiline>
+          <SuppressScrollbar>true</SuppressScrollbar>
+          <Height>5.8cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </ContainerPart>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>37016.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>62226.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>58976.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>57393.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>26316.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>71643.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Bez ohraniceni">
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     <Border>
+      <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+     </Border>
+    </Style>
+    <Row>
+     <Style>
+      <Border>
+       <Top width="0.03cm" color="rgb(0,0,0)" style="solid"></Top>
+      </Border>
+     </Style>
+     <Cell>
+      <Container>
+       <Style>
+        <Margin top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Margin>
+       </Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text> Datum:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Style>
+         <Margin top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+        </Style>
+        <Span>
+         <Text></Text>
+         <InlineField dataNode="$form.parameters.ORDERDATE">
+          <Style parentName="AllowInput"></Style>
+         </InlineField>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <Margin top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Margin>
+         </Style>
+         <Text> </Text>
+        </Span>
+        <Span>
+         <Style>
+          <Margin top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Margin>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Hodina: od:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+         <InlineField dataNode="$form.parameters.ORDERTIMEFROM">
+          <Style parentName="AllowInput">
+           <Margin top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+          </Style>
+         </InlineField>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Style>
+        <Margin top="0.05cm" right="0.05cm" bottom="0.05cm" left="0.05cm"></Margin>
+       </Style>
+       <Par>
+        <Span>
+         <Text> </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>do:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+         <InlineField dataNode="$form.parameters.ORDERTIMETO">
+          <Style parentName="AllowInput">
+           <Margin top="0.05cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+          </Style>
+         </InlineField>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns></Columns>
+    <Style>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.0cm" right="0.0cm" bottom="0.1cm" left="0.0cm"></Padding>
+       <Border>
+        <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+        <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+        <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+        <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+       </Border>
+      </Style>
+      <Container>
+       <Style>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+       </Style>
+       <ContainerPart resolvedUri="modely\DynamicContent.model">
+        <DataDefinition>
+         <ParamDef name="style" provided="true">
+          <Description></Description>
+          <Input text-prefix="" text-suffix=""></Input>
+          <Output text-prefix="" text-suffix=""></Output>
+          <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+           <Values></Values>
+          </Validation>
+         </ParamDef>
+         <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+          <Output text-prefix="" text-suffix=""></Output>
+          <ResolvedParams>
+           <Param type="datanoderef"><![CDATA[$form]]></Param>
+          </ResolvedParams>
+         </DataNodeDef>
+         <DataNodeDef name="content">
+          <Description></Description>
+          <Input text-prefix="" text-suffix=""></Input>
+          <Output text-prefix="" text-suffix=""></Output>
+          <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+           <Values></Values>
+          </Validation>
+          <ResolvedParams>
+           <Param><![CDATA[$form.parameters.texty.BODY1]]></Param>
+          </ResolvedParams>
+         </DataNodeDef>
+        </DataDefinition>
+        <ContainerPart>
+         <DataDefinition></DataDefinition>
+         <Container id="">
+          <Style>
+           <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+          </Style>
+          <ContainerPart resolvedUri="&lt;ContainerPart&gt;&lt;Par&gt;&lt;Style&gt;&lt;Margin bottom=&quot;0pt&quot; top=&quot;0pt&quot;...">
+           <DataDefinition></DataDefinition>
+           <ContainerPart>
+            <DataDefinition></DataDefinition>
+            <Par>
+             <Style>
+              <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+              <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+             </Style>
+             <Span>
+              <Style>
+               <FontSize>8.0pt</FontSize>
+              </Style>
+              <Text>Tato Dohoda je vyhotovena ve dvou shodných výtiscích, z nichž po podpisu obou účastníků obdrží jedno vyhotovení Zákazník a jedno vyhotovení Obchodník.</Text>
+             </Span>
+             <Span>
+              <Text>
+</Text>
+             </Span>
+            </Par>
+           </ContainerPart>
+          </ContainerPart>
+         </Container>
+        </ContainerPart>
+       </ContainerPart>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>99542.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>40043.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>71776.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>46176.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Bez ohraniceni">
+     <Border>
+      <Bottom width="426.0mpt" color="rgb(0,0,0)" style="solid"></Bottom>
+     </Border>
+    </Style>
+    <Row>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Data>$form.parameters.WHERE</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>dne:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Data>$form.parameters.DATE</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Cell>
+      <ColSpan><![CDATA[3]]></ColSpan>
+      <Container>
+       <Par>
+        <Span>
+         <InlineSignature>
+          <Style>
+           <Border>
+            <Top width="426.0mpt" color="rgb(0,0,0)" style="none"></Top>
+           </Border>
+           <Height>0.6cm</Height>
+          </Style>
+         </InlineSignature>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <InlineSignature>
+          <Style>
+           <Height>0.6cm</Height>
+          </Style>
+         </InlineSignature>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row>
+     <Style>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.2cm" left="0.0mpt"></Padding>
+     </Style>
+     <Cell>
+      <ColSpan><![CDATA[3]]></ColSpan>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Podpis Zákazníka </Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>Podpis</Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text> za Obchodníka</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>(na základě plných mocí) </Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

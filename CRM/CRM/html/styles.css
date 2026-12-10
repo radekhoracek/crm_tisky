@@ -1,0 +1,127 @@
+div#content p {
+	font-size: 14px;
+	line-height: 22px;
+	font-family: Verdana, Arial, sans-serif !important;
+	mso-margin-top-alt: 16px;
+	margin-top: 16px;
+	margin-right: 0;
+	margin-bottom: 16px;
+	margin-left: 0;
+}
+
+div*
+{
+	font-family: Verdana, Arial, sans-serif !important;
+}
+
+a:link {
+	text-decoration: none !important;
+	color:rgb(255, 140, 0) !important;
+}
+
+a:visited {
+	text-decoration: none !important;
+	color:rgb(255, 140, 0) !important;
+}
+
+a.button-link {
+	color: #fff;
+}
+
+a.button-link:visited {
+	color: white !important;
+}
+
+@media (max-width: 513px) {
+	.leftBlock {
+		max-width: unset !important;
+	}
+	
+		#signature {
+			color: ${themeColor} !important;
+		}
+}
+
+@media (max-width: 680px) {
+	#sectionImage img {
+		width: 100%;
+		height: auto;
+	}
+}
+
+#sHeader
+{
+	height: 220px !important;
+}
+#sHeader tr*
+{
+	
+	Padding: 0px 0px 0px 0px !important;
+}
+#header 
+{
+	
+	Padding: 0px 0px 0px 0px !important;
+}
+#srdceObr
+{
+	height: 45px !important;
+	width: 45px !important;
+	
+}
+#portalObr
+{
+	height: 37px !important;
+	width: 55px !important;
+	
+}
+#prasatkoObr
+{
+	height: 45px !important;
+	width: 55px !important;
+	
+}
+#PS 
+{
+	background-color:rgb(224,224,224) !important;
+}
+#content table #PS table
+{
+	padding: 0px 0px 0px 0px !important;
+	text-align: center !important;
+}
+#title
+{
+	display:none !important;
+}
+#PS #textOdkazy a
+{
+	text-decoration: none !important;
+	color:rgba(255, 140, 0, 1.0) !important;
+}
+#vaseInnogy #section span
+{
+	color: black !important;
+}
+
+#footer a:link, #footer a:visited
+{
+	text-decoration: none !important;
+	color:rgba(255, 140, 0, 1.0) !important;
+}
+#portalTextFialova
+{
+	color: rgb(122,15,98) !important;
+}
+
+#prasatkoTextZelena
+{
+	color: rgb(105,182,51) !important;
+}
+
+
+#srdceTextRuzova
+{
+	color: rgb(229,32,104) !important;
+}
+

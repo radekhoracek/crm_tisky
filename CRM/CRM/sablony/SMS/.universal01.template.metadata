@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+   <entry name="/dataProviders/Metadata">
+      <SerializedDataProvider providerClass="de.kwsoft.mtext.format.dataprovider.MetadataNodeInstance">
+         <DataModelResourceName name=""/>
+         <NodeInst name="Metadata" value="">
+            <Children>
+               <NodeInst name="oms" value="">
+                  <Children>
+                     <NodeInst name="sms" value="true"/>
+                  </Children>
+               </NodeInst>
+               <NodeInst name="sender" value="">
+                  <Children>
+                     <NodeInst name="phone" value="420736370604"/>
+                     <NodeInst name="name" value="innogy"/>
+                  </Children>
+               </NodeInst>
+               <NodeInst name="general_header" value="">
+                  <Children>
+                     <NodeInst name="source" value="MAIL"/>
+                  </Children>
+               </NodeInst>
+            </Children>
+         </NodeInst>
+      </SerializedDataProvider>
+   </entry>
+</content>

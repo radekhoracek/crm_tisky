@@ -1,0 +1,114 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <ForEach><![CDATA[$Customer.MetadataCustomer.ATTACHMENTS.ITEM]]></ForEach>
+ <DataDefinition>
+  <ParamDef name="Customer" ref="\\CRM\data\customer.datamodel"></ParamDef>
+ </DataDefinition>
+ <OutputSettings staple="false">
+  <Parameters></Parameters>
+  <DataDefinition></DataDefinition>
+  <RendererMetadata></RendererMetadata>
+  <UserData></UserData>
+  <Target instanceIdExpression="$ITEM.IDX" medium="PRINT" outputPaging="paged">
+   <Replacements></Replacements>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_1']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.name1]]></Expression>
+   </Parameter>
+   <Parameter>
+    <ForEach></ForEach>
+    <Name type="string"><![CDATA['ADR_2']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.name2]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_3']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.street]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_4']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.houseNumResolved]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_5']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.city1]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_6']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.post_code1]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['ADR_7']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.recipient.country]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['COLL_SEQ']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.coll_seq]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['COLL_ID']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.coll_id]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['SPOOL_ID']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.SPOOL_ID]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['CAMPAIGN_ID']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.CAMPAIGN_ID]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['PROCESS']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.PROCESS]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['SOURCE']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.SOURCE]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['HEADERS']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.termite_headers.header_list]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['TEMPLATE']]></Name>
+    <Expression><![CDATA[$Metadata.InitialDataBinding]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['STATUS_REPORT']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.STATUS_REPORT]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['STATUS_TARGET']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.status_target]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['SPOOL_DOC_COUNT']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.spool_doc_count]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['CCM_ID']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.ccm_id]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['COLOR_PRINT']]></Name>
+    <Expression><![CDATA[$Metadata.oms.parameters.COLOR_PRINT]]></Expression>
+   </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['DUPLEX_MODE']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.duplex]]></Expression>
+   </Parameter>
+  <Parameter>
+   <Name type="string"><![CDATA['PRINT_SEND_TYPE']]></Name>
+   <Expression><![CDATA[$Metadata.oms.parameters.PRINT_SEND_TYPE]]></Expression>
+  </Parameter>
+   <Parameter>
+    <Name type="string"><![CDATA['COLL_DOC_COUNT']]></Name>
+    <Expression><![CDATA[$Customer.form.COMMON.general_header.coll_doc_count]]></Expression>
+   </Parameter>
+  </Target>
+ </OutputSettings>
+ <AttachmentSection>
+  <DataUri alternativeUri=""><![CDATA[$ITEM.NAME]]></DataUri>
+  <Style>
+   <OriginalPageSizes>true</OriginalPageSizes>
+  </Style>
+ </AttachmentSection>
+</DocumentPart>

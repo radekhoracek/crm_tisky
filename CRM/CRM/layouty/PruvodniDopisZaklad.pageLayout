@@ -1,0 +1,28 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="\library\innogy\layouty\adresa_prijemce.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Misto">
+  <Left distance="234710.0mpt" anchorSide="same"></Left>
+  <Top distance="228045.0mpt" anchorSide="same"></Top>
+  <Right distance="182550.0mpt" anchorSide="same"></Right>
+  <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Datum">
+  <Left distance="412725.0mpt" anchorSide="same"></Left>
+  <Top distance="228045.0mpt" anchorSide="same"></Top>
+  <Right distance="56692.0mpt" anchorSide="same"></Right>
+  <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="481889.0mpt" anchorSide="same"></Left>
+  <Top distance="32415.0mpt" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="724435.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Paticka_logo">
+  <Left distance="460630.0mpt" anchorSide="same"></Left>
+  <Top distance="797385.0mpt" anchorSide="same"></Top>
+  <Right distance="56693.0mpt" anchorSide="same"></Right>
+  <Bottom distance="13323.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

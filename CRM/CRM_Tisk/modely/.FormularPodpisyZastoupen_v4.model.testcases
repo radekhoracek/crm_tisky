@@ -1,0 +1,23 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom">
+ <TestCase name="testcase" includeInRegressionTool="false" isDefault="true">
+  <Root base="CRM_Tisk">
+   <RootPartInstance partIndex="0" documentName=";">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+    <ContainerPartInstance partIndex="0">
+     <Data>
+      <DataNode name="chkSO" valueChanged="manually">
+       <Value><![CDATA[bool:true]]></Value>
+      </DataNode>
+     </Data>
+    </ContainerPartInstance>
+   </RootPartInstance>
+  </Root>
+ </TestCase>
+</TestCases>

@@ -1,0 +1,78 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM008_v19_formular.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\Nadpis.model">
+    <Param name="nadpisText2">'KE SMLOUVĚ O SDRUŽENÝCH SLUŽBÁCH DODÁVKY PLYNU K DÁLE UVEDENÉMU EIC KÓDU ODBĚRNÉHO MÍSTA'</Param>
+    <Param name="nadpisText1">'DODATEK'</Param>
+    <Param name="kompaktniZobrazeni">true</Param>
+    <Param name="textVZavorce">''</Param>
+    <Param name="doplnujiciText">'uzavřený mezi následujícími Smluvními stranami („Strany“):'</Param>
+    <Param name="strana">"2/2"</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\FormularObchodnik.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Kody.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <ContainerPartRef uri="modely\FormularZakaznik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="telefonPlusEmail">true</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularSmluvniATechnickePodminky.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularOdberneMistoElektrina.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularNepovinnyUdaj.model"></ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularZvlastniUjednani.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\TextPricelist2.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularPodpisy.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

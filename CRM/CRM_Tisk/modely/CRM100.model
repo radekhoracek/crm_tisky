@@ -1,0 +1,182 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="textAreaAdresa1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CORNAME + "\n" +
+$form.parameters.CORADDRESS1 +
+java.lang.System.lineSeparator() +
+$form.parameters.CORADDRESS2]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM_Individualni_heads.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Data>$form.parameters.HEADER1</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+     <Data>$form.parameters_raw.HEADER2</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\section\ZakaznikObchodnikAdresaMatrixSpotrebaEdit.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PlainEditableMultiline.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="Value">$form.parameters.BODY</Param>
+   </ContainerPartRef>
+   <Container id="Prilohy">
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>Přílohy:</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT1">
+       <DynamicStyles>
+        <DynamicStyleRef></DynamicStyleRef>
+       </DynamicStyles>
+       <Style parentName="AllowInput" fieldType="editfield">
+        <Multiline>false</Multiline>
+       </Style>
+      </InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT2">
+       <Style parentName="AllowInput" fieldType="editfield"></Style>
+      </InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT3">
+       <Style parentName="AllowInput" fieldType="editfield"></Style>
+      </InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT4">
+       <Style parentName="AllowInput" fieldType="editfield"></Style>
+      </InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT5">
+       <Style parentName="AllowInput" fieldType="editfield"></Style>
+      </InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <InlineField dataNode="$form.parameters.ATTACHMENT6">
+       <Style parentName="AllowInput" fieldType="editfield"></Style>
+      </InlineField>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,24 @@
+<sendMessage>
+	<source>CRM</source>
+	<process>SEND_M0001</process>
+	<messageType>MAIL</messageType>
+	<templateName>CRM/sablony/email/LEX_OZ2_konecFixObdobi</templateName>
+	<secret>sECREt89</secret>
+	<fromAddress>info_test@innogy.cz</fromAddress>
+	<fromAddressString>innogy</fromAddressString>
+	<toAddresses>vladyslav.malyarchyk@innogy.cz</toAddresses>
+	<messageData>
+		<root>
+			<osloveni>Adamku</osloveni>
+			<gender>male</gender>
+			<commodity>E2</commodity>
+			<contract_start>01.02.2024</contract_start>
+			<poss_term_date21>22.01.2024</poss_term_date21>
+			<constart_minus30>01.02.2024</constart_minus30>
+			<ext_ui>859R53T45</ext_ui>
+			<PARTNER_NO>59989975D55</PARTNER_NO>
+		</root>
+	</messageData>
+	
+	<CCM_ID>0000000CRMSEND_M000160fe2a0c1cbd473fb495</CCM_ID>
+</sendMessage>

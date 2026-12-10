@@ -1,0 +1,118 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Smluvni_a_technicke_podminky">
+  <Style>
+   <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  </Style>
+  <Par>
+   <Style parentName="OdstavecNadpisCrmobs"></Style>
+   <Span>
+    <Text>SMLUVNÍ A TECHNICKÉ PODMÍNKY</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>7.04cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>228000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Produkt:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PRODGROUP"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>10.2cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>228000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Důvod:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <BackgroundColor>rgb(212,212,212)</BackgroundColor>
+        <Padding top="0.02cm" right="0.05cm" bottom="0.02cm" left="0.08cm"></Padding>
+       </Style>
+       <Span>
+        <Text>automatický přechod z produktu DPI</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

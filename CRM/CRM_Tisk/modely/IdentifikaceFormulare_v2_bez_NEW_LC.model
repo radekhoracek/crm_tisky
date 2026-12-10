@@ -1,0 +1,72 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>IdentOkpMark</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <Align>center</Align>
+   </Style>
+   <Span>
+    <DynamicStyles>
+     <DynamicStyleRef></DynamicStyleRef>
+    </DynamicStyles>
+    <Style>
+     <FontSize>7.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.OKP_MARK</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>NewLc</RegionRef>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>7.0pt</FontSize>
+    </Style>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>KodRwe</RegionRef>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>5.0pt</FontSize>
+    </Style>
+    <Text>kod_innogy </Text>
+    <Data>$form.parameters.KOD_RWE</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>TemplDesc</RegionRef>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>5.0pt</FontSize>
+    </Style>
+    <Text>innogy formulář: </Text>
+    <Data>$form.parameters.TEMPL_CODE</Data>
+    <Text>_</Text>
+    <Data>$form.parameters.TEMPL_VER</Data>
+    <Data>$form.parameters.TEMPL_PDF</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <SectionPartRef uri="modely\DocIdent.model">
+  <Param name="form" type="datanoderef">$form</Param>
+ </SectionPartRef>
+</SectionPart>

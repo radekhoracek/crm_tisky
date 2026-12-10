@@ -1,0 +1,57 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style parentName="Letter">
+   <PageLayouts parentRef="layouty\CRM045_v52.pageLayouts"></PageLayouts>
+  </Style>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style>
+     <Padding top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Padding>
+    </Style>
+    <ContainerPartRef uri="modely\DynamicContent.model">
+     <Param name="form">$form</Param>
+     <Param name="content">$form.parameters.texty.BODY</Param>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Signatures">
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\PodpisKinclPechman.model"></ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <Style parentName="BodyText10"></Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="LetterNotes">
+     <ParStyle>
+      <Orphans>1</Orphans>
+     </ParStyle>
+     <SpaceBefore resolution="combine">0.4cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\CRM045Zaklad.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

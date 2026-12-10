@@ -1,0 +1,23 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Page</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <Align>center</Align>
+    <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+   </Style>
+   <Span>
+    <Style>
+     <Padding top="0.0mpt" right="0.2cm" bottom="0.0mpt" left="0.0cm"></Padding>
+     <FontSize>6.0pt</FontSize>
+    </Style>
+    <Text>Strana </Text>
+    <PageNumber></PageNumber>
+    <Text>/2</Text>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

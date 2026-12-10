@@ -1,0 +1,10 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\IdentifikaceCrmobs.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

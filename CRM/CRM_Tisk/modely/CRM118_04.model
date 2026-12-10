@@ -1,0 +1,357 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="textAreaAdresa1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CORNAME + "\n" +
+$form.parameters.CORADDRESS1 +
+java.lang.System.lineSeparator() +
+$form.parameters.CORADDRESS2]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM118_v04.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Barcode</RegionRef>
+   </Style>
+   <Image type="de.kwsoft.mtext.tonic.barcode">
+    <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>2</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>CODE128</Code>
+</Barcode>]]></InlineImageData>
+    <InlineImageParams>
+     <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+    </InlineImageParams>
+    <Style>
+     <Height>0.5cm</Height>
+     <Stretch>keep_aspect_ratio</Stretch>
+    </Style>
+   </Image>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>7.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.barcode</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/innogy-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <InlineField dataNode="$form.parameters.HEADER1">
+      <Style parentName="ReadOnly"></Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>CUSTTITLELETCOM</RegionRef>
+   </Style>
+   <Container>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text></Text>
+      <InlineField dataNode="$form.parameters.CUSTTITLELETCOM">
+       <Style parentName="AllowInput">
+        <Height>0.5cm</Height>
+       </Style>
+      </InlineField>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+     <InlineField dataNode="$form.parameters_raw.HEADER2">
+      <Style parentName="ReadOnly">
+       <Multiline>true</Multiline>
+       <SuppressScrollbar>true</SuppressScrollbar>
+       <Height>1.2cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Adresa</RegionRef>
+   </Style>
+   <Container>
+    <Style>
+     <VerticalPosition>first</VerticalPosition>
+    </Style>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CORCOMPANYCOUR</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CORNAME</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CORADDRESS1</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CORADDRESS2</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CORDATECOUR</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Data>$form.parameters.CUSTTELCOUR</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text> </Text>
+     <InlineField dataNode="$form.parameters.DATE">
+      <Style parentName="ReadOnly"></Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <InlineField dataNode="$form.parameters.WHERE">
+      <Style parentName="ReadOnly">
+       <Align>right</Align>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPart resolvedUri="modely\PlainEditableMultiline.model">
+    <DataDefinition>
+     <DataNodeDef name="ValuePlain">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Script><![CDATA[function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+  return String(input)
+    .replace(/<br\s*\/?>/gi, "\r\n")
+    .replace(/<\/p\s*>/gi, "\r\n\r\n")
+    .replace(/<[^>]+>/g, "")
+    .trim();
+}
+
+htmlToPlainText($Value.valueOf());]]></Script>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+     </DataNodeDef>
+     <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+      <Output text-prefix="" text-suffix=""></Output>
+      <ResolvedParams>
+       <Param type="datanoderef"><![CDATA[$form]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="Value">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA[$form.parameters.BODY]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Style>
+        <SpanStyle>
+         <FontSize>8.0pt</FontSize>
+         <FontFamily>Arial</FontFamily>
+        </SpanStyle>
+       </Style>
+       <Span>
+        <InlineField dataNode="$ValuePlain">
+         <DynamicStyles>
+          <DynamicStyleRef></DynamicStyleRef>
+         </DynamicStyles>
+         <Style parentName="ReadOnly" fieldType="editfield">
+          <Variants></Variants>
+          <Multiline>true</Multiline>
+          <SuppressScrollbar>true</SuppressScrollbar>
+          <Height>7.5cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </ContainerPart>
+   <Par>
+    <Span>
+     <Text></Text>
+     <InlineImage uri="mtx:grafika/podpisy/kincl/podpis_Kincl-Pechman_funkce.png">
+      <Style>
+       <Height>2.8cm</Height>
+       <Stretch>keep_aspect_ratio</Stretch>
+      </Style>
+     </InlineImage>
+    </Span>
+   </Par>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

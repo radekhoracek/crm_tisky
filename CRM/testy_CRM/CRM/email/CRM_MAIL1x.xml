@@ -1,0 +1,22 @@
+<sendMessage>
+     <!--Optional:-->
+     <messageType>MAIL</messageType>
+
+     <secret>SeCreT845</secret>
+     <!--Optional:-->
+     <fromAddress>noreply@innogy.cz</fromAddress>
+     
+     <fromAddressString>innogy</fromAddressString>  
+     <!--Zero or more repetitions:-->
+     <toAddresses>baborova@kadel.cz</toAddresses>
+     <source>ISU</source>
+     <process>F-M003</process>  
+     <templateName>Billing_ELFA_I24_notif</templateName>
+     <!--Optional:-->
+			<messageData>
+                <root>
+                    <subj>Novy dokument od innogy</subj>
+                    <osloveni>Vážená paní Kostolná</osloveni>
+                </root>
+            </messageData>
+</sendMessage>

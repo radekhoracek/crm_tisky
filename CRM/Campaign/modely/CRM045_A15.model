@@ -1,0 +1,54 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>děkujeme, že můžeme být Vaším dodavatelem energií právě my. Vaše dřívější rozhodnutí zafixovat si smlouvu Vám zaručilo klid a jistotu pevně sjednané ceny, ať už se na energetickém trhu dělo cokoliv. Nyní se blíží termín prodloužení Vaší smlouvy, a tak Vám s předstihem </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>posíláme souhrn všech důležitých informací pro další období.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>Od </Text>
+   <Data>$form.parameters.CONTRACT_START</Data>
+   <Text> Vám začne platit nový ceník, který najdete v příloze. Nová cena odráží současnou situaci na trhu a rovnou jsme Vám do ní započetli aktuální zlevňování.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Nemusíte nic dělat, Vaše smlouva platí, prodloužení nastane automaticky.</Text>
+  </Span>
+  <Span>
+   <Text></Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>O kontrolu nastavení Vašich záloh se postaráme. Zálohy prosím hraďte nadále tak jako dosud. </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Pokud bude třeba zálohu po prodloužení smlouvy upravit, zašleme Vám včas nový plán záloh.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>Vážíme si Vaší věrnosti a ujišťujeme Vás, že pro Vaši spokojenost děláme maximum.</Text>
+  </Span>
+ </Par>
+</ContainerPart>

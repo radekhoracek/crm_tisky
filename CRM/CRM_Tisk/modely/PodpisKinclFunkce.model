@@ -1,0 +1,20 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>9.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+  </Style>
+  <Image uri="mtx://innogy/grafika/podpisy/kincl/podpis_Kincl_funkce.png">
+   <Style>
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+    <Padding top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+    <Width>4.5cm</Width>
+    <Stretch>keep_aspect_ratio</Stretch>
+   </Style>
+  </Image>
+ </Container>
+</ContainerPart>

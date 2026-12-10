@@ -1,0 +1,925 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="DeliveryAddress">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA["Adresa pro doručování: innogy Zákaznické služby, s.r.o., Plynární 2748/6, 702 72 Ostrava - Moravská Ostrava, info@"]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM046_v09.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <Style>
+     <VerticalPosition>center</VerticalPosition>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>12.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>INFORMACE PRO ZÁKAZNÍKA – SPOTŘEBITELE</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>10.0pt</FontSize>
+      </Style>
+      <Text>K NÁVRHU SMLOUVY/DODATKU O SDRUŽENÝCH SLUŽBÁCH DODÁVKY PLYNU</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>HorniSekce</RegionRef>
+   </Style>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>63259.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Style parentName="SectionTitle"></Style>
+        <Span>
+         <Text>OBCHODNÍK:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALES_PART_I</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALES_PART_II</Data>
+        </Span>
+        <Span>
+         <Data>$form.parameters.SALES_POM</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Adresa pro doručování: innogy Zákaznické služby, s.r.o., Plynární 2748/6, 702 72 Ostrava - Moravská Ostrava, info@innogy.cz</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Container>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.2cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+      <Padding top="0.1cm" right="0.0mpt" bottom="0.0cm" left="0.0mpt"></Padding>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>OBCHODNÍK:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>7.0pt</FontSize>
+          </Style>
+          <Data>$form.parameters.SALES_PART_I</Data>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>7.0pt</FontSize>
+          </Style>
+          <Data>$form.parameters.SALES_PART_II</Data>
+          <Text> </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>7.0pt</FontSize>
+          </Style>
+          <Data>$form.parameters.SALES_POM</Data>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Form">
+      <RowStyle>
+       <CellStyle>
+        <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>7.0pt</FontSize>
+          </Style>
+          <Text>Adresa pro doručování: innogy Zákaznické služby, s.r.o., Plynární 2748/6, 702 72 Ostrava - Moravská Ostrava, info@innogy.cz</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Produkt</RegionRef>
+   </Style>
+  </StaticContainer>
+  <Container id="">
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Zákazníkem vybraný Produkt: </Text>
+     <Data>$form.parameters.PRODGROUP</Data>
+    </Span>
+   </Par>
+   <Container id="BODY">
+    <Style parentName="DynamicContentFormText">
+     <ParStyle>
+      <SpanStyle></SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <Style parentName="DynamicContentFormText"></Style>
+    <Par>
+     <Span>
+      <Style parentName="FormText">
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Základní charakteristika Produktu</Text>
+     </Span>
+    </Par>
+    <Container id="ZakladniCharakteristikaProduktuTbl">
+     <Style>
+      <TableStyle>
+       <RowStyle>
+        <CellStyle>
+         <ContainerStyle>
+          <ParStyle>
+           <SpanStyle>
+            <FontSize>7.5pt</FontSize>
+           </SpanStyle>
+          </ParStyle>
+         </ContainerStyle>
+         <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+        </CellStyle>
+        <CellStyle name="CellValue">
+         <ContainerStyle>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+         </ContainerStyle>
+         <Border>
+          <Left width="0.0cm" color="rgb(212,212,212)" style="none"></Left>
+          <Top width="0.1cm" color="rgb(212,212,212)" style="solid"></Top>
+          <Right width="0.03cm" color="rgb(212,212,212)" style="solid"></Right>
+          <Bottom width="0.1cm" color="rgb(212,212,212)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaption">
+         <BackgroundColor>rgb(212,212,212)</BackgroundColor>
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(255,255,255)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(255,255,255)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaptionTop" parentName="CellCaption">
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(212,212,212)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(255,255,255)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaptionBottom" parentName="CellCaption">
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(255,255,255)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(212,212,212)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+       </RowStyle>
+       <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+      </TableStyle>
+     </Style>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.FIELD_9.valueOf() == "ano"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>9.1cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaptionTop"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Smlouva na dobu určitou:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_9</Data>
+           </Span>
+           <Span>
+            <Text> </Text>
+           </Span>
+           <Span>
+            <Style>
+             <FontStyle>superscript</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_54</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_10]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_42]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Nejkratší doba, po kterou bude Smlouva/Dodatek
+strany zavazovat:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Data>$form.parameters.FIELD_15</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Pevně sjednaná/-é cena/-y</Text>
+           </Span>
+           <Span>
+            <Text> za dodávku komodity po dobu trvání Smlouvy/
+Dodatku (bez prodloužení, za standardní tržní situace):</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_16]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Účinnost</Text>
+           </Span>
+           <Span>
+            <Text> Smlouvy/Dodatku:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>od termínu zahájení dodávky („TZD“) ze strany innogy či převedení na
+daný Produkt (viz text Smlouvy/Dodatku)</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_17]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_43</Data>
+           </Span>
+           <Span>
+            <Text> (a to i opakovaně) </Text>
+           </Span>
+           <Span>
+            <Style>
+             <FontStyle>superscript</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_54</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_21]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_44</Data>
+           </Span>
+           <Span>
+            <Text> (s výjimkou případu zrušení daného Produktu dle OP, který již
+nebude nabízen)</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_24]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle></FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_25</Data>
+            <Text> </Text>
+           </Span>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_26</Data>
+            <Text> </Text>
+           </Span>
+           <Span>
+            <Data>$form.parameters.FIELD_27</Data>
+            <Text> </Text>
+           </Span>
+           <Span>
+            <Style>
+             <FontStyle>superscript</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_54</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaptionBottom"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_28]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_40]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.FIELD_9.valueOf() == "ne"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>9.1cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaptionTop"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Smlouva na dobu určitou:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Data>$form.parameters.FIELD_9</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Nejkratší doba, po kterou bude Smlouva/Dodatek
+strany zavazovat:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Data>$form.parameters.FIELD_15</Data>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Pevně sjednaná/-é cena/-y</Text>
+           </Span>
+           <Span>
+            <Text> za dodávku komodity po dobu trvání Smlouvy/
+Dodatku (bez prodloužení, za standardní tržní situace):</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_16]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaption"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Style>
+             <FontStyle>bold</FontStyle>
+            </Style>
+            <Text>Účinnost</Text>
+           </Span>
+           <Span>
+            <Text> Smlouvy/Dodatku:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>od termínu zahájení dodávky („TZD“) ze strany innogy či převedení na
+daný Produkt (viz text Smlouvy/Dodatku)</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style parentName="CellCaptionBottom"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_28]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style parentName="CellValue"></Style>
+         <Container>
+          <ContainerPartRef>
+           <DataContent><![CDATA[$form.parameters.texty.FIELD_40]]></DataContent>
+          </ContainerPartRef>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </ContainerPart>
+    </Container>
+    <Container id="CenaSeSklada">
+     <Style>
+      <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     </Style>
+     <ContainerPartRef>
+      <DataContent><![CDATA[$form.parameters.texty.BODY1]]></DataContent>
+     </ContainerPartRef>
+    </Container>
+    <Container>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="13.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Oznámení o odstoupení od Smlouvy/Dodatku uzavřené/-ho spotřebitelem mimo provozovnu nebo na dálku (distančně)</Text>
+      </Span>
+      <Span>
+       <Text>
+Pokud si přejete odstoupit od Smlouvy/Dodatku uzavřené/-ho mimo provozovnu innogy nebo prostředky komunikace na dálku bez současné fyzické přítomnosti stran (distančně), můžete využít tento formulář. Vyplňte jej prosím úplně, pravdivě a čitelně hůlkovým písmem a odešlete nám jej na adresu pro doručování:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="13.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Adresát: innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp. zn.: C 220583</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="13.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Adresy pro doručování: innogy Zákaznické služby, s.r.o., Plynární 2748/6, 702 72 Ostrava - Moravská Ostrava, e-mail: info@innogy.cz</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Jméno a příjmení Zákazníka:	Datum narození:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Adresa Zákazníka:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+       <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+      </Style>
+      <Span>
+       <Data>$form.parameters.FIELD_36</Data>
+       <Text> kód odběrného místa:	Adresa odběrného místa:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="DynamicContentFormText"></Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY3">
+    <Style parentName="DynamicContentFormText"></Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY3]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevo1</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravo1</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\PatickaJsmeTuProVasAProstrednik.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

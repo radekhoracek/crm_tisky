@@ -1,0 +1,779 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="podpis">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+   <DataNodeDef name="misto">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="datum">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+   <DataNodeDef name="podpis">
+    <Description></Description>
+    <Input text-prefix="" text-suffix=""></Input>
+    <Output text-prefix="" text-suffix=""></Output>
+    <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+     <Values></Values>
+    </Validation>
+   </DataNodeDef>
+  </ParamDef>
+  <ParamDef name="zobrazitZastoupen" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <DataNodeDef name="Zakaznika">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM090_v06.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <Container id="Obsah">
+   <Container id="Nadpis">
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>10.7pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>SOUHLAS</Text>
+     </Span>
+     <Span>
+      <Text> </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>SE ZPRACOVÁNÍM OSOBNÍCH ÚDAJŮ</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text>podle Nařízení Evropského parlamentu a Rady (EU) 2016/679 (dále jen „souhlas")</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="Zakaznik">
+    <Style>
+     <Margin top="0.0mpt" right="3.5cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+     <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormMini"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>7.5pt</FontSize>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Souhlas uděluje subjekt údajů</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>7.5pt</FontSize>
+           <FontStyle></FontStyle>
+          </Style>
+          <Text> (dále jen „zákazník")</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.45cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormMini"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení / Firma:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTNAME"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.45cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormMini"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Datum narození / IČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTBDATEIC"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>3.45cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormMini"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$zobrazitZastoupen.valueOf()]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>3.45cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>4.7cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style parentName="FormMini">
+       <RowStyle>
+        <CellStyle>
+         <ContainerStyle>
+          <ParStyle>
+           <SpanStyle name="CheckboxTitle">
+            <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+           </SpanStyle>
+          </ParStyle>
+         </ContainerStyle>
+        </CellStyle>
+       </RowStyle>
+      </Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Zastoupen:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Style parentName="InputArea"></Style>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Style parentName="InputArea"></Style>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.CB_PROXY1">
+            <Style parentName="Checkbox"></Style>
+           </InlineField>
+          </Span>
+          <Span>
+           <Style parentName="CheckboxTitle"></Style>
+           <Text>statut. orgán</Text>
+          </Span>
+          <Span>
+           <Style parentName="CheckboxSpaceBefore"></Style>
+           <InlineField dataNode="$form.parameters.CB_PROXY3">
+            <Style parentName="Checkbox"></Style>
+           </InlineField>
+          </Span>
+          <Span>
+           <Style parentName="CheckboxTitle"></Style>
+           <Text>plná moc</Text>
+          </Span>
+          <Span>
+           <Style parentName="CheckboxSpaceBefore"></Style>
+           <InlineField dataNode="$form.parameters.CB_PROXY2">
+            <Style parentName="Checkbox"></Style>
+           </InlineField>
+          </Span>
+          <Span>
+           <Style parentName="CheckboxTitle"></Style>
+           <Text>ze zákona</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </ContainerPart>
+   </Container>
+   <Container id="Souhlas správci údajů">
+    <Style>
+     <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns></Columns>
+     <Style parentName="FormMini"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Souhlas je udělován správci údajů</Text>
+         </Span>
+         <Span>
+          <Text> (dále jen „innogy“)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Data>$form.parameters.SALESALL</Data>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Texty">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+     <ParStyle name="SectionTitle">
+      <SpanStyle>
+       <FontStyle>bold</FontStyle>
+      </SpanStyle>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </ParStyle>
+     <ParStyle name="Indented">
+      <LeftIndent>0.2cm</LeftIndent>
+      <FirstIndent>-0.2cm</FirstIndent>
+     </ParStyle>
+    </Style>
+    <Numbering id="2">
+     <Style>
+      <Levels>
+       <Level number="1" firstLineIndent="-0.3cm" indent="0.3cm">
+        <Text pattern="%1)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+       <Level number="2" firstLineIndent="-0.7cm" indent="2.2cm">
+        <Text format="latin_alphabet_upper" pattern="%2)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+       <Level number="3" firstLineIndent="-0.7cm" indent="3.7cm">
+        <Text format="latin_alphabet_lower" pattern="%3)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+      </Levels>
+     </Style>
+    </Numbering>
+    <Numbering id="1">
+     <Style>
+      <Levels>
+       <Level number="1" firstLineIndent="-0.3cm" indent="0.3cm">
+        <Text format="latin_alphabet_lower" pattern="%1)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+       <Level number="2" firstLineIndent="-0.7cm" indent="2.2cm">
+        <Text format="latin_alphabet_upper" pattern="%2)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+       <Level number="3" firstLineIndent="-0.7cm" indent="3.7cm">
+        <Text format="latin_alphabet_lower" pattern="%3)"></Text>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Level>
+      </Levels>
+     </Style>
+    </Numbering>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Krédo innogy: „Ke zpracování osobních údajů stávajících i potenciálních zákazníků přistupujeme vždy odpovědně tak, aby bylo účelné a maximálně bezpečné. Podpisem tohoto souhlasu umožníte efektivnější vzájemnou komunikaci a možnost občasného zaslání individuální nabídky produktů na míru."</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>[Rozsah zpracování] Zákazník souhlasí se zpracováním jeho následujících osobních údajů ze strany innogy a dalších jejích smluvních zpracovatelů:</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>identifikační a adresní údaje: oslovení, akademický titul, jméno, příjmení, datum narození, údaje o dokladech totožnosti, adresa trvalého, případně přechodného bydliště, doručovací nebo jiná kontaktní adresa, místo a stát narození, státní příslušnost, adresa odběrného místa, sídlo podnikání, IČ;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>elektronické kontaktní údaje: telefon, mobilní telefon, fax, e-mailová adresa, ID datové schránky;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>jiné elektronické údaje: IP adresa, cookies, autentizační certifikáty, identifikátory v sociálních sítích a komunikačních platformách (např. Skype), lokační údaje zařízení užívaného zákazníkem, atd.;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>další osobní údaje spojené se smluvním vztahem: číslo bankovního účtu, číslo zákaznického účtu, spojovací číslo SIPO, informace o spotřebě na základě odečtu měřicích zařízení a typového diagramu dodávky, číslo měřicího zařízení, EIC/EAN odběrného místa, údaj o způsobu využití plynu, elektřiny, atd.;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>osobní údaje, které vznikají jako výsledek adresných analýz spotřebitelského chování zákazníka, profilování, vyhodnocování kreditního rizika, záznamy
+o spotřebitelské historii a plnění platebních povinností u innogy, prediktivních modelů atd. a jsou dále zpracovávány;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>další osobní údaje poskytnuté zákazníkem ve Smlouvě/Dodatku či v jiných dokumentech a při jednáních, a to včetně pozdějších aktualizací;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Text>informace o ZTP/P zákazníka (týká se pouze informace o statusu ZTP/P zákazníka, nikoliv diagnózy).</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>[Účel a doba zpracování] Zákazník souhlasí se zpracováním jeho osobních údajů za níže uvedenými účely, v níže specifikovaném rozsahu (pomocí shora uvedených písmen) a po níže uvedenou dobu (počínající dnem ukončení posledního smluvního vztahu s innogy):</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>manuálního či automatického ověřování/vyhodnocování kreditního rizika a hodnocení platební schopnosti zákazníka prostřednictvím: 1.1) registrů dlužníků či jiných podobných registrů pro rozsah zpracování a)  - f) po dobu 5 let, 1.2) analýzy spotřebitelského chování zákazníka včetně prediktivních modelů pro rozsah zpracování a)  - f) po dobu 8 let, 1.3) záznamů o spotřebitelské historii zákazníka a plnění platebních povinností u innogy pro rozsah zpracování
+a)  - f) po dobu 8 let;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>předání osobních údajů zákazníka do registru dle předchozího odstavce (včetně údaje o datu vzniku dluhu, jeho výši a důvodu) v případech, kdy je zákazník v opakovaném prodlení s úhradou závazků nebo v případě prodlení s úhradou závazku trvajícího déle než 30 dní po splatnosti a to pro rozsah zpracování a), b), d)  - f) - maximálně po dobu 10 let, nestanoví-li podmínky registru dobu kratší;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>zasílání informačních zpráv týkajících se sjednaných služeb (např. informace o stavu vyřízení zákazníkova požadavku) a poskytování poradenství zejména
+v oblasti výběru produktů a služeb, předcházení nedoplatkům ve vyúčtování, úspory nákladů, snížení spotřeby energií nebo optimalizace tarifu pro rozsah zpracování a)  - f) po dobu 6 měsíců; při těchto činnostech je mimo jiné využíváno profilování;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>občasného poskytnutí obchodní nabídky: 4.1) produktů, zboží a služeb innogy netýkajících se dodávek energií pro rozsah zpracování a)  - f) po dobu 8 let, 4.2) energií, produktů, zboží a služeb smluvních partnerů innogy pro rozsah zpracování a)  - f) po dobu 8 let, 4.3) zákaznických programů innogy pro rozsah zpracování a)  - f) po dobu 2 let, 4.4) zákaznických programů smluvních partnerů innogy pro rozsah zpracování a)  - f) po dobu 2 let, a to ve všech případech jakoukoli formou včetně obchodních sdělení šířených elektronickými prostředky, které zákazník poskytl/poskytne; záměrem innogy je zefektivnění řešení požadavků zákazníků a zkvalitnění poskytovaných služeb, innogy v žádném případě nechce zákazníky obtěžovat množstvím nevyžádané a nesouvisející marketingové komunikace (příp. uskutečňované v nevhodnou denní dobu), proto rovněž zjišťuje a analyzuje spotřebitelské preference zákazníků, chování
+v digitálním prostředí innogy (weby a webové aplikace společností innogy v ČR) a charakteristiky, na základě kterých zákazníky rozčleňuje do dočasných spotřebitelských skupin, zjišťuje pravděpodobnost spokojenosti s aktuálním nastavením smluvních podmínek, využití nové nabídky, rizika nespokojenosti či ukončení smluvního vztahu, přičemž k tomu používá i automatizované rozhodování, hlasové analýzy a obdobné techniky profilování;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>občasného poskytnutí obchodní nabídky týkající se dodávek energií po ukončení posledního aktivního smluvního vztahu s innogy pro rozsah zpracování
+a)  - f) po dobu 8 let;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>získání názoru zákazníka týkajícího se zejména míry spokojenosti s poskytovanými/plánovanými službami innogy, názoru na společnost innogy, marketingovou komunikaci innogy, produktovou nabídku s cílem dosažení zkvalitnění poskytovaných služeb pro rozsah zpracování a)  - f) po dobu 5 let.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="2" level="1"></NumberingRef>
+     <Span>
+      <Text>přiznání slevového programu (produktu) pro držitele průkazu ZTP/P pro rozsah zpracování g) po dobu 3 let.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>Zákazník tímto neuděluje souhlas pro shora uvedené účely zpracování a osobní údaje: </Text>
+     </Span>
+     <Span>
+      <Text></Text>
+      <InlineField dataNode="$Zakaznika"></InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text>[Je možné vyplnit přísl. číslo odstavce v čl. „Účel a doba zpracování" a vypsat slovy přísl. osobní údaj nebo identifikovat skupinu údajů písmeny odstavců
+v čl. „Rozsah zpracování", čímž zákazník omezí rozsah tohoto souhlasu.]</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Není-li pole v předchozí větě vyplněno či uvedeno jinak, </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>zákazník uděluje souhlas pro celý rozsah zpracovávaných údajů a pro všechny shora uvedené účely a jim příslušný rozsah</Text>
+     </Span>
+     <Span>
+      <Text>. Zákazník může poskytnutý souhlas kdykoli vcelku či zčásti odvolat, a to stejně jednoduchou formou, jako byl udělen, telefonicky, osobně na zákaznickém centru, důvěryhodnou formou elektronické komunikace či písemně v listinné materializované podobě. Zákazník tímto souhlasí s uvedeným zpracováním svých osobních údajů, tedy poskytnutím nepovinných osobních údajů pro uvedené účely. Zákazník dále výslovně prohlašuje, že souhlas s uvedeným zpracováním uděluje bezplatně a jeho udělením nebylo podmiňováno poskytnutí služby/zboží.Poskytnutý souhlas je platný od okamžiku jeho udělení/podpisu. innogy rozsah zpracovávaných údajů po ukončení smluvního vztahu vyhodnocuje a omezí na nezbytně nutnou míru s ohledem na účely zpracování.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>[Informace o zpracování osobních údajů a právech zákazníka]</Text>
+     </Span>
+     <Span>
+      <Text>  Osobní údaje zákazníka jsou zpracovávaný automatizovaně i manuálně a mohou být zpřístupněný zaměstnancům innogy, pokud je to nezbytné k plnění jejich pracovních povinností, a dále zpracovatelům, s nimiž má innogy uzavřenu smlouvu
+o zpracování osobních údajů, společnostem innogy a případně dalším osobám v souladu s platnými právními předpisy. Zákazník má právo na přístup ke svým osobním údajům,jejich opravu, výmaz („právo být zapomenut"), omezení zpracování, blokování nesprávných osobních údajů, přenositelnost, právo vznést námitku proti zpracování a právo podat stížnost u dozorového úřadu, a dále na následující informace: kategorie dotčených osobních údajů; účely zpracování
+a jejich právní základ vč. oprávněných zájmů; příjemci nebo kategorie příjemců pro zpřístupnění (vč. příjemců ve třetích zemích či mezinárodních organizací); plánovaná doba uložení osobních údajů nebo, není-li ji možné určit, kritéria použitá ke stanovení této doby; informace o zdroji osobních údajů, pokud nejsou získány od zákazníka; skutečnost, že dochází k automatizovanému rozhodování, včetně profilování, a v těchto případech též informace týkající se použitého postupu, jakož i významu a předpokládaných důsledků takového zpracování pro zákazníka. Aktualizovaný seznam zpracovatelů osobních údajů, jakož i ucelené informace o zpracování osobních údajů a výčet práv a povinností zákazníka a innogy, včetně poučení o důsledcích částečného či úplného neudělení souhlasu, jsou zveřejněný na webové stránce innogy (</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>http://www.innogy.cz/sluzby/ochrana-osobnich-udaju/</Text>
+     </Span>
+     <Span>
+      <Text>) a na zákazníkovo vyžádání budou poskytnuty na kontaktních místech innogy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Zákazník prohlašuje, že tento souhlas přečetl, porozuměl mu a obdržel jedno jeho vyhotovení.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>innogy je oprávněna provést neautorizovanou konverzi tohoto dokumentu do elektronické formy (v běžných formátech), s čímž subjekt údajů souhlasí. Má se za to, že konvertovaný dokument, který věrně zachycuje obraz originálu, má právní a důkazní sílu originálu a lze se jej dovolávat k důkazu samostatně. Originál je možné skartovat, ani ž by jeho absence byla účastníkům jakkoli k tíži. Konvertovaný dokument bude archivován s využitím dlouhodobé údržby pomocí elektronických pečetí v el. systému innogy podle jednotných interních pravidel, přičemž innogy disponuje kladným posudkem soudního znalce, že systém naplňuje požadavek spolehlivosti (systematičnost, posloupnost a ochrana proti změnám) podle § 562 z. č. 89/2012 Sb. Podrobnější podmínky digitalizace upravuje „Technický standard innogy pro digitalizaci dokumentů" dostupný na webu innogy. Účastníci shodně považují konvertovaný el. dokument v souladu s pravidly innogy za ekvivalent originálu a jeho věrný obraz.</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="Podpis">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>154599.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>72848.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>35598.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormMini">
+      <RowStyle>
+       <CellStyle>
+        <ContainerStyle>
+         <ParStyle>
+          <SpanStyle>
+           <InlineFieldStyle>
+            <Height>0.37cm</Height>
+           </InlineFieldStyle>
+          </SpanStyle>
+         </ParStyle>
+        </ContainerStyle>
+       </CellStyle>
+      </RowStyle>
+      <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+      <KeepTogether>true</KeepTogether>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Místo a datum podpisu:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <RowSpan><![CDATA[2]]></RowSpan>
+       <Container>
+        <Par>
+         <Span>
+          <InlineSignature>
+           <Style>
+            <FieldBorderColor>none</FieldBorderColor>
+            <Height>0.7cm</Height>
+           </Style>
+          </InlineSignature>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <RowSpan><![CDATA[2]]></RowSpan>
+       <Style>
+        <Padding top="0.0cm" right="0.0cm" bottom="0.07cm" left="0.1cm"></Padding>
+       </Style>
+       <Container>
+        <Par>
+         <Span>
+          <InlineField dataNode="$podpis.misto"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <RowSpan><![CDATA[2]]></RowSpan>
+       <Style>
+        <Padding top="0.0cm" right="0.1cm" bottom="0.07cm" left="0.0cm"></Padding>
+       </Style>
+       <Container>
+        <Par>
+         <Span>
+          <InlineField dataNode="$podpis.datum"></InlineField>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Style>
+        <Padding top="0.05cm" right="0.0cm" bottom="0.0cm" left="0.1cm"></Padding>
+       </Style>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Podpis</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+ </Section>
+</DocumentPart>

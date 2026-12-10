@@ -1,0 +1,33 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\CRM_Kampane\sablony\CRM001.template" title="">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\common.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\form.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <DocumentPartRef>
+      <DataUri alternativeUri=""><![CDATA[$form.header.template_path]]></DataUri>
+      <Param name="form">$form</Param>
+     </DocumentPartRef>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common" type="datanoderef">$common</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

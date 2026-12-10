@@ -1,0 +1,414 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom" activeTestCase="testcase">
+ <TestCase name="testcase" includeInRegressionTool="false">
+  <Root base="Campaign">
+   <RootPartInstance partIndex="0" documentName="testcase">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="email">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="header">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="footer">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="logoUrl" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoWidth" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="logoHeight" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="main">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="width" valueChanged="fromDataSource">
+         <Value><![CDATA[number:680]]></Value>
+        </DataNode>
+        <DataNode name="widthLeftPerc" valueChanged="fromDataSource">
+         <Value><![CDATA[number:75]]></Value>
+        </DataNode>
+        <DataNode name="widthPadding" valueChanged="fromDataSource">
+         <Value><![CDATA[number:20]]></Value>
+        </DataNode>
+        <DataNode name="design_theme_color" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="State" valueChanged="fromDataSource">
+       <Value><![CDATA[string:Created]]></Value>
+      </DataNode>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+      <DataNode name="Editor">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="DefaultDocumentName" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="DefaultDocumentDescription" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="DocumentLanguage" valueChanged="fromDataSource">
+       <Value><![CDATA[string:]]></Value>
+      </DataNode>
+      <DataNode name="InitialDataBinding" valueChanged="fromDataSource">
+       <Value><![CDATA[string:\library\Campaign\modely\CRM045.model.template]]></Value>
+      </DataNode>
+      <DataNode name="oms">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="sms" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="email" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="elfa" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="medium_type" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="export" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="parameters">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="SOURCE">
+         <Value><![CDATA[string:CRM]]></Value>
+        </DataNode>
+        <DataNode name="PROCESS">
+         <Value><![CDATA[string:Campaign]]></Value>
+        </DataNode>
+        <DataNode name="SMS_FROM">
+         <Value><![CDATA[string:420736370202]]></Value>
+        </DataNode>
+        <DataNode name="SUBJECT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CCM_ID">
+         <Value><![CDATA[string:testcase]]></Value>
+        </DataNode>
+        <DataNode name="SEND_AFTER">
+         <Value><![CDATA[date:Apr 8, 2026, 10:23:18 AM]]></Value>
+        </DataNode>
+        <DataNode name="PRIORITY">
+         <Value><![CDATA[number:10]]></Value>
+        </DataNode>
+        <DataNode name="STATUS_REPORT">
+         <Value><![CDATA[number:0]]></Value>
+        </DataNode>
+        <DataNode name="SPOOL_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CAMPAIGN_ID">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_PATH">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_DATE">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_MERGE_LEVEL">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="COLOR_PRINT">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="PRINT_SEND_TYPE">
+         <Value><![CDATA[string:OLZ]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_ESTAMP_CODE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_DOCTYPE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_COMPANY_NAME" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ARCHIVE_SHRED_FROM_DATE" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CPG_ID" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="CPG_DESC" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+      <DataNode name="sender">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="phone" valueChanged="fromDataSource">
+        <Value><![CDATA[string:420736370202]]></Value>
+       </DataNode>
+       <DataNode name="name" valueChanged="fromDataSource">
+        <Value><![CDATA[string:innogy Energie, s.r.o.]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="general_header">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="source" valueChanged="fromDataSource">
+        <Value><![CDATA[string:CRM]]></Value>
+       </DataNode>
+       <DataNode name="process" valueChanged="fromDataSource">
+        <Value><![CDATA[string:Campaign]]></Value>
+       </DataNode>
+       <DataNode name="priority" valueChanged="fromDataSource">
+        <Value><![CDATA[number:10]]></Value>
+       </DataNode>
+       <DataNode name="subject" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="status_report" valueChanged="fromDataSource">
+        <Value><![CDATA[number:0]]></Value>
+       </DataNode>
+       <DataNode name="spool_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="campaign_id" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_path" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_date" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="archive_merge_level" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+       <DataNode name="color_print" valueChanged="fromDataSource">
+        <Value><![CDATA[string:]]></Value>
+       </DataNode>
+      </DataNode>
+      <DataNode name="send">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="print">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="eSignature" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="registered_letter" valueChanged="fromDataSource">
+         <Value><![CDATA[bool:false]]></Value>
+        </DataNode>
+        <DataNode name="envelopeType" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="previewConfirmation" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="printPriority" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="ppChannel" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="notificationLevel" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+        <DataNode name="spoolNumber" valueChanged="fromDataSource">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="sms">
+        <Value><![CDATA[string:]]></Value>
+        <DataNode name="useGsm0338" valueChanged="fromDataSource">
+         <Value><![CDATA[bool:true]]></Value>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </DataNode>
+    </Data>
+    <DocumentPartInstance partIndex="0">
+     <Data>
+      <DataNode name="form">
+       <DataNode name="COMMON">
+        <DataNode name="general_header">
+         <DataNode name="watermark_url">
+          <Value><![CDATA[string:grafika/Vodotisky/.svg]]></Value>
+         </DataNode>
+         <DataNode name="coll_id" alreadyComputed="true"></DataNode>
+         <DataNode name="coll_doc_count" alreadyComputed="true"></DataNode>
+         <DataNode name="spool_id" alreadyComputed="true"></DataNode>
+         <DataNode name="spool_doc_count" alreadyComputed="true"></DataNode>
+         <DataNode name="termite_headers">
+          <DataNode name="header_list">
+           <Value><![CDATA[string:{}]]></Value>
+          </DataNode>
+         </DataNode>
+         <DataNode name="attachment_list">
+          <DataNode name="attConfSerialized" alreadyComputed="true"></DataNode>
+         </DataNode>
+         <DataNode name="base64_attachments"></DataNode>
+         <DataNode name="plaintext" alreadyComputed="true"></DataNode>
+         <DataNode name="xerox_2d_code">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+        </DataNode>
+        <DataNode name="recipient">
+         <DataNode name="name">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="streetAddress">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="cityAddress">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="houseNumResolved">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="email_to_list">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="email_cc_list">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="email_bcc_list">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+        </DataNode>
+        <DataNode name="sender">
+         <DataNode name="houseNumResolved">
+          <Value><![CDATA[string:]]></Value>
+         </DataNode>
+         <DataNode name="email_from_mailbox">
+          <Value><![CDATA[string:noreply@innogy.cz]]></Value>
+         </DataNode>
+        </DataNode>
+       </DataNode>
+       <DataNode name="header">
+        <DataNode name="template_path" alreadyComputed="true"></DataNode>
+        <DataNode name="doc_id_barcode">
+         <Value><![CDATA[string:]]></Value>
+        </DataNode>
+       </DataNode>
+       <DataNode name="parameters">
+        <DataNode name="texty">
+         <DataNode name="BODY">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY1">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY2">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY3">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY4">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="PRICELISTTEXT_REFORMAT">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="PRICELISTTEXT">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="PRICELISTTEXT1">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_10">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_16">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_17">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_21">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_24">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_28">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_40">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="FIELD_42">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY_CLEAN">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY1_CLEAN">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY2_CLEAN">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY3_CLEAN">
+          <Value><![CDATA[string:<ContainerPart/>]]></Value>
+         </DataNode>
+         <DataNode name="BODY4_CLEAN" alreadyComputed="true"></DataNode>
+        </DataNode>
+       </DataNode>
+      </DataNode>
+     </Data>
+     <DocumentPartInstance partIndex="0">
+      <ContainerPartInstance partIndex="0" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="1">
+       <ContainerPartInstance partIndex="0">
+        <Data>
+         <DataNodeRef handle="0:0" name="form"></DataNodeRef>
+        </Data>
+        <ContainerPartInstance partIndex="0"></ContainerPartInstance>
+       </ContainerPartInstance>
+      </ContainerPartInstance>
+      <ContainerPartInstance partIndex="2" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="3" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="4" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="5" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="6" visible="false"></ContainerPartInstance>
+      <ContainerPartInstance partIndex="7">
+       <Data>
+        <DataNode name="nb_obr_55x37">
+         <Value><![CDATA[string:https://www.cdn-ml.net/f/WXoB/pikto-nb-small_55x37.png]]></Value>
+        </DataNode>
+        <DataNode name="piggy_obr_55x45">
+         <Value><![CDATA[string:https://www.cdn-ml.net/f/WXoB/pikto-piggy-small_55x45.png]]></Value>
+        </DataNode>
+        <DataNode name="hearth_obr_45x45">
+         <Value><![CDATA[string:https://www.cdn-ml.net/f/WXoB/pikto-hearth-small_45x45.png]]></Value>
+        </DataNode>
+       </Data>
+       <ContainerPartInstance partIndex="0"></ContainerPartInstance>
+      </ContainerPartInstance>
+     </DocumentPartInstance>
+    </DocumentPartInstance>
+   </RootPartInstance>
+  </Root>
+  <ForceVisibilities>
+   <ForceVisibility visible="true" designMode="false">
+    <Position length="7" positions="0,0,0,0,0,7,1"></Position>
+   </ForceVisibility>
+  </ForceVisibilities>
+ </TestCase>
+</TestCases>

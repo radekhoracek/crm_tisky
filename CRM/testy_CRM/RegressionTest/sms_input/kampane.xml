@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sendMessage>
+	<messageType>SMS</messageType>
+	<CCM_ID>${CCM_ID}</CCM_ID>
+	<phone>728462636</phone>
+	<source>${SOURCE}</source>
+	<process>TEST</process>
+	<templateName>kampane/sablony/sms/forward</templateName>
+	<statusReport>0</statusReport>
+	<messageData>
+		<root>
+			<text>Příliš žluťoučký kůň úpěl ďábelské ódy.</text>
+		</root>
+	</messageData>
+</sendMessage>

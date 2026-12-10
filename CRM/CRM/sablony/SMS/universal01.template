@@ -1,0 +1,45 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\energis\sablony\sms\forward.template">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\COMMON_MHUB.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script></Script>
+  </ParamDef>
+  <ParamDef name="sms" ref="\\innogy\datamodely\sms.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\sms.mapping">
+   <Description></Description>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script></Script>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="\\innogy\modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <Section>
+      <Style parentName="sms"></Style>
+      <Container>
+       <Par>
+        <Style parentName="Text"></Style>
+        <Span>
+         <Style>
+          <FontSize>10.5pt</FontSize>
+         </Style>
+         <Data>$sms.finalText</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Section>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common">$common</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

@@ -1,0 +1,40 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="IdentOkpMark">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="24377.0mpt" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NewLc">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="0.51cm" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="59527.0mpt" anchorSide="same"></Left>
+  <Top distance="47055.0mpt" anchorSide="same"></Top>
+  <Right distance="39686.0mpt" anchorSide="same"></Right>
+  <Bottom distance="39403.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="59527.0mpt" anchorSide="same"></Left>
+  <Top distance="13888.0mpt" anchorSide="same"></Top>
+  <Right distance="168945.0mpt" anchorSide="same"></Right>
+  <Bottom distance="797104.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Verze">
+  <Left distance="373889.0mpt" anchorSide="same"></Left>
+  <Top distance="808724.0mpt" anchorSide="same"></Top>
+  <Right distance="39686.0mpt" anchorSide="same"></Right>
+  <Bottom distance="14457.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

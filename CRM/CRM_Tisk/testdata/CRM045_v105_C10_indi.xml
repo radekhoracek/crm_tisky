@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<form>
+<header>
+<form_id>CRM045</form_id>
+<verze_alc>105</verze_alc>
+<template>C10</template>
+<template_source></template_source>
+<kod_priloze></kod_priloze>
+<pdf_box>X</pdf_box>
+</header>
+<parameters>
+<BANKACCOUNT></BANKACCOUNT>
+<BANKACCOUNT_FIRST></BANKACCOUNT_FIRST>
+<BANKACCOUNT_SECOND></BANKACCOUNT_SECOND>
+<BANKCCOUNTCODE></BANKCCOUNTCODE>
+<BANKCCOUNTCODE_SALES></BANKCCOUNTCODE_SALES>
+<BANKCODE></BANKCODE>
+<barcode>*321000000000144721*</barcode>
+<BBP_PER></BBP_PER>
+<BBP_START_AMOUNT></BBP_START_AMOUNT>
+<BODY><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+<b>Věc: Nabídka snížení ceny plynu</b><br /><br />Vážená paní Najmanová,<br /><br />v minulosti jste sjednáním pevných cen plynu učinili správný krok ke stabilizaci Vašich výdajů za energie. Protože patříte mezi naše vážené zákazníky, kterým není lhostejný jejich účet za plyn, nabízíme Vám další příležitost jak na toto Vaše rozhodnutí navázat.<br /><br />Pokud chcete této příležitosti využít, <b>garantujeme</b> Vám:<br /><br />   - <b>okamžitý</b> pokles ceny a její neměnnost do konce sjednaného období<br />   - dodávku plynu za výše uvedených podmínek na 2 roky<br />   - <b>mimořádný dvojnásobný finanční bonus v celkové výši  Kč</b>*<br /><br /><b>Celkem</b> tak <b>uspoříte</b> při roční spotřebě <b></b><b> MWh</b> za dva roky <b></b><b> Kč. **</b><br /><br /><b>Využijte</b> znovu této mimořádné nabídky s produktem <b>plyn Relax+ 24</b>.<br /><br />K jejímu získání <b>stačí</b> pouze Váš <b>podpis</b> na přiloženém smluvním dodatku (druhý si uschovejte).<br />Dokument <b>vložte</b> do připojené odpovědní obálky a <b>zašlete</b> zpět (poštovné hradíme samozřejmě za Vás). Vše ostatní bezplatně zajistíme my.<br /><br />V případě dotazů nebo zájmu o jiný výhodný produkt s delší dobou trvání a obdobnými podmínkami nás neváhejte kontaktovat na bezplatné lince 800 393 393 nebo přijďte do nejbližšího zákaznického centra. Více informací také na www.innogy.cz<br /><br /><b>POZOR:</b> Podepsaný dokument nám prosím zašlete prostřednictvím přiložené odpovědní obálky do <b>.***</b><br /><br />S úctou<br /></p>
+</body>]]>
+</BODY>
+<BODY1><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+Přílohy:<br />Zašlete nám: 1 x Dodatek.<br />Uschovejte si: 1 x Dodatek, Informace pro zákazníka, Ceník, Ceník služeb.<br /></p>
+</body>]]>
+</BODY1>
+<BODY2><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+* Uvedeného bonusu postupně dosáhne zákazník odebírající od innogy plyn na základě dodatku na produktovou řadu plyn<br />Relax+ 24 uzavřeného v době od 1. 9. 2016 do 31. 12. 2016 při modelové roční spotřebě  MWh. Konkrétní výše každého ze dvou postupně vyplácených bonusů je závislá na zákazníkem skutečně dosažené spotřebě, přičemž nejde o vztah přímé ani nepřímé úměry. Příslušná část bonusu bude zpětně zohledněna vždy ve fakturaci za energie. Výplata v hotovosti není možná. Podrobné podmínky přiznání bonusu jsou uvedeny v "Ceníku služeb pro produktovou řadu plyn Relax+ 24", který je účinný od 1. 9. 2016; podrobnější informace naleznete na www.innogy.cz a na vyžádání na zákaznických centrech innogy.<br /><br />** Pokles ceny a úspora vychází z modelového srovnání mezi Vaší aktuálně platnou cenou dle ceníku sjednané produktové řady<br />a cenou dle Ceníku plyn Relax+ 24, platného od 1. 11. 2016 za předpokladu, že Smlouva na tuto produktovou řadu bude uzavřena s účinností od 1. 11. 2016 do 1. 11. 2018 (úspory v jiné výši je dosahováno i při odlišné účinnosti smlouvy na tuto produktovou řadu). Uvedený pokles ceny a celková úspora za období trvání Smlouvy, která zahrnuje také výše uvedený, dvakrát - tedy v každém roce dodávky postupně vyplacený - bonus, odpovídá modelové roční spotřebě ve výši  MWh (není do ní zahrnut vliv státem regulovaných cen za distribuci a DPH). Příslušná část bonusu bude zpětně zohledněna vždy ve fakturaci za energie. Tato spotřeba vychází z průměrné roční spotřeby zjištěné z historických spotřeb zákazníků oslovených touto nabídkou. Konkrétní úspora každého zákazníka je závislá na jeho skutečně dosažené spotřebě. Váš aktuální ceník pro účely zjištění konkrétní úspory naleznete na www.innogy.cz nebo získáte na vyžádání na zákaznických centrech innogy.<br /><br />*** Uvedená lhůta má charakter lhůty, během níž může zákazník učinit informované rozhodnutí a doručit podepsaný Dodatek zpět innogy. Tento produkt může být za stejných cenových podmínek nabízen rovněž na jakémkoli zákaznickém centru innogy nebo na bezplatné lince 800 393 393, a to pokud se tak stane - nejméně po dobu 1 měsíce po uplynutí výše uvedené lhůty, nejdéle však do vydání ceníku s odlišnými cenami tohoto produktu. Na dodatky doručené po uvedené lhůtě se vztahují pravidla uvedená ve smluvním textu přiloženého Dodatku.<br /><br />Tento dopis má informativní povahu a není sám o sobě návrhem na uzavření smlouvy/dodatku.<br /></p>
+</body>]]>
+</BODY2>
+<BONUS></BONUS>
+<CANCDATE></CANCDATE>
+<CB_BBP_A></CB_BBP_A>
+<CB_BBP_COLL></CB_BBP_COLL>
+<CB_BBP_PAYM_ORD></CB_BBP_PAYM_ORD>
+<CB_BBP_PER_M></CB_BBP_PER_M>
+<CB_BBP_PER_Q></CB_BBP_PER_Q>
+<CB_BBP_SIPO></CB_BBP_SIPO>
+<CB_COM_E></CB_COM_E>
+<CB_COM_P>1</CB_COM_P>
+<CB_COR_CUST>1</CB_COR_CUST>
+<CB_COR_ODPK></CB_COR_ODPK>
+<CB_COR_OTHER></CB_COR_OTHER>
+<CB_COR_PREM></CB_COR_PREM>
+<CB_CUSTCAT_B></CB_CUSTCAT_B>
+<CB_CUSTCAT_H></CB_CUSTCAT_H>
+<CB_FPAY></CB_FPAY>
+<CB_INV_A></CB_INV_A>
+<CB_INV_ACCOUNT></CB_INV_ACCOUNT>
+<CB_INV_B></CB_INV_B>
+<CB_INV_COLL></CB_INV_COLL>
+<CB_INV_DEP></CB_INV_DEP>
+<CB_I_TZD></CB_I_TZD>
+<CB_N_TZD></CB_N_TZD>
+<CB_PROXY1></CB_PROXY1>
+<CB_PROXY2></CB_PROXY2>
+<CB_PROXY2_TERM></CB_PROXY2_TERM>
+<CB_PROXY3></CB_PROXY3>
+<CB_PROXY4_TERM></CB_PROXY4_TERM>
+<CB_PROXY5_TERM></CB_PROXY5_TERM>
+<CB_REASON_C></CB_REASON_C>
+<CB_REASON_N></CB_REASON_N>
+<CB_REASON_T></CB_REASON_T>
+<CB_R_TZD></CB_R_TZD>
+<CB_SZK_EMAIL></CB_SZK_EMAIL>
+<CB_SZK_INNO></CB_SZK_INNO>
+<CB_SZK_POSTA>1</CB_SZK_POSTA>
+<CEL_BONUS></CEL_BONUS>
+<COMMODITY>P</COMMODITY>
+<COMMODITY_DESCRIPTION>plynu</COMMODITY_DESCRIPTION>
+<COMMODITY_DESCRIPTION_I>zemního plynu</COMMODITY_DESCRIPTION_I>
+<COMMODITY_DESCRIPTION_II>PLYNU</COMMODITY_DESCRIPTION_II>
+<COMMODITY_DESCRIPTION_III>zemního plynu</COMMODITY_DESCRIPTION_III>
+<COMMODITY_DESCRIPTION_IV></COMMODITY_DESCRIPTION_IV>
+<COMMODITY_DESCRIPTION_IX>plyn</COMMODITY_DESCRIPTION_IX>
+<COMMODITY_DESCRIPTION_V></COMMODITY_DESCRIPTION_V>
+<COMMODITY_DESCRIPTION_VI></COMMODITY_DESCRIPTION_VI>
+<COMMODITY_DESCRIPTION_VII></COMMODITY_DESCRIPTION_VII>
+<COMMODITY_DESCRIPTION_VIII>zemní plyn</COMMODITY_DESCRIPTION_VIII>
+<COMMODITY_DESCRIPTION_X>zemní plyn</COMMODITY_DESCRIPTION_X>
+<COMMODITY_DESCRIPTION_XI>plyn</COMMODITY_DESCRIPTION_XI>
+<COMMODITY_DESCRIPTION_XII>odebraný plyn a ostatní služby dodávky</COMMODITY_DESCRIPTION_XII>
+<COMMODITY_DESCRIPTION_XIII>PLYN</COMMODITY_DESCRIPTION_XIII>
+<COMMODITY_UNIT>kWh</COMMODITY_UNIT>
+<CONTACTBDATE></CONTACTBDATE>
+<CONTACTNAME></CONTACTNAME>
+<CONTRACTDATE></CONTRACTDATE>
+<CONTRACT_REQ_END></CONTRACT_REQ_END>
+<CONTRACT_REQ_METER></CONTRACT_REQ_METER>
+<CONTRACT_START></CONTRACT_START>
+<CONTRACT_START_DAY></CONTRACT_START_DAY>
+<CONTRACT_START_IJOIN></CONTRACT_START_IJOIN>
+<CONTRACT_START_INDIK></CONTRACT_START_INDIK>
+<CONTRACT_START_MONTH></CONTRACT_START_MONTH>
+<CONTRACT_START_YEAR></CONTRACT_START_YEAR>
+<CONTRNUMBER></CONTRNUMBER>
+<CONTRVALIDFROM></CONTRVALIDFROM>
+<CONTRVALID_M_DAY></CONTRVALID_M_DAY>
+<CONTSIGNON></CONTSIGNON>
+<CONTSTART_ZSJ></CONTSTART_ZSJ>
+<CORADDRESS1>Jiráskova 841</CORADDRESS1>
+<CORADDRESS1COUR>Jiráskova 841</CORADDRESS1COUR>
+<CORADDRESS2>293 01 Mladá Boleslav</CORADDRESS2>
+<CORADDRESS2COUR>293 01 Mladá Boleslav</CORADDRESS2COUR>
+<CORADDRESSALL>Jiráskova 841, 293 01 Mladá Boleslav</CORADDRESSALL>
+<CORCITY>Mladá Boleslav</CORCITY>
+<CORCITYCODE>293 01</CORCITYCODE>
+<CORCITYPART>Mladá Boleslav</CORCITYPART>
+<CORCOMPANYCOUR></CORCOMPANYCOUR>
+<CORCOUNTRY>CZ</CORCOUNTRY>
+<CORDATECOUR></CORDATECOUR>
+<COREMAIL></COREMAIL>
+<CORMAIL_ODPK></CORMAIL_ODPK>
+<CORNAME>Jindřiška Najmanová</CORNAME>
+<CORPARTNER_NO>9510274620</CORPARTNER_NO>
+<CORPARTNER_ODPK></CORPARTNER_ODPK>
+<CORPOSTALCODE>293 01</CORPOSTALCODE>
+<CORSTREET>Jiráskova</CORSTREET>
+<CORSTREETNUM>841</CORSTREETNUM>
+<CORSTREET_NUM1>841</CORSTREET_NUM1>
+<CORSTREET_NUM2></CORSTREET_NUM2>
+<CORSTRNUMBER>841</CORSTRNUMBER>
+<CORSZK_ODPK></CORSZK_ODPK>
+<CORTEL></CORTEL>
+<CORTEL_ODPK></CORTEL_ODPK>
+<CSADDRESS></CSADDRESS>
+<CSSECTION>Oddělení komplexních požadavků</CSSECTION>
+<CUSTADDRESS>Jiráskova 841, 293 01 Mladá Boleslav</CUSTADDRESS>
+<CUSTADDRESS1>Jiráskova 841</CUSTADDRESS1>
+<CUSTADDRESS2>293 01 Mladá Boleslav</CUSTADDRESS2>
+<CUSTBDATEIC>01.07.1950</CUSTBDATEIC>
+<CUSTBIRTHDATE>01.07.1950</CUSTBIRTHDATE>
+<CUSTCATEGORY></CUSTCATEGORY>
+<CUSTCENTER>Zákaznické centrum skupiny RWE</CUSTCENTER>
+<CUSTCITY>Mladá Boleslav</CUSTCITY>
+<CUSTCITYPART>Mladá Boleslav</CUSTCITYPART>
+<CUSTCOMPCITY></CUSTCOMPCITY>
+<CUSTCOMPIC></CUSTCOMPIC>
+<CUSTCOMPNAME></CUSTCOMPNAME>
+<CUSTCOMPPOSTALCODE></CUSTCOMPPOSTALCODE>
+<CUSTCOMPSTREET></CUSTCOMPSTREET>
+<CUSTCOMPSTRNUMBER></CUSTCOMPSTRNUMBER>
+<CUSTCOUNTRY></CUSTCOUNTRY>
+<CUSTDIC></CUSTDIC>
+<CUSTEINVOICE></CUSTEINVOICE>
+<CUSTEMAIL></CUSTEMAIL>
+<CUSTIC></CUSTIC>
+<CUSTLOG24></CUSTLOG24>
+<CUSTMOBTEL></CUSTMOBTEL>
+<CUSTNAME>Jindřiška Najmanová</CUSTNAME>
+<CUSTNAME2></CUSTNAME2>
+<CUSTNUMB>9510274620</CUSTNUMB>
+<CUSTPERSCARDID></CUSTPERSCARDID>
+<CUSTPERSCITY>Mladá Boleslav</CUSTPERSCITY>
+<CUSTPERSIC></CUSTPERSIC>
+<CUSTPERSNAME>Jindřiška Najmanová</CUSTPERSNAME>
+<CUSTPERSPOSTALCODE>293 01</CUSTPERSPOSTALCODE>
+<CUSTPERSSTREET>Jiráskova</CUSTPERSSTREET>
+<CUSTPERSSTRNUMBER>841</CUSTPERSSTRNUMBER>
+<CUSTPEVTEL></CUSTPEVTEL>
+<CUSTPOSTALCODE>293 01</CUSTPOSTALCODE>
+<CUSTPRIOEMAIL></CUSTPRIOEMAIL>
+<CUSTPRIOTEL></CUSTPRIOTEL>
+<CUSTPROXY></CUSTPROXY>
+<CUSTRC></CUSTRC>
+<CUSTREGISTER></CUSTREGISTER>
+<CUSTSTAV24></CUSTSTAV24>
+<CUSTSTREET>Jiráskova</CUSTSTREET>
+<CUSTSTRNUMBER>841</CUSTSTRNUMBER>
+<CUSTSTRNUMBER1>841</CUSTSTRNUMBER1>
+<CUSTSTRNUMBER2></CUSTSTRNUMBER2>
+<CUSTSZK>YP_PAP</CUSTSZK>
+<CUSTTEL1></CUSTTEL1>
+<CUSTTEL2></CUSTTEL2>
+<CUSTTELCOUR></CUSTTELCOUR>
+<CUSTTITLELET>Vážená paní Najmanová</CUSTTITLELET>
+<CUSTTITLELETCOM>Vážená paní Najmanová,</CUSTTITLELETCOM>
+<CUSTTYPE>H</CUSTTYPE>
+<C_FIELD_1>6170179720</C_FIELD_1>
+<C_FIELD_10></C_FIELD_10>
+<C_FIELD_11></C_FIELD_11>
+<C_FIELD_12></C_FIELD_12>
+<C_FIELD_13></C_FIELD_13>
+<C_FIELD_14></C_FIELD_14>
+<C_FIELD_15></C_FIELD_15>
+<C_FIELD_16></C_FIELD_16>
+<C_FIELD_17></C_FIELD_17>
+<C_FIELD_18></C_FIELD_18>
+<C_FIELD_19></C_FIELD_19>
+<C_FIELD_2>27ZG200Z0191998D</C_FIELD_2>
+<C_FIELD_20></C_FIELD_20>
+<C_FIELD_21></C_FIELD_21>
+<C_FIELD_22></C_FIELD_22>
+<C_FIELD_23></C_FIELD_23>
+<C_FIELD_24></C_FIELD_24>
+<C_FIELD_25></C_FIELD_25>
+<C_FIELD_26></C_FIELD_26>
+<C_FIELD_27></C_FIELD_27>
+<C_FIELD_28></C_FIELD_28>
+<C_FIELD_29></C_FIELD_29>
+<C_FIELD_3></C_FIELD_3>
+<C_FIELD_30></C_FIELD_30>
+<C_FIELD_4></C_FIELD_4>
+<C_FIELD_5></C_FIELD_5>
+<C_FIELD_6></C_FIELD_6>
+<C_FIELD_7>09.04.2019</C_FIELD_7>
+<C_FIELD_8></C_FIELD_8>
+<C_FIELD_9></C_FIELD_9>
+<C_VOUCH_EXTRA_VALUE></C_VOUCH_EXTRA_VALUE>
+<C_VOUCH_INITIAL_VALUE></C_VOUCH_INITIAL_VALUE>
+<C_VOUCH_TOTAL_VALUE></C_VOUCH_TOTAL_VALUE>
+<DATE>08.11.2023</DATE>
+<DATE_CUST>08.11.2023</DATE_CUST>
+<DATE_SAL>08.11.2023</DATE_SAL>
+<DAT_VYSTAV>09.04.2019</DAT_VYSTAV>
+<DIST_CHANNEL></DIST_CHANNEL>
+<DOC_ID_BARCODE>321000000000144721</DOC_ID_BARCODE>
+<DPI_CONTRACT_END></DPI_CONTRACT_END>
+<EYC></EYC>
+<EYCK></EYCK>
+<HEADER1></HEADER1>
+<HEADER2></HEADER2>
+<INCACCBANK></INCACCBANK>
+<INCACCNO></INCACCNO>
+<ITEM_TYPE></ITEM_TYPE>
+<KOD_RWE></KOD_RWE>
+<LICENCENO></LICENCENO>
+<LOGO></LOGO>
+<MEDIATOR></MEDIATOR>
+<METPROD>plynoměru</METPROD>
+<MIDDLEMAN>innogy Zákaznické služby, s.r.o.</MIDDLEMAN>
+<MIDD_INVISIBLE>X</MIDD_INVISIBLE>
+<MODEL_SPOTREBA></MODEL_SPOTREBA>
+<NEW_LC></NEW_LC>
+<OBOR></OBOR>
+<OFFERVALIDTO></OFFERVALIDTO>
+<OPPORTUNITY></OPPORTUNITY>
+<OPT_CP_REASON></OPT_CP_REASON>
+<OPT_FINCHANNEL></OPT_FINCHANNEL>
+<OPT_LABEL></OPT_LABEL>
+<OPT_NUMB></OPT_NUMB>
+<ORDER_CREATE></ORDER_CREATE>
+<ORDER_NUM></ORDER_NUM>
+<OUTACCBANK></OUTACCBANK>
+<OUTACCNO></OUTACCNO>
+<PODPIS></PODPIS>
+<PODPIS1></PODPIS1>
+<PODPIS2></PODPIS2>
+<POKLES_CENY_I></POKLES_CENY_I>
+<POKLES_CENY_II></POKLES_CENY_II>
+<POKLES_CENY_III></POKLES_CENY_III>
+<POKLES_CENY_IV></POKLES_CENY_IV>
+<POKLES_CENY_V></POKLES_CENY_V>
+<PREMADDRESS>Jiráskova 841, 293 01 Mladá Boleslav</PREMADDRESS>
+<PREMADDRESS1>Jiráskova 841</PREMADDRESS1>
+<PREMADDRESS2>293 01 Mladá Boleslav</PREMADDRESS2>
+<PREMADDRESS3>Mladá Boleslav, Jiráskova 841, 293 01</PREMADDRESS3>
+<PREMADDRESS3_E></PREMADDRESS3_E>
+<PREMADDRESS3_G>Mladá Boleslav, Jiráskova 841, 293 01</PREMADDRESS3_G>
+<PREMADR>Jiráskova 841, 293 01 Mladá Boleslav</PREMADR>
+<PREMCITY>Mladá Boleslav</PREMCITY>
+<PREMCITYPART>Mladá Boleslav II</PREMCITYPART>
+<PREMEAN></PREMEAN>
+<PREMEIC>27ZG200Z0191998D</PREMEIC>
+<PREMEIC_EGD>200Z0191998D</PREMEIC_EGD>
+<PREMEXT>27ZG200Z0191998D</PREMEXT>
+<PREMFLAT></PREMFLAT>
+<PREMFLOOR>26</PREMFLOOR>
+<PREMFLOOR_FLAT>26</PREMFLOOR_FLAT>
+<PREMKU>Mladá Boleslav II</PREMKU>
+<PREMKUPC>3525</PREMKUPC>
+<PREMKU_PC>parc.3525</PREMKU_PC>
+<PREMLABEL>EIC</PREMLABEL>
+<PREMLOC_CB_B></PREMLOC_CB_B>
+<PREMLOC_CB_P></PREMLOC_CB_P>
+<PREMLOC_CB_R>1</PREMLOC_CB_R>
+<PREMNUMBER>9300171893</PREMNUMBER>
+<PREMNUMBER_E></PREMNUMBER_E>
+<PREMNUMBER_G>9300171893</PREMNUMBER_G>
+<PREMPOSTALCODE>293 01</PREMPOSTALCODE>
+<PREMSPECIFY></PREMSPECIFY>
+<PREMSTREET>Jiráskova</PREMSTREET>
+<PREMSTRNUMBER>841</PREMSTRNUMBER>
+<PREMSTRNUMBER1>841</PREMSTRNUMBER1>
+<PREMSTRNUMBER2></PREMSTRNUMBER2>
+<PREMTEL></PREMTEL>
+<PREMVBSAR>0003</PREMVBSAR>
+<PREMVBSARTTXT>Rodinný dům</PREMVBSARTTXT>
+<PREVPRODGROUP></PREVPRODGROUP>
+<PREVSUPPL></PREVSUPPL>
+<PRICELIST></PRICELIST>
+<PRICELISTTEXT></PRICELISTTEXT>
+<PRICELISTVALIDFROM></PRICELISTVALIDFROM>
+<PRICELISTVALIDFROM_M></PRICELISTVALIDFROM_M>
+<PRICELISTVALIDITY></PRICELISTVALIDITY>
+<PRICELISTVALIDTO></PRICELISTVALIDTO>
+<PRILOHA1></PRILOHA1>
+<PRILOHA2></PRILOHA2>
+<PRINT_ODPK></PRINT_ODPK>
+<PRINT_ODPK_GDPR></PRINT_ODPK_GDPR>
+<PRODCODE></PRODCODE>
+<PRODGROUP></PRODGROUP>
+<PROMO_CODE></PROMO_CODE>
+<REASON></REASON>
+<REGISTER1>Městský soud v Praze, sp.zn. C 220583</REGISTER1>
+<SALESACCOUNTNO>17231083/0300</SALESACCOUNTNO>
+<SALESADDRESS>Limuzská 3135/12, 100 00 Praha 10</SALESADDRESS>
+<SALESADDRESS1>Limuzská 3135/12</SALESADDRESS1>
+<SALESADDRESS2>100 00 Praha 10</SALESADDRESS2>
+<SALESADDRESSF>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SALESADDRESSF>
+<SALESALL>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALESALL>
+<SALESCITY>Praha 10</SALESCITY>
+<SALESCODE></SALESCODE>
+<SALESDIC>CZ49903209</SALESDIC>
+<SALESIC>49903209</SALESIC>
+<SALESNAME>innogy Energie, s.r.o.</SALESNAME>
+<SALESPOSTALCODE>108 00</SALESPOSTALCODE>
+<SALESREGISTER>Městský soud v Praze, sp.zn. C 220583</SALESREGISTER>
+<SALESREGISTER1>Městský soud v Praze</SALESREGISTER1>
+<SALESREGISTER2>sp.zn. C 220583</SALESREGISTER2>
+<SALESROLE1>předseda představenstva</SALESROLE1>
+<SALESROLE2>člen představenstva</SALESROLE2>
+<SALESSIGN1></SALESSIGN1>
+<SALESSIGN2></SALESSIGN2>
+<SALESSTREET>Limuzská</SALESSTREET>
+<SALESSTRNUMBER>3135/12</SALESSTRNUMBER>
+<SALES_ID>ENE</SALES_ID>
+<SALES_PART_I>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10,</SALES_PART_I>
+<SALES_PART_II>IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALES_PART_II>
+<SALES_POM>(v dokumentu jako „innogy”)</SALES_POM>
+<SIPO></SIPO>
+<SUPPL1>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SUPPL1>
+<SUPPLDIC>CZ49903209</SUPPLDIC>
+<SUPPLIC>49903209</SUPPLIC>
+<TELEFON></TELEFON>
+<TEMPL_CODE>C10</TEMPL_CODE>
+<TEMPL_DESCRIPTION>Průvodní dopis - C10</TEMPL_DESCRIPTION>
+<TEXT_VAR></TEXT_VAR>
+<USERNAME>Bc. Petra Dvořáková</USERNAME>
+<USERPROFILE></USERPROFILE>
+<USE_PREM></USE_PREM>
+<VOP_VER></VOP_VER>
+<VYS_BONUS></VYS_BONUS>
+<WHERE>Ostrava</WHERE>
+<WHERE_6P>Ostravě</WHERE_6P>
+<WHERE_CUST>Ostrava</WHERE_CUST>
+<WHERE_SAL>Ostrava</WHERE_SAL>
+<ZCONTPLN2></ZCONTPLN2>
+<ZCONTQUOTPLN></ZCONTQUOTPLN>
+<ZEPREI_AB></ZEPREI_AB>
+<ZPRINTED></ZPRINTED>
+<ZPUS_UZAV>03</ZPUS_UZAV>
+<ZTVOP_NEXT></ZTVOP_NEXT>
+<ZZVOP_VERZE_NEXT></ZZVOP_VERZE_NEXT>
+<ADD_BARCODE>00</ADD_BARCODE>
+</parameters>
+</form>

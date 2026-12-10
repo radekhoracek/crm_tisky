@@ -1,0 +1,287 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>NÁVRH </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>NA UKONČENÍ SMLOUVY O SDRUŽENÝCH 
+SLUŽBÁCH DODÁVKY DOHODOU</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> </Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\SALES_v02.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Zájemce o pojištění (dále též "pojištěný")</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CUST_v05.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>*) nepovinný údaj - jeho poskytnutím však umožníte významné zkvalitnění komunikace s Vámi a zvýšení kvality poskytovaných služeb</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Já, níže podepsaný (-á), žádám o nesnižování zálohových plateb sjednaných na úhradu spotřeby komodity na výše uvedeném místě spotřeby, neboť důvodně předpokládám, že výše spotřeby v následujících zúčtovacích obdobích bude ovlivněna jedním nebo vícero níže uvedenými důvody:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- častou změnou počtu členů domácnosti,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- rekonstrukcí nemovitosti,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- omezením dosud využívaných jiných zdrojů energií,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- sezónním využitím nemovitosti,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- využíváním energie i pro jiné účely,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>- či jiným objektivním důvodem majícím vliv na spotřebu energií.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Beru na vědomí, že zálohové platby jsou Obchodníkem stanoveny v souladu se zákonem c. 458/2000 Sb., energetický zákon ve znění pozdějších předpisu. Pokud však v rámci periodického vyúctování bude výše zálohové platby stanovena nižší než výše zálohové platby platná pro předcházející období, požaduji použít v předpisu záloh na další období zálohu ve výši předcházejícího období s odkazem na výše uvedené.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>V případě, že v rámci periodického vyúčtování bude výše zálohové platby stanovena vyšší než výše zálohové platby platná pro předcházející období, beru na vědomí, že je Obchodník oprávněn provést její navýšení na nově stanovenou výši.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Jsem si vědom (-a), že mohu kdykoli bezplatně požádat Obchodníka o ukončení nesnižování zálohových plateb.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Vznikla-li tato listina jako fyzický dokument, jsou účastníci jednostranně oprávněni provést její neautorizovanou konverzi do elektronické formy (v běžných el. formátech). Má se za to, že konvertovaný dokument, který věrně zachycuje obraz originálu, má mezi účastníky, jakož i vůči třetím stranám, právní a důkazní sílu originálu a lze se jej dovolávat k důkazu samostatně bez nutnosti předkládat originál. Originál je možné skartovat, aniž by jeho absence účastníkům byla jakkoli k tíži. Účastníci berou na vědomí a souhlasí s tím, že innogy toto právo může využít po podpisu této listiny s tím, že pro zákazníky innogy s aktivním odběrem komodity bude el. verze zaslána do zák. aplikace, v níž má zákazník účet (přihlášení viz innogy.cz), přičemž zákazník má možnost podat ve lhůtě 45 dnů od vložení dokumentu na tento účet písemnou námitku neshody el. podoby dokumentu s originálem. Účastníci mají možnost vyžádat si zaslání el. verze na e-mail nebo se s ním osobně seznámit na kterémkoli zák. centru. Po marném uplynutí této lhůty se má za to, že takový el. dokument je plně shodný s originálem a vyjadřuje vůli účastníků v něm zachycenou stejně, jako kdyby byl elektronicky učiněn. Zákazník má kdykoli za trvání komoditní smlouvy přístup k el. dokumentům na tomto účtu. Účastníci se dohodli, že listina bude v innogy konvertována pomocí skeneru a archivována s využitím dlouhodobé údržby pomocí el. pečetí v el. systému innogy podle § 562 z. č. 89/2012 Sb. Podrobnější podmínky digitalizace innogy deklaruje na innogy.cz a na zák. centrech v dokumentu „Technický standard innogy pro digitalizaci dokumentů“.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Účastníci shodně považují takto konvertovaný el. dokument za ekvivalent originálu a jeho věrný obraz.</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\FormularPodpisy_v7.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

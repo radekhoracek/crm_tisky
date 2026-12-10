@@ -1,0 +1,40 @@
+<sendMessage>
+     <!--Optional:-->
+     <messageType>MAIL</messageType>
+
+     <secret>SeCreT845</secret>
+     <!--Optional:-->
+     <fromAddress>noreply@innogy.cz</fromAddress>
+     
+     <fromAddressString>innogy</fromAddressString>  
+     <!--Zero or more repetitions:-->
+     <toAddresses>baborova@kadel.cz</toAddresses>
+     <source>ISU</source>
+     <process>F-M003</process>  
+     <templateName>Billing_ELFA_I24_notif</templateName>
+     <!--Optional:-->
+			<messageData>
+<root>
+  <subj>Novy dokument od innogy</subj>
+  <osloveni>Příkryle</osloveni>
+    <PARTNER_NO>361254539</PARTNER_NO>
+  <document_link_list>
+  <document_link>
+               <name>Dokument2</name>
+               <link>https://innosvet.cz/doc?xxfs</link>
+               <sort_order>2</sort_order>
+  </document_link>
+  <document_link>
+               <name>Dokument1</name>
+               <link>https://www.seznam.cz/</link>
+               <sort_order>1</sort_order>
+  </document_link>
+    <document_link>
+               <name>Dokument3</name>
+               <link>https://www.seznam.cz/</link>
+               <sort_order>3</sort_order>
+  </document_link>
+  </document_link_list>
+ </root>
+            </messageData>
+</sendMessage>

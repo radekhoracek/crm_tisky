@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Mapping alwaysAddRootElement="true">
+   <DataModel root-path="">\\CRM\data\form.datamodel</DataModel>
+   <Rules>
+      <Rule copySubtree="false" name="/form" xpath="/form"/>
+      <Rule copySubtree="false"
+            name="/form/COMMON/general_header/ccm_id"
+            xpath="parameters/DOC_ID_BARCODE"/>
+      <Rule copySubtree="true" name="/form/header" xpath="header"/>
+      <Rule copySubtree="true" name="/form/parameters" xpath="parameters"/>
+      <Rule copySubtree="true"
+            name="/form/parameters_raw"
+            preserveSpaces="true"
+            xpath="parameters"/>
+      <Rule copySubtree="true"
+            name="/form/parameters_raw/CORESS"
+            xpath="CORESS"/>
+      <Rule copySubtree="true"
+            name="/form/parameters_raw/HEADER2"
+            xpath="HEADER2"/>
+   </Rules>
+   <Params/>
+   <Namespaces/>
+</Mapping>

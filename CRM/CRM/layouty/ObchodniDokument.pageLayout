@@ -1,0 +1,34 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Body">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="3.2cm" anchorSide="same"></Top>
+  <Right distance="28347.0mpt" anchorSide="same"></Right>
+  <Bottom distance="1.6cm" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Nadpis">
+  <Left distance="56693.0mpt" anchorSide="same"></Left>
+  <Top distance="42519.0mpt" anchorSide="same"></Top>
+  <Right distance="141732.0mpt" anchorSide="same"></Right>
+  <Bottom distance="756851.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVlevo">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="801070.0mpt" anchorSide="same"></Top>
+  <Right distance="198426.0mpt" anchorSide="same"></Right>
+  <Bottom distance="22961.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravo">
+  <Left distance="402430.0mpt" anchorSide="same"></Left>
+  <Top distance="801070.0mpt" anchorSide="same"></Top>
+  <Right distance="28436.0mpt" anchorSide="same"></Right>
+  <Bottom distance="22961.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="14173.0mpt" anchorSide="same"></Top>
+  <Right distance="141733.0mpt" anchorSide="same"></Right>
+  <Bottom distance="799370.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

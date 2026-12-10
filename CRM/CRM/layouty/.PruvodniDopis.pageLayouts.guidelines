@@ -1,0 +1,47 @@
+<PageLayoutsGuidelines>
+ <First>
+  <Guidelines>
+   <Guideline position="538583" type="horizontal">
+    <AttachedIds>
+     <AttachedId>6</AttachedId>
+     <AttachedId>5</AttachedId>
+     <AttachedId>3</AttachedId>
+     <AttachedId>0</AttachedId>
+     <AttachedId>1</AttachedId>
+     <AttachedId>8</AttachedId>
+     <AttachedId>7</AttachedId>
+    </AttachedIds>
+   </Guideline>
+   <Guideline position="70866" type="horizontal">
+    <AttachedIds>
+     <AttachedId>0</AttachedId>
+     <AttachedId>1</AttachedId>
+    </AttachedIds>
+   </Guideline>
+  </Guidelines>
+ </First>
+ <DefaultPageLayout>
+  <Guidelines>
+   <Guideline position="70866" type="horizontal">
+    <AttachedIds>
+     <AttachedId>0</AttachedId>
+    </AttachedIds>
+   </Guideline>
+   <Guideline position="538583" type="horizontal">
+    <AttachedIds>
+     <AttachedId>0</AttachedId>
+    </AttachedIds>
+   </Guideline>
+   <Guideline position="28346" type="vertical">
+    <AttachedIds>
+     <AttachedId>0</AttachedId>
+    </AttachedIds>
+   </Guideline>
+   <Guideline position="813543" type="vertical">
+    <AttachedIds>
+     <AttachedId>0</AttachedId>
+    </AttachedIds>
+   </Guideline>
+  </Guidelines>
+ </DefaultPageLayout>
+</PageLayoutsGuidelines>

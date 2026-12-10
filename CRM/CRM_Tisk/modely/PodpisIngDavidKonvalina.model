@@ -1,0 +1,43 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>9.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+  </Style>
+  <Image uri="mtx://CRM_Tisk/grafika/signature_OD.png">
+   <Style>
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Margin>
+    <Padding top="0.0mpt" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+    <Border>
+     <Bottom width="426.0mpt" color="rgb(0,0,0)" style="dotted"></Bottom>
+    </Border>
+    <Width>4.5cm</Width>
+    <Stretch>keep_aspect_ratio</Stretch>
+   </Style>
+  </Image>
+  <Par>
+   <Span>
+    <Text>Ing. David Konvalina</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Text>ředitel prodeje domácnostem</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Text>a maloodběratelům</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Text>innogy Energie, s.r.o.</Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

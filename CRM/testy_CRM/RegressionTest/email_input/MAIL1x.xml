@@ -1,0 +1,22 @@
+<sendMessage>
+<!-- Optional: -->
+<messageType>MAIL</messageType>
+<secret>SeCreT845</secret>
+<!-- Optional: -->
+<fromAddress>noreply@innogy.cz</fromAddress>
+<fromAddressString>innogy</fromAddressString>
+<!-- Zero or more repetitions: -->
+<toAddresses>kristyna.velkova@kwsoft.cz</toAddresses>
+<source>${SOURCE}</source>
+<CCM_ID>${CCM_ID}</CCM_ID>
+<process>F-M003</process>
+<templateName>Billing_ELFA_I24_notif</templateName>
+<statusReport>0</statusReport>
+<!-- Optional: -->
+<messageData>
+<root>
+  <subj>Nový dokument od innogy</subj>
+  <osloveni>Vážená paní Nová</osloveni>
+</root>
+</messageData>
+</sendMessage>

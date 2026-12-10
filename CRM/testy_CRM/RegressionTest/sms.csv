@@ -1,0 +1,5 @@
+template,source,input,output
+CRM/sablony/SMS/EmailNedorucenka,KADLEC,RegressionTest/sms_input/EmailNedorucenka.xml,RegressionTest/sms_output/EmailNedorucenka.txt
+CRM/sablony/SMS/novyDokument,KADLEC,RegressionTest/sms_input/novyDokument.xml,RegressionTest/sms_output/novyDokument.txt
+CRM/sablony/SMS/universal01,KADLEC,RegressionTest/sms_input/universal01.xml,RegressionTest/sms_output/universal01.txt
+kampane/sablony/sms/forward,KADLEC,RegressionTest/sms_input/kampane.xml,RegressionTest/sms_output/kampane.txt

@@ -1,0 +1,994 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section id="Formular">
+  <Style>
+   <PageLayouts parentRef="layouty\CRMOBS.pageLayouts"></PageLayouts>
+   <PageNumberStart>continue</PageNumberStart>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <DynamicStyles>
+     <DynamicStyleRef></DynamicStyleRef>
+    </DynamicStyles>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>14.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>SMLOUVA</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>9.9pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> O SDRUŽENÝCH SLUŽBÁCH DODÁVKY PLYNU</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceAfter resolution="combine">0.08cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>dále jen („Smlouva“)</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>uzavřená mezi následujícími Smluvními stranami („Strany“):</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularObchodnikCrmobs.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="lineAdresa">''</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\KodyCrmobs.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularZakaznikCmbobs.model">
+    <Param name="form">$form</Param>
+    <Param name="telefonPlusEmail">false</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\AdresaProDorucovaniCrmobs.model">
+    <Param name="form">$form</Param>
+    <Param name="indexAddress">'3)'</Param>
+    <Param name="indexPhone">'1)'</Param>
+    <Param name="indexEmail">'1)'</Param>
+   </ContainerPartRef>
+   <Container id="BODY">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Smluvni_a_technicke_podminky">
+    <Style>
+     <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Par>
+     <Style parentName="OdstavecNadpisCrmobs"></Style>
+     <Span>
+      <Text>SMLUVNÍ A TECHNICKÉ PODMÍNKY</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>42585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>102750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>8.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Produkt:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PRODGROUP"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+         </Style>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Lhůta pro přijetí Nabídky a doručení podepsané Smlouvy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.OFFERVALIDTO"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Důvod sjednání Smlouvy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>0.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>369173.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell></Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_REASON_N">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Nový odběr</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel">
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>5)</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore">
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_REASON_T">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Změna zákazníka</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel">
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>6)</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore">
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_REASON_C">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Změna dodavatele - smlouvu s původním dodavatelem</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREVSUPPL"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>8.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>49269.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par></Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>       ukončí:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>7)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_TERMINATE_C">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>Zákazník</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore">
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_TERMINATE_S">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>innogy</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore">
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField dataNode="$form.parameters.CB_NO_TERMINATE">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>bez ukončení z vůle Zákazníka</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Odberne_misto">
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="OdstavecNadpisCrmobs"></Style>
+     <Span>
+      <Text>Odběrné místo Zákazníka </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontStyle></FontStyle>
+      </Style>
+      <Text>(v tomto dokumentu „OM“)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Adresa:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>2)3)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMADDRESS"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>165835.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>87996.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>EIC kód:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PREMEIC"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style>
+         <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+        </Style>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle></FontStyle>
+          </Style>
+          <Text>Plánovaná spotřeba:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.EYC">
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text> kWh/rok</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>77835.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.4cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>3.6cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.6cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Umístění plynoměru:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_GMETLOC_OUT">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>venkovní</Text>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxSpaceBefore">
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <InlineField description="" dataNode="$form.parameters.CB_GMETLOC_IN">
+           <Style parentName="CheckboxCrmobs"></Style>
+          </InlineField>
+         </Span>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text>vnitřní</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style>
+         <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+        </Style>
+        <Par>
+         <Span>
+          <Text>Výrobní číslo plynoměru:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>4)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text></Text>
+          <InlineField description="" dataNode="$form.parameters.GMETPRODNUM">
+           <DynamicStyles>
+            <DynamicStyleRef name="AllowInput"><![CDATA[$form.parameters.OPPORTUNITY.valueOf() != "X"]]></DynamicStyleRef>
+           </DynamicStyles>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style>
+         <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+        </Style>
+        <Par>
+         <Span>
+          <Text>Stav plynoměru:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>4)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.GMETQUAN">
+           <DynamicStyles>
+            <DynamicStyleRef name="AllowInput"><![CDATA[$form.parameters.OPPORTUNITY.valueOf() != "X"]]></DynamicStyleRef>
+           </DynamicStyles>
+           <Style>
+            <Align>right</Align>
+           </Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>4.1cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Vaše upřesnění místa odběru:</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>1)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <InlineField dataNode="$form.parameters.PREMSPECIFY">
+           <Style parentName="AllowInput"></Style>
+          </InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>337750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>160000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormCrmobs">
+      <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Požadovaný termín zahájení dodávky (v tomto dokumentu „TZD“) - účinnost Smlouvy:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <Style parentName="CheckboxLabel"></Style>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.CONTRACT_START"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+      <Output text-prefix="" text-suffix=""></Output>
+      <ResolvedParams>
+       <Param><![CDATA[$form]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <Container id="Nastaveni_platebniho_styku">
+      <Style>
+       <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+      </Style>
+      <ContainerPartRef uri="modely\BlokPlatebniStyk.model">
+       <Param name="form" type="datanoderef">$form</Param>
+      </ContainerPartRef>
+     </Container>
+    </ContainerPart>
+   </ContainerPart>
+   <Container>
+    <Style>
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>39040.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="Bez ohraniceni">
+      <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Vysvětlivky:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>1)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>nepovinný údaj </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>2)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>vyplňte, pokud se liší od adresy zákazníka </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>3)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>vyplňte: ulice, č. p./orient., obec, PSČ </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>4)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>vyplňte pouze v případě přepisu </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>5)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>bez předch. dodavatele </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>6)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>přepis </Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+           <FontStyle>superscript</FontStyle>
+          </Style>
+          <Text>7)</Text>
+         </Span>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>vyplňte pouze u změny dodavatele (bez změny zákazníka)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="BODY1">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY3">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY3_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+      <Output text-prefix="" text-suffix=""></Output>
+      <ResolvedParams>
+       <Param type="datanoderef"><![CDATA[$form]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <ContainerPartRef uri="modely\ZvlastniUjednaniCrmobs.model">
+      <Param name="form">$form</Param>
+      <Param name="form">$form</Param>
+     </ContainerPartRef>
+    </ContainerPart>
+   </ContainerPart>
+   <Container id="BODY4">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY4_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="FormularPodpisy_v3_2026">
+    <Style>
+     <SpaceBefore resolution="combine">1.5cm</SpaceBefore>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\FormularPodpisy_v3_2026.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\PatickaJsmeTuProVasCrmobs.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\PageCrmobs.model"></SectionPartRef>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulareCrmobs.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

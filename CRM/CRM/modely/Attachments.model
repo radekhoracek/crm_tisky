@@ -1,0 +1,33 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="attachments" ref="\\CRM\data\base64Attachments.datamodel"></ParamDef>
+ </DataDefinition>
+ <DocumentPart>
+  <VisibleIf><![CDATA[$attachments.attachments.personalizedAttachment.instanceCount() > 0]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPart>
+   <ForEach><![CDATA[$attachments.attachments.personalizedAttachment]]></ForEach>
+   <DataDefinition></DataDefinition>
+   <OutputSettingsRef uri="\\CRM\modely\PersonalizedAttachment.outputSettings"></OutputSettingsRef>
+   <DocumentPartRef>
+    <DataUri alternativeUri=""><![CDATA[$personalizedAttachment.attModelPath]]></DataUri>
+    <Param name="form">$attachments.attachments.CRM139</Param>
+   </DocumentPartRef>
+  </DocumentPart>
+ </DocumentPart>
+ <DocumentPart>
+  <VisibleIf><![CDATA[$attachments.attachments.offlineAttachment.instanceCount() > 0]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPart>
+   <ForEach><![CDATA[$attachments.attachments.offlineAttachment]]></ForEach>
+   <DataDefinition></DataDefinition>
+   <OutputSettingsRef uri="\\CRM\modely\OfflineAttachment.outputSettings"></OutputSettingsRef>
+   <AttachmentSection>
+    <DataUri alternativeUri=""><![CDATA[$offlineAttachment.attFilePath]]></DataUri>
+    <Style>
+     <OriginalPageSizes>true</OriginalPageSizes>
+    </Style>
+   </AttachmentSection>
+  </DocumentPart>
+ </DocumentPart>
+</DocumentPart>

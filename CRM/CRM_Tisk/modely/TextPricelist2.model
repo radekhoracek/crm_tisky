@@ -1,0 +1,23 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Style>
+  <SpanStyle>
+   <FontSize>12000.0mpt</FontSize>
+  </SpanStyle>
+ </Style>
+ <Container>
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>7.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+   <Margin top="0.42cm" right="0.0mpt" bottom="0.21cm" left="0.0mpt"></Margin>
+  </Style>
+  <ContainerPartRef>
+   <DataContent><![CDATA[$form.parameters.texty.PRICELISTTEXT1]]></DataContent>
+  </ContainerPartRef>
+ </Container>
+</ContainerPart>

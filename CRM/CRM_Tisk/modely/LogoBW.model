@@ -1,0 +1,14 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Logo</RegionRef>
+  </Style>
+  <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+   <Style>
+    <FillContainerWidth>true</FillContainerWidth>
+    <FillContainerHeight>true</FillContainerHeight>
+   </Style>
+  </Image>
+ </StaticContainer>
+</SectionPart>

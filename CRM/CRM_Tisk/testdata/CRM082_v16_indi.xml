@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<form>
+<header>
+<form_id>CRM082</form_id>
+<verze_alc>16</verze_alc>
+<template>DP6</template>
+<template_source></template_source>
+<kod_priloze></kod_priloze>
+<pdf_box></pdf_box>
+<from_campaign></from_campaign>
+<returned_post></returned_post>
+</header>
+<parameters>
+<BANKACCOUNT></BANKACCOUNT>
+<BANKACCOUNT_FIRST></BANKACCOUNT_FIRST>
+<BANKACCOUNT_SECOND></BANKACCOUNT_SECOND>
+<BANKCCOUNTCODE></BANKCCOUNTCODE>
+<BANKCCOUNTCODE_SALES>000000-0066443322 (0300)</BANKCCOUNTCODE_SALES>
+<BANKCODE></BANKCODE>
+<BANKCODE_SALES></BANKCODE_SALES>
+<BANKNUMBER_SALES></BANKNUMBER_SALES>
+<BANKNUM_CODE_SALES></BANKNUM_CODE_SALES>
+<barcode>331080000006706488</barcode>
+<BBP_DUE_DATE></BBP_DUE_DATE>
+<BBP_METH_PAYMENT></BBP_METH_PAYMENT>
+<BBP_PER></BBP_PER>
+<BBP_START_AMOUNT></BBP_START_AMOUNT>
+<BBP_TYPE></BBP_TYPE>
+<BBP_VARS></BBP_VARS>
+<BBP_VARS_LABEL></BBP_VARS_LABEL>
+<BEZ_ZASTOUPENI_SUZ></BEZ_ZASTOUPENI_SUZ>
+<BODY><body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+Individuální sleva je poskytována pouze z obchodní složky ceny plynu (tj. z ceny za odebraný plyn a ostatní služby dodávky) uvedené v Ceníku, a to ve výše popsaném rozsahu, nejdříve však od data účinnosti Smlouvy/Dodatku, jejíž/jehož je toto potvrzení dle příslušného ustanovení nedílnou součástí. Sleva se neaplikuje na platby za službu distribuční soustavy a ostatní regulované služby, ani na platby daní a poplatků s dodávkou komodity spojené. <br /><br />Výše a doba poskytované slevy je Obchodníkem Zákazníkovi individuálně přiznána na základě nediskriminačních kritérií s přihlédnutím k jeho individuální tržní situaci a charakteristice jeho spotřeby, přičemž Obchodník je oprávněn požadovat k prokázání Zákazníkových tvrzení příslušné listinné důkazy a proces jednání o slevě může být ze strany Obchodníka nebo jeho zprostředkovatele zachycen formou zvukového či jiného záznamu.<br /><br />Individuální slevy nelze sčítat. V případě, že by nastal souběh Individuálních slev, bude Zákazníkovi poskytnuta sleva pro něj výhodnější.<br /><br />Slevy uvedené v Ceníku a poskytované automaticky všem zákazníkům splňujícím podmínku pro jejich přiznání, např. slevy pro držitele průkazu ZTP/P v kategorii Domácnost, se nepovažují za Individuální slevy.<br /><br />Slevu poskytovanou v souvislosti s uzavřením některé doplňkové služby (např. doplňkové služby Investor) nelze poskytovat v souběhu s Individuální slevou, pokud v Ceníku služeb výše uvedeného produktu není výslovně uveden opak.<br /><br />V případě souběhu Individuální a jiné slevy určuje pořadí jejich uplatnění v rámci vyúčtování sdružené služby dodávky plynu (dále jen „Vyúčtování“) Obchodník.<br /><br />V případě, že dojde z jakéhokoli důvodu k ukončení Smlouvy (vč. případů, kdy Zákazník odstoupí od dodatku ke smlouvě/smlouvy, k níž se sleva váže, ale nadále pokračuje v původním smluvním vztahu u innogy) nebo Zákazník uzavře pro předmětné odběrné místo nový dodatek ke smlouvě/smlouvu, kterým se mění produkt a/nebo ceník, pak se poskytování Individuální slevy ke dni takové změny nebo ukončení Smlouvy bez dalšího ruší. V takovém případě je pro účely stanovení podílu spotřeby pro období se slevou a beze slevy u odběrných míst s neprůběhovým měřením uvažováno s průběhem spotřeby dle typových diagramů dodávky a rozdělení spotřeb bude provedeno propočtem na základě odečtu provedeného provozovatelem distribuční soustavy k datu nejbližšího následujícího Vyúčtování.<br /><br />V případě, že je dodávka komodity dle Smlouvy přerušena, je poskytování Individuální slevy ukončeno k datu přerušení dodávky plynu. Případné pozdější obnovení dodávky plynu po pominutí důvodů, které vedly k jejímu přerušení, již není spojeno s obnovením poskytování Individuální slevy.<br /><br />Zákazník může sám požádat o ukončení poskytování Individuální slevy, a to i zpětně, k datu posledního řádného Vyúčtování.<br /><br />Při ukončení poskytování Individuální slevy z jakéhokoli výše popsaného důvodu  nevzniká Zákazníkovi právo na odstoupení od Smlouvy, neboť v takovém případě nedochází k jednostrannému zvýšení/změně ceny ze strany Obchodníka ani ke změně jiných smluvních podmínek.<br /></p>
+</body>
+</BODY>
+<BODY1><body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+Individuální bonus je přiznán ve shora uvedené výši za uzavření Smlouvy nebo Dodatku ke Smlouvě o sdružených službách dodávky plynu (dále jen „Dodatek“).<br /><br />Individuálním bonusem se rozumí jednorázové připsání finanční částky na Zákazníkem ve Smlouvě uvedený bankovní účet, a to nejpozději do tří měsíců od účinnosti Smlouvy/Dodatku. V případě, že Zákazník nemá na Smlouvě uvedený bankovní účet, bude Individuální bonus zaslán složenkou typu „B“, přičemž výše Individuálního bonusu bude snížena o náklady spojené s jejím zasláním.<br /><br />Výše Individuálního bonusu je Obchodníkem Zákazníkovi přiznána na základě nediskriminačních kritérií s přihlédnutím k jeho individuální tržní situaci a charakteristice jeho spotřeby, přičemž Obchodník je oprávněn požadovat k prokázání Zákazníkových tvrzení příslušné listinné důkazy a proces jednání o Individuálním bonusu může být ze strany Obchodníka nebo jeho zprostředkovatele zachycen formou zvukového či jiného záznamu. Přiznaná výše Individuálního bonusu je potvrzena Obchodníkem v tomto písemném potvrzení, které se stává nedílnou součástí Smlouvy, a které má povahu částečného souhrnu údajů evidovaných ke Smlouvě dle Obchodních podmínek sdružených služeb dodávky plynu platných pro smluvní vztah mezi Zákazníkem a Obchodníkem.<br /><br />V případě, že dojde v základním období trvání Smlouvy (tzn. vyjma prolongace) z jakéhokoli důvodu k ukončení Smlouvy (vč. případů, kdy Zákazník odstoupí od Smlouvy/Dodatku, k níž se Individuální bonus váže, ale nadále pokračuje v původním smluvním vztahu u innogy nebo účinné změně Smlouvy formou uzavření nové Smlouvy/Dodatku, kterou/kterým se mění produkt a/nebo ceník, pak nárok na Individuální bonus zaniká, a pokud již byl vyplacen, je innogy oprávněna nárokovat vratku v plné výši, kterou zaúčtuje do nejbližšího následujícího vyúčtování.<br /><br />V případě, že je dodávka komodity dle Smlouvy přerušena z důvodů ležících na straně Zákazníka, nárok na Individuální bonus zaniká k datu přerušení dodávky plynu. Případné pozdější obnovení dodávky plynu po pominutí důvodů, které vedly k jejímu přerušení, již není spojeno s obnovením nároku na Individuální bonus.<br /><br />V případě, že by nastal souběh Individuálního bonusu s další odměnou či bonusem, bude poskytnut Individuální bonus.<br /><br />Individuální bonus nelze poskytnout v kombinaci s doplňkovou službou Investor.<br /></p>
+</body>
+</BODY1>
+<CANCDATE></CANCDATE>
+<CB_BBP_A></CB_BBP_A>
+<CB_BBP_COLL></CB_BBP_COLL>
+<CB_BBP_PAYM_ORD></CB_BBP_PAYM_ORD>
+<CB_BBP_PER_M></CB_BBP_PER_M>
+<CB_BBP_PER_Q></CB_BBP_PER_Q>
+<CB_BBP_SIPO></CB_BBP_SIPO>
+<CB_COM_E></CB_COM_E>
+<CB_COM_P>1</CB_COM_P>
+<CB_COR_CUST>1</CB_COR_CUST>
+<CB_COR_ODPK></CB_COR_ODPK>
+<CB_COR_OTHER></CB_COR_OTHER>
+<CB_COR_PREM></CB_COR_PREM>
+<CB_CUSTCAT_B></CB_CUSTCAT_B>
+<CB_CUSTCAT_H>1</CB_CUSTCAT_H>
+<CB_FPAY></CB_FPAY>
+<CB_INV_A></CB_INV_A>
+<CB_INV_ACCOUNT></CB_INV_ACCOUNT>
+<CB_INV_B></CB_INV_B>
+<CB_INV_COLL></CB_INV_COLL>
+<CB_INV_DEP></CB_INV_DEP>
+<CB_I_TZD></CB_I_TZD>
+<CB_NO_TERMINATE></CB_NO_TERMINATE>
+<CB_N_TZD></CB_N_TZD>
+<CB_PROXY1></CB_PROXY1>
+<CB_PROXY2></CB_PROXY2>
+<CB_PROXY2_TERM></CB_PROXY2_TERM>
+<CB_PROXY3></CB_PROXY3>
+<CB_PROXY4_TERM></CB_PROXY4_TERM>
+<CB_PROXY5_TERM></CB_PROXY5_TERM>
+<CB_REASON_C></CB_REASON_C>
+<CB_REASON_N></CB_REASON_N>
+<CB_REASON_T></CB_REASON_T>
+<CB_R_TZD></CB_R_TZD>
+<CB_SZK_EMAIL></CB_SZK_EMAIL>
+<CB_SZK_INNO></CB_SZK_INNO>
+<CB_SZK_POSTA></CB_SZK_POSTA>
+<CB_TERMINATE_C></CB_TERMINATE_C>
+<CB_TERMINATE_S></CB_TERMINATE_S>
+<COMMODITY>P</COMMODITY>
+<COMMODITY_DESCRIPTION>plynu</COMMODITY_DESCRIPTION>
+<COMMODITY_DESCRIPTION_I>zemního plynu</COMMODITY_DESCRIPTION_I>
+<COMMODITY_DESCRIPTION_II>PLYNU</COMMODITY_DESCRIPTION_II>
+<COMMODITY_DESCRIPTION_III>zemního plynu</COMMODITY_DESCRIPTION_III>
+<COMMODITY_DESCRIPTION_IV>odebraný plyn</COMMODITY_DESCRIPTION_IV>
+<COMMODITY_DESCRIPTION_IX></COMMODITY_DESCRIPTION_IX>
+<COMMODITY_DESCRIPTION_V>odebraný plyn</COMMODITY_DESCRIPTION_V>
+<COMMODITY_DESCRIPTION_VI>plynu (tj. z ceny za odebraný plyn a ostatní služby dodávky)</COMMODITY_DESCRIPTION_VI>
+<COMMODITY_DESCRIPTION_VII>, např. slevy pro držitele průkazu ZTP/P v kategorii Domácnost,</COMMODITY_DESCRIPTION_VII>
+<COMMODITY_DESCRIPTION_VIII></COMMODITY_DESCRIPTION_VIII>
+<COMMODITY_DESCRIPTION_X></COMMODITY_DESCRIPTION_X>
+<COMMODITY_DESCRIPTION_XI></COMMODITY_DESCRIPTION_XI>
+<COMMODITY_DESCRIPTION_XII>odebraný plyn a ostatní služby dodávky</COMMODITY_DESCRIPTION_XII>
+<COMMODITY_DESCRIPTION_XIII></COMMODITY_DESCRIPTION_XIII>
+<COMMODITY_DESCRIPTION_XV></COMMODITY_DESCRIPTION_XV>
+<COMMODITY_DESCRIPTION_XVI></COMMODITY_DESCRIPTION_XVI>
+<COMMODITY_UNIT></COMMODITY_UNIT>
+<CONTACTBDATE></CONTACTBDATE>
+<CONTACTNAME></CONTACTNAME>
+<CONTRACTDATE></CONTRACTDATE>
+<CONTRACT_REQ_END></CONTRACT_REQ_END>
+<CONTRACT_REQ_METER></CONTRACT_REQ_METER>
+<CONTRACT_START></CONTRACT_START>
+<CONTRACT_START_DAY></CONTRACT_START_DAY>
+<CONTRACT_START_IJOIN></CONTRACT_START_IJOIN>
+<CONTRACT_START_INDIK></CONTRACT_START_INDIK>
+<CONTRACT_START_MONTH></CONTRACT_START_MONTH>
+<CONTRACT_START_YEAR></CONTRACT_START_YEAR>
+<CONTRNUMBER></CONTRNUMBER>
+<CONTRVALIDFROM>20.11.2025</CONTRVALIDFROM>
+<CONTRVALID_M_DAY></CONTRVALID_M_DAY>
+<CONTSTART_MINUS1></CONTSTART_MINUS1>
+<CONTSTART_MINUS30></CONTSTART_MINUS30>
+<CONTSTART_ZSJ></CONTSTART_ZSJ>
+<CORADDRESS1>Horní Líštná 74</CORADDRESS1>
+<CORADDRESS1COUR></CORADDRESS1COUR>
+<CORADDRESS2>739 61 Třinec</CORADDRESS2>
+<CORADDRESS2COUR></CORADDRESS2COUR>
+<CORADDRESSALL>Horní Líštná 74 , 739 61 Třinec</CORADDRESSALL>
+<CORCITY>Třinec</CORCITY>
+<CORCITYCODE>739 61</CORCITYCODE>
+<CORCITYPART>Horní Líštná</CORCITYPART>
+<CORCOMPANYCOUR></CORCOMPANYCOUR>
+<CORCOUNTRY></CORCOUNTRY>
+<CORDATECOUR></CORDATECOUR>
+<COREMAIL></COREMAIL>
+<CORMAIL_ODPK></CORMAIL_ODPK>
+<CORNAME>Lukáš Olszowy</CORNAME>
+<CORPARTNER_NO></CORPARTNER_NO>
+<CORPARTNER_ODPK></CORPARTNER_ODPK>
+<CORPOSTALCODE>739 61</CORPOSTALCODE>
+<CORSTREET></CORSTREET>
+<CORSTREETNUM>74</CORSTREETNUM>
+<CORSTREET_NUM1></CORSTREET_NUM1>
+<CORSTREET_NUM2></CORSTREET_NUM2>
+<CORSTRNUMBER>74</CORSTRNUMBER>
+<CORSZK_ODPK></CORSZK_ODPK>
+<CORTEL></CORTEL>
+<CORTEL_ODPK></CORTEL_ODPK>
+<COR_OD_EXC_EML></COR_OD_EXC_EML>
+<COR_OD_EXC_TEL></COR_OD_EXC_TEL>
+<CSADDRESS></CSADDRESS>
+<CSSECTION>Oddělení komplexních požadavků</CSSECTION>
+<CUSTADDRESS>Horní Líštná 74, 739 61 Třinec</CUSTADDRESS>
+<CUSTADDRESS1>Horní Líštná 74</CUSTADDRESS1>
+<CUSTADDRESS2>739 61 Třinec</CUSTADDRESS2>
+<CUSTBDATEIC>07.07.1987</CUSTBDATEIC>
+<CUSTBIRTHDATE>07.07.1987</CUSTBIRTHDATE>
+<CUSTCATEGORY>MOO</CUSTCATEGORY>
+<CUSTCENTER>Zákaznické centrum skupiny RWE</CUSTCENTER>
+<CUSTCITY>Třinec</CUSTCITY>
+<CUSTCITYPART>Horní Líštná</CUSTCITYPART>
+<CUSTCOMPCITY></CUSTCOMPCITY>
+<CUSTCOMPIC></CUSTCOMPIC>
+<CUSTCOMPNAME></CUSTCOMPNAME>
+<CUSTCOMPPOSTALCODE></CUSTCOMPPOSTALCODE>
+<CUSTCOMPSTREET></CUSTCOMPSTREET>
+<CUSTCOMPSTRNUMBER></CUSTCOMPSTRNUMBER>
+<CUSTCOUNTRY></CUSTCOUNTRY>
+<CUSTDIC></CUSTDIC>
+<CUSTEINVOICE></CUSTEINVOICE>
+<CUSTEMAIL>lukas.olszowy@innogy.cz</CUSTEMAIL>
+<CUSTIC></CUSTIC>
+<CUSTLOG24></CUSTLOG24>
+<CUSTMOBTEL></CUSTMOBTEL>
+<CUSTNAME>Lukáš Olszowy</CUSTNAME>
+<CUSTNAME2></CUSTNAME2>
+<CUSTNUMB>9512938371</CUSTNUMB>
+<CUSTPERSCARDID></CUSTPERSCARDID>
+<CUSTPERSCITY>Třinec</CUSTPERSCITY>
+<CUSTPERSIC></CUSTPERSIC>
+<CUSTPERSNAME>Lukáš Olszowy</CUSTPERSNAME>
+<CUSTPERSPOSTALCODE>739 61</CUSTPERSPOSTALCODE>
+<CUSTPERSSTREET></CUSTPERSSTREET>
+<CUSTPERSSTRNUMBER>74</CUSTPERSSTRNUMBER>
+<CUSTPEVTEL></CUSTPEVTEL>
+<CUSTPOSTALCODE>739 61</CUSTPOSTALCODE>
+<CUSTPRIOEMAIL></CUSTPRIOEMAIL>
+<CUSTPRIOTEL></CUSTPRIOTEL>
+<CUSTPROXY></CUSTPROXY>
+<CUSTRC></CUSTRC>
+<CUSTREGISTER></CUSTREGISTER>
+<CUSTSTAV24></CUSTSTAV24>
+<CUSTSTREET></CUSTSTREET>
+<CUSTSTRNUMBER>74</CUSTSTRNUMBER>
+<CUSTSTRNUMBER1></CUSTSTRNUMBER1>
+<CUSTSTRNUMBER2></CUSTSTRNUMBER2>
+<CUSTSZK></CUSTSZK>
+<CUSTTEL1>602 584 102</CUSTTEL1>
+<CUSTTEL2></CUSTTEL2>
+<CUSTTELCOUR></CUSTTELCOUR>
+<CUSTTITLELET>Vážený pane Olszowy</CUSTTITLELET>
+<CUSTTITLELETCOM>Vážený pane Olszowy,</CUSTTITLELETCOM>
+<CUSTTYPE>H</CUSTTYPE>
+<DATE>14.11.2025</DATE>
+<DATE_CUST>14.11.2025</DATE_CUST>
+<DATE_SAL>14.11.2025</DATE_SAL>
+<DIST_CHANNEL>ZC</DIST_CHANNEL>
+<DIS_BONUS></DIS_BONUS>
+<DIS_BONUS_ADD></DIS_BONUS_ADD>
+<DIS_B_PER_CB>ANO</DIS_B_PER_CB>
+<DIS_CAP>100 %</DIS_CAP>
+<DIS_CATEGORY>SLEVA_KAPACITA</DIS_CATEGORY>
+<DIS_COM>0 %</DIS_COM>
+<DIS_COM_1></DIS_COM_1>
+<DIS_CONSTART></DIS_CONSTART>
+<DIS_CONTEND></DIS_CONTEND>
+<DIS_DURATION></DIS_DURATION>
+<DIS_H_T></DIS_H_T>
+<DIS_INSUR_EXTUI></DIS_INSUR_EXTUI>
+<DIS_INSUR_NUMB></DIS_INSUR_NUMB>
+<DIS_I_PER>20.11.2025 do 20.02.2026</DIS_I_PER>
+<DIS_I_PER_CB>NE</DIS_I_PER_CB>
+<DIS_L_T></DIS_L_T>
+<DIS_PAR_COM></DIS_PAR_COM>
+<DIS_PAR_ID></DIS_PAR_ID>
+<DIS_PAR_OR></DIS_PAR_OR>
+<DIS_POM_1_1></DIS_POM_1_1>
+<DIS_POM_1_2></DIS_POM_1_2>
+<DIS_PRODUCT></DIS_PRODUCT>
+<DIS_PRODUCT_ID>G_SLEVA_KAPACITA_2</DIS_PRODUCT_ID>
+<DIS_P_PER_CB>NE</DIS_P_PER_CB>
+<DIS_SPS></DIS_SPS>
+<DOC_ID_BARCODE>331080000006706488</DOC_ID_BARCODE>
+<DPI_CONTRACT_END></DPI_CONTRACT_END>
+<EYC></EYC>
+<EYCK></EYCK>
+<HEADER1></HEADER1>
+<IBANCODE_SALES></IBANCODE_SALES>
+<INCACCBANK></INCACCBANK>
+<INCACCNO></INCACCNO>
+<INV_ACCOUNT_LABEL></INV_ACCOUNT_LABEL>
+<INV_A_LABEL></INV_A_LABEL>
+<INV_B_LABEL></INV_B_LABEL>
+<INV_COLL_LABEL></INV_COLL_LABEL>
+<INV_DEP_LABEL></INV_DEP_LABEL>
+<INV_OUTSTANDING></INV_OUTSTANDING>
+<INV_OVERPAYMENT></INV_OVERPAYMENT>
+<ITEM_TYPE></ITEM_TYPE>
+<KOD_RWE></KOD_RWE>
+<LICENCENO></LICENCENO>
+<LOGO></LOGO>
+<MEDIATOR></MEDIATOR>
+<METPROD>plynoměru</METPROD>
+<MIDDLEMAN>innogy Zákaznické služby, s.r.o.</MIDDLEMAN>
+<MIDD_INVISIBLE></MIDD_INVISIBLE>
+<OBOR>02</OBOR>
+<OFFERVALIDTO>11.11.2025</OFFERVALIDTO>
+<OPPORTUNITY></OPPORTUNITY>
+<OPT_CP_REASON></OPT_CP_REASON>
+<OPT_FINCHANNEL></OPT_FINCHANNEL>
+<OPT_LABEL></OPT_LABEL>
+<OPT_NUMB></OPT_NUMB>
+<ORDER_CREATE>11.11.2025</ORDER_CREATE>
+<ORDER_NUM></ORDER_NUM>
+<OUTACCBANK></OUTACCBANK>
+<OUTACCNO></OUTACCNO>
+<PODPIS></PODPIS>
+<PODPIS1></PODPIS1>
+<PODPIS2></PODPIS2>
+<PODPIS3></PODPIS3>
+<PODPIS4></PODPIS4>
+<POSS_TERM_DATE></POSS_TERM_DATE>
+<PREMADDRESS>Ruská 2216 / 12, 415 01 Teplice</PREMADDRESS>
+<PREMADDRESS1>Ruská 2216 / 12</PREMADDRESS1>
+<PREMADDRESS2>415 01 Teplice</PREMADDRESS2>
+<PREMADDRESS3>Teplice, Ruská 2216 / 12, 415 01</PREMADDRESS3>
+<PREMADDRESS3_E></PREMADDRESS3_E>
+<PREMADDRESS3_G>Teplice, Ruská 2216 / 12, 415 01</PREMADDRESS3_G>
+<PREMADR>Ruská 2216 / 12, 415 01 Teplice</PREMADR>
+<PREMCITY>Teplice</PREMCITY>
+<PREMCITYPART>Teplice</PREMCITYPART>
+<PREMEAN></PREMEAN>
+<PREMEIC>27ZG400Z0007434T</PREMEIC>
+<PREMEIC_EGD></PREMEIC_EGD>
+<PREMEXT>27ZG400Z0007434T</PREMEXT>
+<PREMFLAT></PREMFLAT>
+<PREMFLOOR></PREMFLOOR>
+<PREMFLOOR_FLAT></PREMFLOOR_FLAT>
+<PREMKU></PREMKU>
+<PREMKUPC></PREMKUPC>
+<PREMKU_PC></PREMKU_PC>
+<PREMLABEL>EIC</PREMLABEL>
+<PREMLOC_CB_B></PREMLOC_CB_B>
+<PREMLOC_CB_P></PREMLOC_CB_P>
+<PREMLOC_CB_R></PREMLOC_CB_R>
+<PREMNUMBER>9301991865</PREMNUMBER>
+<PREMNUMBER_E></PREMNUMBER_E>
+<PREMNUMBER_G>9301991865</PREMNUMBER_G>
+<PREMPOSTALCODE>415 01</PREMPOSTALCODE>
+<PREMSPECIFY></PREMSPECIFY>
+<PREMSTREET>Ruská</PREMSTREET>
+<PREMSTRNUMBER>2216 / 12</PREMSTRNUMBER>
+<PREMSTRNUMBER1></PREMSTRNUMBER1>
+<PREMSTRNUMBER2></PREMSTRNUMBER2>
+<PREMTEL></PREMTEL>
+<PREMVBSAR></PREMVBSAR>
+<PREMVBSARTTXT></PREMVBSARTTXT>
+<PREVPRODGROUP></PREVPRODGROUP>
+<PREVSUPPL></PREVSUPPL>
+<PRICELIST></PRICELIST>
+<PRICELISTTEXT></PRICELISTTEXT>
+<PRICELISTVALIDFROM></PRICELISTVALIDFROM>
+<PRICELISTVALIDFROM_M></PRICELISTVALIDFROM_M>
+<PRICELISTVALIDITY></PRICELISTVALIDITY>
+<PRICELISTVALIDTO></PRICELISTVALIDTO>
+<PRILOHA1></PRILOHA1>
+<PRILOHA2></PRILOHA2>
+<PRINT_FROM_BP></PRINT_FROM_BP>
+<PRINT_ODPK></PRINT_ODPK>
+<PRINT_ODPK_GDPR></PRINT_ODPK_GDPR>
+<PRODCODE></PRODCODE>
+<PRODGROUP>plyn Standard</PRODGROUP>
+<PROMO_CODE></PROMO_CODE>
+<REASON></REASON>
+<REGISTER1>Městský soud v Praze sp.zn. C 220583</REGISTER1>
+<SALESACCOUNTNO>17231083/0300</SALESACCOUNTNO>
+<SALESADDRESS>Limuzská 3135/12, 108 00 Praha 10</SALESADDRESS>
+<SALESADDRESS1>Limuzská 3135/12</SALESADDRESS1>
+<SALESADDRESS2>108 00 Praha 10</SALESADDRESS2>
+<SALESADDRESSF>innogy Energie, s.r.o., Limuzská 3135/12, 108 00 Praha 10</SALESADDRESSF>
+<SALESALL>innogy Energie, s.r.o., Limuzská 3135/12, 108 00 Praha 10, IČO: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALESALL>
+<SALESCITY>Praha 10</SALESCITY>
+<SALESCODE></SALESCODE>
+<SALESCODE_NAME></SALESCODE_NAME>
+<SALESDIC>CZ49903209</SALESDIC>
+<SALESIC>49903209</SALESIC>
+<SALESNAME>innogy Energie, s.r.o.</SALESNAME>
+<SALESPOSTALCODE>108 00</SALESPOSTALCODE>
+<SALESREGISTER>Městský soud v Praze sp.zn. C 220583</SALESREGISTER>
+<SALESREGISTER1>Městský soud v Praze</SALESREGISTER1>
+<SALESREGISTER2>sp.zn. C 220583</SALESREGISTER2>
+<SALESROLE1>předseda představenstva</SALESROLE1>
+<SALESROLE2>člen představenstva</SALESROLE2>
+<SALESSIGN1>Ing. Roman Budinský</SALESSIGN1>
+<SALESSIGN2>Ing. David Konvalina</SALESSIGN2>
+<SALESSTREET>Limuzská</SALESSTREET>
+<SALESSTRNUMBER>3135/12</SALESSTRNUMBER>
+<SALES_ID>ENE</SALES_ID>
+<SALES_PART_I>innogy Energie, s.r.o., Limuzská 3135/12, 108 00 Praha 10,</SALES_PART_I>
+<SALES_PART_II>IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALES_PART_II>
+<SALES_PART_III></SALES_PART_III>
+<SALES_POM>(v dokumentu jako „innogy”)</SALES_POM>
+<SIPO></SIPO>
+<SIPO_LABEL></SIPO_LABEL>
+<SUPPL1>innogy Energie, s.r.o., Limuzská 3135/12, 108 00 Praha 10</SUPPL1>
+<SUPPLDIC>CZ49903209</SUPPLDIC>
+<SUPPLIC>49903209</SUPPLIC>
+<TEMPL_CODE>DP6</TEMPL_CODE>
+<TEMPL_DESCRIPTION>Potvrzení o přiznání individuální slevy</TEMPL_DESCRIPTION>
+<TEMPL_PDF></TEMPL_PDF>
+<TEMPL_VER></TEMPL_VER>
+<TEXT_VAR></TEXT_VAR>
+<USERNAME>Ing. Bogdan Balvar</USERNAME>
+<USERPROFILE></USERPROFILE>
+<USE_PREM></USE_PREM>
+<VOP_VER></VOP_VER>
+<WHERE>Ostrava</WHERE>
+<WHERE_6P>Ostravě</WHERE_6P>
+<WHERE_CUST>Ostrava</WHERE_CUST>
+<WHERE_SAL>Ostrava</WHERE_SAL>
+<ZCONTPLN2></ZCONTPLN2>
+<ZEPREI_AB></ZEPREI_AB>
+<ZPRINTED></ZPRINTED>
+<ZPUS_UZAV></ZPUS_UZAV>
+<ZTVOP_NEXT></ZTVOP_NEXT>
+<ZZVOP_VERZE_NEXT></ZZVOP_VERZE_NEXT>
+<ADD_BARCODE>00</ADD_BARCODE>
+</parameters>
+</form>

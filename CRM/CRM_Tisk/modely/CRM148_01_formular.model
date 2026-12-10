@@ -1,0 +1,119 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM148_v01.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\NadpisFormularOneLine.model">
+    <Param name="nadpisText1">"SMLOUVA"</Param>
+    <Param name="nadpisText2">"O VÝKUPU ELEKTŘINY Z OBNOVITELNÉHO ZDROJE"</Param>
+    <Param name="nadpisText3">""</Param>
+    <Param name="line1">"dále jen („Smlouva“)"</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\KodyVykupy.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularObchodnikCrmobs.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="lineAdresa">''</Param>
+   </ContainerPartRef>
+   <Container></Container>
+   <Container></Container>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <ContainerStyle name="SectionContainer">
+     <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+    </ContainerStyle>
+   </Style>
+   <ContainerPartRef uri="modely\KontejnerVyrobce.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Container>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>dále společně jako „Strany“):</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="BODY">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <ContainerPartRef uri="modely\KontejnerVyrobna.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Container id="BODY1">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <ContainerPartRef uri="modely\KontejnerDuvodSjednaniSmlouvy.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Container id="BODY2">
+    <Style parentName="BodyText7Crmobs">
+     <Margin top="0.2cm" right="0.02cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2_CLEAN]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="FormularPodpisy_v3_2026">
+    <Style>
+     <SpaceBefore resolution="combine">1.5cm</SpaceBefore>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\FormularPodpisy_v5_2026.model">
+     <Param name="form" type="datanoderef">$form</Param>
+     <Param name="header01">'Výrobce - místo a datum:'</Param>
+     <Param name="header02">'Za innogy - místo a datum:'</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\PatickaJsmeTuProVasCrmobs.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\PageCrmobs.model"></SectionPartRef>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulareCrmobs.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

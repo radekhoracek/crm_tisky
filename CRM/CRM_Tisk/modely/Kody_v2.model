@@ -1,0 +1,92 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Kody</RegionRef>
+  </Style>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>60000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>70500.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormBigger">
+    <RowStyle>
+     <CellStyle>
+      <Border></Border>
+     </CellStyle>
+    </RowStyle>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Kód prodejce:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.2cm" bottom="0.1cm" left="0.06cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.SALESCODE"></InlineField>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Margin left="0.42cm"></Margin>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Kód kampaně:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.2cm" bottom="0.1cm" left="0.06cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PROMO_CODE"></InlineField>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </StaticContainer>
+</SectionPart>

@@ -1,0 +1,254 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Style parentName="borderGreen">
+   <Border>
+    <Left width="426.0mpt" color="rgb(100,180,45)" style="solid"></Left>
+    <Top width="426.0mpt" color="rgb(100,180,45)" style="solid"></Top>
+    <Right width="426.0mpt" color="rgb(100,180,42)" style="solid"></Right>
+    <Bottom width="426.0mpt" color="rgb(100,180,45)" style="solid"></Bottom>
+   </Border>
+   <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+  </Style>
+  <Par>
+   <Style parentName="contentOhraniceni"></Style>
+   <Span>
+    <Style>
+     <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+     <FontSize>11.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+     <TextColor>rgb(60,55,50)</TextColor>
+    </Style>
+    <Text>   Využijte právo na přednostní obsluhu:</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>43357.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style>
+    <Margin top="0.0mpt" right="0.2cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+   </Style>
+   <Row>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <Image uri="mtx://CRM/grafika/pic/innogy_picto_phone_p_RGB_small.png">
+       <Style>
+        <ShiftY>0.2cm</ShiftY>
+        <Height>0.8cm</Height>
+        <FillContainerWidth>false</FillContainerWidth>
+        <Stretch>keep_aspect_ratio</Stretch>
+        <HorizontalAlignment>center</HorizontalAlignment>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="0.02cm" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Par>
+       <Style>
+        <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>Na zákaznické lince </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>800 11 33 55</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.2cm" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>volejte z telefonního čísla evidovaného u innogy</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <Image uri="mtx://CRM/grafika/pic/innogy_picto_envelope_at_p_RGB_small.png">
+       <Style>
+        <Padding top="0.0cm" right="0.1cm" bottom="0.0cm" left="0.0cm"></Padding>
+        <ShiftY>0.4cm</ShiftY>
+        <Height>0.8cm</Height>
+        <FillContainerWidth>false</FillContainerWidth>
+        <FillContainerHeight>false</FillContainerHeight>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="0.02cm" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Par>
+       <Style>
+        <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>E-mailem</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>Vaši zprávu vyřídíme přednostně, pokud v předmětu uvedete</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Style>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.2cm" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>"Pronajímatel"</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="0.02cm" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <Image uri="mtx://CRM/grafika/pic/innogy_picto_home_large_p_RGB_small.png">
+       <Style>
+        <ShiftY>0.3cm</ShiftY>
+        <Height>0.8cm</Height>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Left width="500.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="500.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="500.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="500.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <Par>
+       <Style>
+        <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>Na vybraných pobočkách</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text>ve vyvolávacím systému zvolte volbu </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>„Objednaní zákazníci“</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+        </Style>
+        <Text> a poté volbu</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>11.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>„Pronajímatel“</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

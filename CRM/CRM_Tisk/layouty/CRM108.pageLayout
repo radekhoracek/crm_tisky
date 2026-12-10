@@ -1,0 +1,88 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="PatickaVlevoFormular">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="803905.0mpt" anchorSide="same"></Top>
+  <Right distance="221954.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravoFormular">
+  <Left distance="13.18cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="KodRwe">
+  <Left distance="293669.0mpt" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="1.41cm" anchorSide="same"></Right>
+  <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="TemplDesc">
+  <Left distance="59526.0mpt" anchorSide="same"></Left>
+  <Top distance="822614.0mpt" anchorSide="same"></Top>
+  <Right distance="301607.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentOkpMark">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="24377.0mpt" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NewLc">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="0.51cm" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="TemplDesc_kopírovat">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="822614.0mpt" anchorSide="same"></Top>
+  <Right distance="301606.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="KodRwe_kopírovat">
+  <Left distance="293669.0mpt" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="1.41cm" anchorSide="same"></Right>
+  <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="DocIdent">
+  <Left distance="28393.0mpt" anchorSide="same"></Left>
+  <Top distance="0.0cm" anchorSide="same"></Top>
+  <Right distance="28300.0mpt" anchorSide="same"></Right>
+  <Bottom distance="813543.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="13888.0mpt" anchorSide="same"></Top>
+  <Right distance="169512.0mpt" anchorSide="same"></Right>
+  <Bottom distance="797104.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NadpisFormular">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="1.67cm" anchorSide="same"></Top>
+  <Right distance="141450.0mpt" anchorSide="same"></Right>
+  <Bottom distance="746079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Obchodnik">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="3.38cm" anchorSide="same"></Top>
+  <Right distance="141449.0mpt" anchorSide="same"></Right>
+  <Bottom distance="714897.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="133228.0mpt" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="47339.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

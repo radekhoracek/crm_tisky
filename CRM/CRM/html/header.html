@@ -1,0 +1,56 @@
+<#if !data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi.template") && !data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi_M2.template") && !data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi_M3.template")>
+		<tr>
+			<td align="center" style="padding-top: 10px;">
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="${widthMain}">
+				<tr>
+				<td align="center" valign="top" width="${widthMain}">
+				<![endif]-->
+				
+				<table bgcolor="${themeColor}" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:${widthMain}px; padding: 0px 10px 0px 20px;">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0; padding-bottom: 10px;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="${widthMain}">
+							<tr>
+							<td align="left" valign="top" width="${widthLeft}">
+							<![endif]-->
+							<div class="leftBlock" style="display:inline-block; max-width:${widthLeftPerc}%; min-width:${widthLeftMin}px; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:${widthLeft}px;">
+									<tr>
+										<td align="left" valign="middle" height="100" style="font-family: verdana, arial, sans-serif; font-size: 30px; font-weight: bold; line-height: 30px; color: #FFFFFF; height: 100px; padding-top: 10px;">
+											<#include "/html/headerContent.html">
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							<td width="20" style="font-size: 1px;">&nbsp;</td>
+							<td align="right" valign="top" width="${widthRight}">
+							<![endif]-->
+							<div class="righBlock" style="display:inline-block; max-width:${widthRightPerc}%; min-width:${widthRightMin}px; vertical-align:top; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:${widthRight}px; float: right;">
+									<tr>
+										<td align="center" valign="top" style="padding-top: 10px;">
+											<img alt="Logo" src="${headerLogoUrl}" width="${headerLogoWidth}" height="${headerLogoHeight}" style="display: block; width: ${headerLogoWidth}px; height: ${headerLogoHeight}px;" border="0">
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+			</td>
+		</tr>
+</#if>

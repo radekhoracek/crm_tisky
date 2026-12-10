@@ -1,0 +1,156 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>50000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>102312.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>94116.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>102750.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>3.2cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Pojištěná domácnost se nachází v:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField description="" dataNode="$form.parameters.CB_CUSTCAT_H">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel">
+        <FontStyle></FontStyle>
+       </Style>
+       <Text>bytě</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel">
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField description="" dataNode="$form.parameters.CB_CUSTCAT_H">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel">
+        <FontStyle></FontStyle>
+       </Style>
+       <Text>rodinném domě *</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>50000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Adresa:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>superscript</FontStyle>
+       </Style>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

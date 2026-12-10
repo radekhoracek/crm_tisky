@@ -1,0 +1,65 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\Logo.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="NadpisFormular">
+   <Left distance="56976.0mpt" anchorSide="same"></Left>
+   <Top distance="47338.0mpt" anchorSide="same"></Top>
+   <Right distance="141450.0mpt" anchorSide="same"></Right>
+   <Bottom distance="768473.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="TextBlok">
+   <Left distance="56976.0mpt" anchorSide="same"></Left>
+   <Top distance="77669.0mpt" anchorSide="same"></Top>
+   <Right distance="141449.0mpt" anchorSide="same"></Right>
+   <Bottom distance="715181.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Body">
+   <Left distance="56976.0mpt" anchorSide="same"></Left>
+   <Top distance="133228.0mpt" anchorSide="same"></Top>
+   <Right distance="39969.0mpt" anchorSide="same"></Right>
+   <Bottom distance="3.0cm" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVlevoFormular">
+   <Left distance="2.01cm" anchorSide="same"></Left>
+   <Top distance="28.36cm" anchorSide="same"></Top>
+   <Right distance="221953.0mpt" anchorSide="same"></Right>
+   <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVpravoFormular">
+   <Left distance="17.1cm" anchorSide="same"></Left>
+   <Top distance="27.86cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="28346.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="2.01cm" anchorSide="same"></Left>
+   <Top distance="13888.0mpt" anchorSide="same"></Top>
+   <Right distance="169512.0mpt" anchorSide="same"></Right>
+   <Bottom distance="797104.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout parentRef="layouty\Identifikace.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="48472.0mpt" anchorSide="same"></Left>
+   <Top distance="39401.0mpt" anchorSide="same"></Top>
+   <Right distance="48756.0mpt" anchorSide="same"></Right>
+   <Bottom distance="3.5cm" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVlevoFormular">
+   <Left distance="2.01cm" anchorSide="same"></Left>
+   <Top distance="28.36cm" anchorSide="same"></Top>
+   <Right distance="221953.0mpt" anchorSide="same"></Right>
+   <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVpravoFormular">
+   <Left distance="17.1cm" anchorSide="same"></Left>
+   <Top distance="27.7cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="34016.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

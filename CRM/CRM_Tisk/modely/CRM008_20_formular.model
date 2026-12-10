@@ -1,0 +1,374 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM008_v19_formular.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="kompaktniZobrazeni" data-type="boolean">
+      <Description></Description>
+      <Input true-value="true" false-value="false"></Input>
+      <Output true-value="X" false-value=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA[true]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="doplnujiciText">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA['uzavřený mezi následujícími Smluvními stranami („Strany“):']]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="strana">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA["2/2"]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="nadpisText1">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA['DODATEK']]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="textVZavorce">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA['']]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="nadpisText2">
+      <Description></Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA['KE SMLOUVĚ O SDRUŽENÝCH SLUŽBÁCH DODÁVKY PLYNU K DÁLE UVEDENÉMU EIC KÓDU ODBĚRNÉHO MÍSTA']]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <Container>
+      <DynamicStyles>
+       <DynamicStyleRef></DynamicStyleRef>
+      </DynamicStyles>
+      <Par>
+       <Span>
+        <Style>
+         <FontSize>14.0pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Data>$nadpisText1</Data>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>9.9pt</FontSize>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text> </Text>
+        <Data>$nadpisText2</Data>
+       </Span>
+       <ParPart>
+        <VisibleIf><![CDATA[$kompaktniZobrazeni.valueOf()]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text> (</Text>
+        </Span>
+        <ParPart>
+         <VisibleIf><![CDATA[$textVZavorce.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Style>
+           <FontSize>8.0pt</FontSize>
+          </Style>
+          <Data>$textVZavorce</Data>
+         </Span>
+        </ParPart>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>strana </Text>
+         <Data>$strana</Data>
+         <Text>)</Text>
+        </Span>
+       </ParPart>
+      </Par>
+      <ContainerPart>
+       <VisibleIf><![CDATA[!$kompaktniZobrazeni.valueOf()]]></VisibleIf>
+       <DataDefinition></DataDefinition>
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.08cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>(</Text>
+        </Span>
+        <ParPart>
+         <VisibleIf><![CDATA[$textVZavorce.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Style>
+           <FontSize>8.0pt</FontSize>
+          </Style>
+          <Data>$textVZavorce</Data>
+         </Span>
+        </ParPart>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Text>strana </Text>
+         <Data>$strana</Data>
+         <Text>)</Text>
+        </Span>
+       </Par>
+      </ContainerPart>
+      <ContainerPart>
+       <VisibleIf><![CDATA[!$doplnujiciText.isEmpty()]]></VisibleIf>
+       <DataDefinition></DataDefinition>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>8.0pt</FontSize>
+         </Style>
+         <Data>$doplnujiciText</Data>
+        </Span>
+       </Par>
+      </ContainerPart>
+     </Container>
+    </ContainerPart>
+   </ContainerPart>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularObchodnik_v2.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\Kody_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularZakaznik_v2.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="telefonPlusEmail">true</Param>
+   </ContainerPartRef>
+   <Container>
+    <Style>
+     <TableStyle>
+      <RowStyle>
+       <CellStyle>
+        <ContainerStyle>
+         <ParStyle>
+          <SpanStyle>
+           <FontStyle>bold</FontStyle>
+          </SpanStyle>
+         </ParStyle>
+        </ContainerStyle>
+       </CellStyle>
+      </RowStyle>
+     </TableStyle>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>SMLUVNÍ A TECHNICKÉ PODMÍNKY</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>1.4cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>5.0cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>8.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Produkt:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.PRODGROUP"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Lhůta pro přijetí Nabídky a doručení podepsaného Dodatku:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.OFFERVALIDTO"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>2.7cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>4.3cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Účinnost Dodatku:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CONTRVALIDFROM"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell></Cell>
+     </Row>
+    </Table>
+   </Container>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularOdberneMistoElektrina_v2.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularNepovinnyUdaj.model"></ContainerPartRef>
+   <ContainerPartRef uri="modely\FormularZvlastniUjednani.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <ContainerPartRef uri="modely\TextPricelist2.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Container>
+    <Style>
+     <SpaceBefore resolution="combine">1.5cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\FormularPodpisy_v3.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

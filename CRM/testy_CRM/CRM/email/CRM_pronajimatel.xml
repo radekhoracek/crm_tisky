@@ -1,0 +1,23 @@
+<sendMessage>
+	<messageType>MAIL</messageType>
+	<secret>SeCreT845</secret>
+	<fromAddress>noreply@innogy.cz</fromAddress>
+	<fromAddressString>innogy</fromAddressString>
+	<toAddresses>radek.horacek@innogy.cz</toAddresses>
+	<source>CRM</source>
+	<process>M-013</process>
+	<type>MAIL</type>
+	<templateName>CRM/sablony/email/pronajimatel.template</templateName>
+	<messageData>
+		<root>
+			<subj>Nové exkluzivní výhody pro Vás</subj>
+			<gender>male</gender>
+			<osloveni>Olszowy</osloveni>
+			<osloveni_komplet> Vážený Pane Olszowy</osloveni_komplet>
+			<partner_no>9512938371</partner_no>
+			<ext_ui>859182400403324135</ext_ui>
+			<name>Radek Horacek</name>
+			<mail>radek.horacek@innogy.cz</mail>
+		</root>
+	</messageData>
+</sendMessage>

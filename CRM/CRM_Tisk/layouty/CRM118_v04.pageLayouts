@@ -1,0 +1,71 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\Logo.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Header1">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="268440.0mpt" anchorSide="same"></Top>
+   <Right distance="138957.0mpt" anchorSide="same"></Right>
+   <Bottom distance="554457.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="326551.0mpt" anchorSide="same"></Top>
+   <Right distance="56695.0mpt" anchorSide="same"></Right>
+   <Bottom distance="80504.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="56697.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Adresa">
+   <Left distance="312159.0mpt" anchorSide="same"></Left>
+   <Top distance="135496.0mpt" anchorSide="same"></Top>
+   <Right distance="56345.0mpt" anchorSide="same"></Right>
+   <Bottom distance="608315.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="312159.0mpt" anchorSide="same"></Left>
+   <Top distance="233572.0mpt" anchorSide="same"></Top>
+   <Right distance="155906.0mpt" anchorSide="same"></Right>
+   <Bottom distance="596979.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="460518.0mpt" anchorSide="same"></Left>
+   <Top distance="233573.0mpt" anchorSide="same"></Top>
+   <Right distance="56805.0mpt" anchorSide="same"></Right>
+   <Bottom distance="596978.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="0.63cm" anchorSide="same"></Top>
+   <Right distance="155906.0mpt" anchorSide="same"></Right>
+   <Bottom distance="790016.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zprostredkovatel">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="812125.0mpt" anchorSide="same"></Top>
+   <Right distance="56695.0mpt" anchorSide="same"></Right>
+   <Bottom distance="16725.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="CUSTTITLELETCOM">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="307842.0mpt" anchorSide="same"></Top>
+   <Right distance="283116.0mpt" anchorSide="same"></Right>
+   <Bottom distance="515339.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="2.0cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62363.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

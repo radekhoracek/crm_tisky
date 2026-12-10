@@ -1,0 +1,51 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section id="ObchodniDokument">
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\SmluvniUjednani.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Hlavicka</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\Nadpis.model">
+    <Param name="nadpisText2">'O SDRUŽENÝCH SLUŽBÁCH DODÁVKY PLYNU'</Param>
+    <Param name="nadpisText1">'SMLOUVA'</Param>
+    <Param name="kompaktniZobrazeni">false</Param>
+    <Param name="textVZavorce">'dále jen „Smlouva“ - '</Param>
+    <Param name="doplnujiciText">''</Param>
+    <Param name="strana">"1/2"</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\TextPricelistWide.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Smlouva pokračuje na další straně.</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\DocIdent.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

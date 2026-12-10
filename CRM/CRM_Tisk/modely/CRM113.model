@@ -1,0 +1,328 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="textAreaAdresa1">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CORNAME + "\n" +
+$form.parameters.CORADDRESS1 +
+java.lang.System.lineSeparator() +
+$form.parameters.CORADDRESS2]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM_Individualni_heads.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/innogy-logo.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header1</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text></Text>
+     <Data>$form.parameters.HEADER1</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Header2</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <LineSpacing type="at_least" value="0.2cm"></LineSpacing>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+     <InlineField dataNode="$form.parameters_raw.HEADER2">
+      <Style parentName="ReadOnly">
+       <Multiline>true</Multiline>
+       <SuppressScrollbar>true</SuppressScrollbar>
+       <Height>1.2cm</Height>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\section\ZakaznikObchodnikAdresaMatrixSpotreba.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <Container id="Telo">
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="Text">
+      <Description>Text dopisu podle TEMPL_CODE a TEXT_VAR (dle šablony CRM113.pdf)</Description>
+      <Input text-prefix="" text-suffix=""></Input>
+      <Output text-prefix="" text-suffix=""></Output>
+      <Subtype></Subtype>
+      <Script><![CDATA[function hodnota(node) {
+  var x = node.valueOf();
+  return x == null ? "" : String(x).trim();
+}
+
+function htmlToPlainText(input) {
+  if (input == null) {
+    return "";
+  }
+
+  return String(input)
+    .replace(/<\/p\s*>/gi, "\n")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+var p = $form.parameters;
+var templ = hodnota(p.TEMPL_CODE);
+if (templ == "") {
+  templ = hodnota($form.header.template);
+}
+var textVar = hodnota(p.TEXT_VAR);
+
+var osloveni = hodnota(p.CUSTTITLELET) + ",";
+var komodita = hodnota(p.COMMODITY_DESCRIPTION);
+var komoditaXI = hodnota(p.COMMODITY_DESCRIPTION_XI);
+var mezera = "     ";
+
+function identifikace(radekEan) {
+  return [
+    "Identifikace smlouvy:",
+    "Smlouva uzavřená dne: " + hodnota(p.ZCONTPLN2),
+    "Adresa místa spotřeby:",
+    "Ulice: " + hodnota(p.PREMSTREET) + mezera + "Číslo pop./orient.: " + hodnota(p.PREMSTRNUMBER),
+    "Obec: " + hodnota(p.PREMCITY) + mezera + "Část obce: " + hodnota(p.PREMCITYPART) + mezera + "PSČ: " + hodnota(p.PREMPOSTALCODE),
+    radekEan
+  ].join("\n");
+}
+
+var identifikaceCislo = identifikace("Číslo " + hodnota(p.PREMLABEL) + ": " + hodnota(p.PREMEXT));
+var identifikaceKod = identifikace(hodnota(p.PREMLABEL) + " kód: " + hodnota(p.PREMEXT));
+
+function vyhody(uvod) {
+  return [
+    uvod,
+    "",
+    "   -  jistota stabilních dodávek a nadstandardní zákaznický servis,",
+    "   -  hustá síť poboček a bezplatná NONSTOP zákaznická linka,",
+    "   -  možnost řešit veškeré záležitosti online v zákaznickém portálu innosvět,",
+    "   -  široké spektrum doplňkových služeb,",
+    "   -  innogy Karta s řadou slev pro volný čas a slevový program innogy Premium."
+  ].join("\n");
+}
+
+var vyhodyMate = vyhody("Připomínáme výhody, které jako náš zákazník máte k dispozici:");
+var vyhodyZiskate = vyhody("Připomínáme výhody, které jako náš zákazník získáte:");
+var platna = "Uvedenou smlouvu tedy považujeme nadále za platnou.";
+var dotaz = "Chcete se na něco zeptat? Zavolejte na bezplatnou linku 800 11 33 55, případně využijte chat na našich webových stránkách.";
+var noveSkutecnosti = "V případě, že zjistíte nové skutečnosti, týkající se Vaší smlouvy s výše uvedenou společností, využijte některý z kontaktů na našich webových stránkách a informujte nás.";
+var pobocka = "Pokud se přesto chcete pokusit najít s námi společné řešení, zastavte se do 14 dní od vystavení tohoto dopisu v kterékoliv naší pobočce. Seznam naleznete na webu ipobocky.cz, kde si můžete rovnou online rezervovat termín.";
+var pokuta = "Je nám líto, ale z tohoto důvodu nemůžeme změnu dodavatele dokončit.\n\n" +
+  "Ani přes veškerou snahu se nám nepodařilo společně tuto situaci vyřešit a dohodnout další postup. V souladu s platnými obchodními podmínkami jsme proto nuceni odstoupit od smlouvy a uplatnit smluvní pokutu.\n\n" +
+  "Vyúčtování smluvní pokuty, stanovené ve smlouvě, Vám odešleme v nejbližších dnech.";
+
+var zajem = "těší nás Váš zájem o " + komoditaXI + " od innogy. Při zpracovávání smlouvy jsme však zjistili, že ";
+var neakceptujeme = "Z tohoto důvodu bohužel nemůžeme smlouvu akceptovat.";
+var vypoved = "obdrželi jsme Vaši výpověď ze smlouvy na " + komoditaXI + ", podanou dle § 11b odst. 1 nebo § 11o energetického zákona.";
+var odstoupeni = "obdrželi jsme od Vás odstoupení od smlouvy na " + komoditaXI + ", podané dle § 1829 občanského zákoníku.";
+var dodavka = "Vzhledem k tomu, že máte platnou smlouvu na dodávku " + komodita + " od innogy, která je závazná pro obě smluvní strany, jsme připraveni zahájit dodávku do odběrného místa k dohodnutému termínu.";
+var zmenaDodavatele = "v souvislosti s Vaší změnou dodavatele " + komodita + " Vás bohužel musíme informovat, že ";
+
+var odstavce = null;
+
+switch (templ + "/" + textVar) {
+  // TEMP_301 – neakceptace nové smlouvy
+  case "301/001":
+    odstavce = [osloveni, zajem + "na stejné odběrné místo máte s námi již z minulosti sjednanou platnou smlouvu.",
+      neakceptujeme, identifikaceCislo, dotaz, "Přejeme Vám hezký den."];
+    break;
+  case "301/002":
+    odstavce = [osloveni, zajem + "u Vás evidujeme neuhrazené pohledávky po splatnosti.",
+      neakceptujeme, identifikaceCislo, dotaz, "Přejeme Vám hezký den."];
+    break;
+  case "301/003":
+    odstavce = [osloveni, zajem + "pro uvedené odběrné místo evidujeme smlouvu, uzavřenou s jiným zákazníkem.",
+      neakceptujeme, identifikaceCislo, dotaz, "Přejeme Vám hezký den."];
+    break;
+  case "301/004":
+    odstavce = [osloveni, zajem + "v tomto případě můžeme smlouvu uzavřít pouze za předpokladu složení vratné finanční záruky.",
+      "Nemějte však žádné obavy. Vámi složenou záruku Vám vrátíme v ročním vyúčtování (které bude vystavené po uplynutí minimální lhůty 18 měsíců).",
+      "Smlouvu lze v tomto případě uzavřít pouze osobně. Prosíme, navštivte kteroukoliv z našich poboček co nejdříve. V rámci návštěvy můžete předepsanou částku uhradit platební kartou, případně Vám naši specialisté rádi poskytnou údaje potřebné pro bezhotovostní úhradu.",
+      identifikaceCislo, dotaz, "Přejeme Vám hezký den."];
+    break;
+
+  // TEMP_303 – neakceptace výpovědi (§ 11b / § 11o EZ)
+  case "303/006":
+    odstavce = [osloveni, vypoved, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že tato výpověď byla učiněna po lhůtě stanovené v § 11b odst. 1 nebo § 11o energetického zákona.",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "303/007":
+    odstavce = [osloveni, vypoved, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že tato výpověď se váže ke smlouvě, která byla uzavřena osobně v pobočce (v prostorách obvyklých k podnikání), a tudíž se na ni § 11b odst. 1 nebo § 11o energetického zákona nevztahuje.",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "303/008":
+    odstavce = [osloveni, vypoved, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že tato výpověď se neváže ke smlouvě uzavřené z důvodu změny dodavatele, a tudíž se na ni § 11b odst. 1 nebo § 11o energetického zákona nevztahuje.",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "303/012":
+    odstavce = [osloveni, vypoved, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že tato výpověď není relevantní, neboť jsme Vás již informovali o odstoupení od této smlouvy ze strany innogy. K dnešnímu dni s Vámi na uvedeném odběrném místě neevidujeme uzavřenou platnou smlouvu, na kterou by bylo možné aplikovat ustanovení § 11b odst. 1 nebo § 11o energetického zákona.",
+      dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+
+  // TEMP_304 – neakceptace odstoupení (§ 1829 OZ)
+  case "304/006":
+    odstavce = [osloveni, odstoupeni, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že toto odstoupení bylo učiněno po lhůtě stanovené pro odstoupení dle § 1829 občanského zákoníku ve spojení s § 11b odst. 2 energetického zákona.",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "304/007":
+    odstavce = [osloveni, odstoupeni, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že toto odstoupení se váže ke smlouvě, která byla uzavřena osobně v pobočce (v prostorách obvyklých k podnikání).",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "304/009":
+    odstavce = [osloveni, odstoupeni, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že toto odstoupení od smlouvy nenaplnilo žádný z důvodů stanovenými právními předpisy ani smlouvou samotnou.",
+      platna, vyhodyMate, dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+  case "304/012":
+    odstavce = [osloveni, odstoupeni, identifikaceCislo,
+      "Dovolujeme si Vás však informovat, že toto odstoupení není relevantní, jelikož jsme Vás již informovali o odstoupení od této smlouvy ze strany innogy. K dnešnímu dni s Vámi na uvedeném odběrném místě neevidujeme uzavřenou platnou smlouvu, na kterou by bylo možné aplikovat ustanovení § 1829 občanského zákoníku.",
+      dotaz, "Děkujeme za pochopení a přejeme Vám hezký den."];
+    break;
+
+  // TEMP_308 – nesouhlas s ukončením u předchozího dodavatele (úvod dopisu je v BODY z dat)
+  case "308/005":
+    odstavce = ["Výše uvedená společnost nás však informovala, že s Vámi v současné chvíli nemá uzavřen žádný smluvní vztah.",
+      dodavka, identifikaceCislo, vyhodyZiskate, noveSkutecnosti, "Přejeme Vám hezký den."];
+    break;
+  case "308/007":
+    odstavce = ["Výše uvedená společnost nás však informovala, že smlouva byla uzavřena Vámi v pobočce, nebo v prostorách společnosti, a tudíž není možné ji ukončit na základě § 11b odst. 1 nebo § 11o energetického zákona.",
+      dodavka, identifikaceCislo, vyhodyZiskate, noveSkutecnosti, "Přejeme Vám hezký den."];
+    break;
+  case "308/023":
+    odstavce = ["Výše uvedená společnost nás však informovala, že evidují Vaše osobní údaje jiné, než které jste nám nahlásil při uzavření smlouvy.",
+      dodavka, identifikaceCislo, vyhodyZiskate, noveSkutecnosti, "Přejeme Vám hezký den."];
+    break;
+
+  // TEMP_705 – zamítnutí změny dodavatele, odstoupení a smluvní pokuta
+  case "705/010":
+    odstavce = [osloveni, zmenaDodavatele + "výpověď ze smlouvy, kterou jsme za Vás podali na základě Vámi udělené plné moci, Váš stávající dodavatel neakceptoval.",
+      pokuta, identifikaceKod, pobocka, "S úctou"];
+    break;
+  case "705/011":
+    odstavce = [osloveni, zmenaDodavatele + "Váš provozovatel distribuční soustavy zamítl rezervaci distribuční kapacity do Vašeho místa spotřeby.",
+      pokuta, identifikaceKod, pobocka, "S úctou"];
+    break;
+}
+
+var text = odstavce == null ? "" : odstavce.join("\n\n");
+
+if (templ == "308" && text != "") {
+  var uvod = htmlToPlainText(p.BODY.valueOf());
+  if (uvod != "") {
+    text = uvod + "\n\n" + text;
+  }
+}
+
+text;]]></Script>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+     </DataNodeDef>
+    </DataDefinition>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Style>
+       <SpanStyle>
+        <FontSize>8.0pt</FontSize>
+        <FontFamily>Arial</FontFamily>
+       </SpanStyle>
+      </Style>
+      <Span>
+       <InlineField dataNode="$Text">
+        <Style parentName="ReadOnly" fieldType="editfield">
+         <Multiline>true</Multiline>
+         <SuppressScrollbar>false</SuppressScrollbar>
+         <Height>12.0cm</Height>
+        </Style>
+       </InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </ContainerPart>
+   <Par id="podpis">
+    <Span>
+     <InlineImage uri="mtx:grafika/podpisy/kincl/podpis_Kincl-Pechman_funkce.png">
+      <Style>
+       <Height>2.8cm</Height>
+       <Stretch>keep_aspect_ratio</Stretch>
+      </Style>
+     </InlineImage>
+    </Span>
+   </Par>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Image uri="mtx:grafika/loga/mvm-logo.svg">
+    <Style>
+     <WrapText>through</WrapText>
+     <HorizontalPosition>last</HorizontalPosition>
+    </Style>
+   </Image>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\Zprostredkovatel.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

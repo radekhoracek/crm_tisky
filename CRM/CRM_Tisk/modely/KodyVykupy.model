@@ -1,0 +1,64 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Kody</RegionRef>
+  </Style>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>2.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs">
+    <RowStyle>
+     <CellStyle>
+      <Border>
+       <Left width="426.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="426.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="426.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="426.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </CellStyle>
+    </RowStyle>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Produkt:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PRODGROUP">
+         <DynamicStyles>
+          <DynamicStyleRef name="ReadOnly"></DynamicStyleRef>
+         </DynamicStyles>
+        </InlineField>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </StaticContainer>
+</SectionPart>

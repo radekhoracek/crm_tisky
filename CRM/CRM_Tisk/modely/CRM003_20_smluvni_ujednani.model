@@ -1,0 +1,78 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\SmluvniUjednani.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Hlavicka</RegionRef>
+   </Style>
+   <Container>
+    <DynamicStyles>
+     <DynamicStyleRef></DynamicStyleRef>
+    </DynamicStyles>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>14.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>DODATEK</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>10.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> KE SMLOUVĚ O SDRUŽENÝCH SLUŽBÁCH DODÁVKY ELEKTŘINY
+K DÁLE UVEDENÉMU EAN ODBĚRNÉHO MÍSTA</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceAfter resolution="combine">0.08cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+      </Style>
+      <Text>(dále jen „Dodatek“ - strana </Text>
+      <Text>1/</Text>
+      <Text>2)</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <SectionPartRef uri="modely\TextPricelist.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Dodatek pokračuje na další straně.</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\DocIdent.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

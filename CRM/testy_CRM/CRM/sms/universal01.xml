@@ -1,0 +1,15 @@
+<sendMessage>
+	<messageType>SMS</messageType>
+	<CCM_ID>0123456789</CCM_ID>
+	<secret></secret>
+	<phone>728462636</phone>
+	<plannedDate></plannedDate>
+	<source>source</source>
+	<process>process</process>
+	<templateName></templateName>
+	<messageData>
+		<root>
+			<text>Dobry den, na zaklade vasi zadosti posilame odkaz ke stazeni aplikace innosvet.</text>
+		</root>
+	</messageData>
+</sendMessage>

@@ -1,0 +1,24 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DefaultPageLayout parentRef="layouty\Identifikace.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="2.4cm" anchorSide="same"></Top>
+   <Right distance="40536.0mpt" anchorSide="same"></Right>
+   <Bottom distance="23528.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Nadpis">
+   <Left distance="56693.0mpt" anchorSide="same"></Left>
+   <Top distance="1.72cm" anchorSide="same"></Top>
+   <Right distance="141732.0mpt" anchorSide="same"></Right>
+   <Bottom distance="773859.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="14173.0mpt" anchorSide="same"></Top>
+   <Right distance="141733.0mpt" anchorSide="same"></Right>
+   <Bottom distance="799370.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

@@ -1,0 +1,335 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="indexAddress">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="indexPhone">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="indexEmail">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container id="Adresa_pro_dorucovani">
+  <Style>
+   <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  </Style>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>141460.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>149500.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>75750.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Bez ohraniceni">
+    <RowStyle>
+     <CellStyle>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+      <Border></Border>
+     </CellStyle>
+    </RowStyle>
+   </Style>
+   <Row>
+    <Cell>
+     <Style>
+      <Border>
+       <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+      </Border>
+     </Style>
+     <Container>
+      <Par>
+       <Style parentName="SectionTitle">
+        <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+       </Style>
+       <Span>
+        <Text>Adresa pro doručování</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+      </Border>
+      <VerticalAlignment>center</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="FormText">
+         <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+         <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_COR_CUST">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>stejná jako adresa zákazníka</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+      </Border>
+      <VerticalAlignment>first</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="FormText">
+         <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_COR_OTHER">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>je jiná:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Border>
+       <Bottom width="0.03cm" color="rgb(0,0,0)" style="solid"></Bottom>
+      </Border>
+      <VerticalAlignment>center</VerticalAlignment>
+     </Style>
+     <Container>
+      <Par>
+       <Span>
+        <Style parentName="FormText">
+         <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+         <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_COR_ODPK">
+         <Style parentName="CheckboxMediumCentered"></Style>
+        </InlineField>
+        <Text></Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>odlišný příjemce korespondence</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>125085.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Titul, jméno, příjmení / Firma:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORNAME"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Adresa:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Data>$indexAddress</Data>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORADDRESSALL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>199756.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>60284.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Note id="NoteF621B37E-089F-43F4-973C-117AB0C6D819" type="footnote">
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Note>
+      <Par>
+       <Span>
+        <Text>Telefon:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Data>$indexPhone</Data>
+       </Span>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CORTEL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Style>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.5cm"></Margin>
+       </Style>
+       <Span>
+        <Text>E-mail:</Text>
+       </Span>
+       <ParPart>
+        <VisibleIf><![CDATA[$form.parameters.PRODCODE.valueOf() != "E_DYNAMIK"]]></VisibleIf>
+        <DataDefinition></DataDefinition>
+        <Span>
+         <Style>
+          <FontStyle>superscript</FontStyle>
+         </Style>
+         <Data>$indexEmail</Data>
+        </Span>
+       </ParPart>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.COREMAIL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

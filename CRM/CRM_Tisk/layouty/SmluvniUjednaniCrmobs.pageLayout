@@ -1,0 +1,42 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\DocIdent.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <RegionOrder>
+  <RegionRef>Paticka</RegionRef>
+  <RegionRef>Hlavicka</RegionRef>
+  <RegionRef>Barcode</RegionRef>
+  <RegionRef>Body</RegionRef>
+  <RegionRef>Logo</RegionRef>
+  <RegionRef>DocIdent</RegionRef>
+ </RegionOrder>
+ <Region name="Paticka">
+  <Left distance="57543.0mpt" anchorSide="same"></Left>
+  <Top distance="805889.0mpt" anchorSide="same"></Top>
+  <Right distance="409890.0mpt" anchorSide="same"></Right>
+  <Bottom distance="20410.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Hlavicka">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="1.59cm" anchorSide="same"></Top>
+  <Right distance="147118.0mpt" anchorSide="same"></Right>
+  <Bottom distance="756001.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="13888.0mpt" anchorSide="same"></Top>
+  <Right distance="169512.0mpt" anchorSide="same"></Right>
+  <Bottom distance="797104.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="57543.0mpt" anchorSide="same"></Left>
+  <Top distance="124157.0mpt" anchorSide="same"></Top>
+  <Right distance="39686.0mpt" anchorSide="same"></Right>
+  <Bottom distance="44504.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

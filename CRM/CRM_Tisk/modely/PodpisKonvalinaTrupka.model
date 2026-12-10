@@ -1,0 +1,11 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Image uri="mtx://CRM_Tisk/grafika/CRM045_signatures_konvalina_trubka.png">
+  <Style>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+   <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+   <Width>8.5cm</Width>
+   <Stretch>keep_aspect_ratio</Stretch>
+  </Style>
+ </Image>
+</ContainerPart>

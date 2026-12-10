@@ -1,0 +1,907 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="showAddress" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="true" false-value="false"></Output>
+   <Script><![CDATA[var visible = false;
+if ($form.parameters.PRINT_ODPK.valueOf() == "X") {
+	if (($form.parameters.CORSZK_ODPK.valueOf() == "YP_PAP" || ($form.parameters.CORSZK_ODPK.valueOf() == "YP_INN" && $form.parameters.PRINT_ODPK_GDPR.valueOf() != "X" )) 
+			&& ($form.parameters.USERPROFILE.valueOf() != "Z_ZC_SPECIAL" && $form.parameters.USERPROFILE.valueOf() != "Z_ZC_SUPERV" && $form.parameters.USERPROFILE.valueOf() != "ZUTIL_IC_OUA")) {
+		visible = true;
+	} else {
+		visible = false;
+	}
+} else if ($form.parameters.OPPORTUNITY.valueOf() == "X" && $form.parameters.PRINT_FROM_BP.valueOf() != "X") {
+	visible = false;
+} else {
+	if (($form.parameters.CUSTSZK.valueOf() == "YP_PAP") && ($form.parameters.USERPROFILE.valueOf() != "Z_ZC_SPECIAL" && $form.parameters.USERPROFILE.valueOf() != "Z_ZC_SUPERV" && $form.parameters.USERPROFILE.valueOf() != "ZUTIL_IC_OUA")) {
+		visible = true;
+	} else {
+		visible = false;
+	}
+}
+
+visible;]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="showLocationAndDate" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="true" false-value="false"></Output>
+   <Script><![CDATA[var visible = false;
+
+if ($form.parameters.OPPORTUNITY.valueOf() == "X") {
+    visible = false;
+} else {
+    if ($form.parameters.USERPROFILE.valueOf() != "Z_ZC_SPECIAL" &&
+        $form.parameters.USERPROFILE.valueOf() != "Z_ZC_SUPERV" &&
+        $form.parameters.USERPROFILE.valueOf() != "ZUTIL_IC_OUA") {
+        visible = true;
+    } else {
+        visible = false;
+    }
+}
+
+visible;]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="showRepresentation" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="true" false-value="false"></Output>
+   <Script><![CDATA[var visible = false;
+
+if ($form.parameters.BEZ_ZASTOUPENI_SUZ.valueOf() == "X") {
+    visible = false;
+} else {
+    visible = true;
+}
+
+visible;]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="showEnding" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="true" false-value="false"></Output>
+   <Script><![CDATA[var visible = false;
+
+if ($form.parameters.USERPROFILE.valueOf() == "Z_ZC_SPECIAL" ||
+    $form.parameters.USERPROFILE.valueOf() == "Z_ZC_SUPERV" ||
+    $form.parameters.USERPROFILE.valueOf() == "ZUTIL_IC_OUA" ||
+    $form.parameters.OPPORTUNITY.valueOf() == "X") {
+    visible = false;
+} else {
+    visible = true;
+}
+
+visible;
+]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="showSignature" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="true" false-value="false"></Output>
+   <Script><![CDATA[var visible = false;
+
+if ($form.parameters.USERPROFILE.valueOf() == "Z_ZC_SPECIAL" ||
+    $form.parameters.USERPROFILE.valueOf() == "Z_ZC_SUPERV" ||
+    $form.parameters.USERPROFILE.valueOf() == "ZUTIL_IC_OUA") {
+
+    visible = true;
+
+} else if ($form.parameters.OPPORTUNITY.valueOf() == "X" &&
+           $form.parameters.PRINT_FROM_BP.valueOf() != "X") {
+
+    visible = true;
+
+} else {
+    visible = false;
+}
+
+visible;]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Style>
+  <ContainerStyle name="StandardText">
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>8.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+  </ContainerStyle>
+  <InlineFieldStyle name="MediumCheckWithSpace" parentName="CheckboxMediumCentered">
+   <Margin top="0.0mpt" right="0.1cm" bottom="0.03cm" left="0.0mpt"></Margin>
+  </InlineFieldStyle>
+  <InlineFieldStyle name="Invisible">
+   <Hidden>true</Hidden>
+   <Width>0.0cm</Width>
+   <Height>0.0cm</Height>
+  </InlineFieldStyle>
+ </Style>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM_form_dopis.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>CarovyKod</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\BarcodeContent.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Nadpis</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>12000.0mpt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>SOUHRN ÚDAJŮ EVIDOVANÝCH K ZÁKAZNÍKOVI</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPart>
+   <VisibleIf><![CDATA[$showLocationAndDate.valueOf()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <SectionPartRef uri="modely\MistoADatum.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </SectionPartRef>
+  </SectionPart>
+  <SectionPart>
+   <VisibleIf><![CDATA[$showAddress.valueOf()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <SectionPartRef uri="modely\Adresa.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </SectionPartRef>
+  </SectionPart>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style parentName="StandardText"></Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="SZK">
+    <Style parentName="StandardText">
+     <SpaceAfter resolution="combine">1.0cm</SpaceAfter>
+    </Style>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>5.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>2.5cm</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style>
+      <RowStyle>
+       <CellStyle>
+        <ContainerStyle>
+         <ParStyle>
+          <SpanStyle>
+           <InlineFieldStyle>
+            <Margin top="0.0mpt" right="0.1cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+           </InlineFieldStyle>
+          </SpanStyle>
+         </ParStyle>
+        </ContainerStyle>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+      <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>Typ elektronické komunikace*:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <ParPartRef uri="modely\Checkbox.model">
+          <Param name="Value">$form.parameters.CB_SZK_INNO.valueOf()</Param>
+         </ParPartRef>
+         <Span>
+          <Style>
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <Text>innosvět</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <ParPartRef uri="modely\Checkbox.model">
+          <Param name="Value">$form.parameters.CB_SZK_EMAIL.valueOf()</Param>
+         </ParPartRef>
+         <Span>
+          <Style>
+           <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+          </Style>
+          <Text>e-mail</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="POKYNY">
+    <Style parentName="StandardText">
+     <ParStyle>
+      <LineSpacing type="at_least" value="0.42cm"></LineSpacing>
+     </ParStyle>
+     <SpaceAfter resolution="combine">0.5cm</SpaceAfter>
+    </Style>
+    <Par>
+     <Span>
+      <Text> *Křížkem je označena Vaše volba preferovaného způsobu elektronické komunikace innogy s Vámi (včetně možnosti doručování písemností), pro níž platí Obchodní podmínky pro elektronickou komunikaci uvedené na druhé stránce („OP ELKO“). Tento způsob komunikace není zcela výlučný - viz ujednání OP ELKO. Zaškrtnutím vyjadřujete souhlas s těmito OP ELKO. OP ELKO nejsou nedílnou a nezbytnou součástí Smlouvy/smluvních podmínek sdružených služeb dodávky. Pokud není volba označena, OP ELKO se na Vás nevztahují. Podmínky komunikace a doručování jsou upraveny rovněž v Obchodních podmínkách sdružených služeb dodávky, které jsou nedílnou součástí Vaší Smlouvy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.42cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Při evidenci odlišného příjemce korespondence jsou za prioritní považovány údaje evidované ve Vaší Smlouvě.</Text>
+     </Span>
+    </Par>
+   </Container>
+   <ContainerPart id="">
+    <VisibleIf><![CDATA[$showRepresentation.valueOf()]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="ZASTOUPENI">
+     <Style parentName="StandardText">
+      <SpaceAfter resolution="combine">1.0cm</SpaceAfter>
+     </Style>
+     <Par>
+      <Span>
+       <Text>Dokument byl vygenerován na základě jednání se zastupující osobou: </Text>
+       <Data>$form.parameters.CUSTPROXY</Data>
+      </Span>
+     </Par>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>3.0cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>2.5cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>2.1cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>2.5cm</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style>
+       <RowStyle>
+        <CellStyle>
+         <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+         <Border></Border>
+        </CellStyle>
+       </RowStyle>
+       <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+      </Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Způsob zastoupení:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.CB_PROXY1">
+            <Style parentName="MediumCheckWithSpace"></Style>
+           </InlineField>
+           <Text>statut. orgán</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+           <InlineField dataNode="$form.parameters.CB_PROXY3">
+            <Style parentName="MediumCheckWithSpace"></Style>
+           </InlineField>
+           <Text>plná moc</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <ColSpan><![CDATA[1]]></ColSpan>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+           <InlineField dataNode="$form.parameters.CB_PROXY2">
+            <Style parentName="MediumCheckWithSpace"></Style>
+           </InlineField>
+           <Text>ze zákona</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$showEnding.valueOf()]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Zaver">
+     <Style parentName="StandardText"></Style>
+     <ContainerPartRef uri="modely\ZaverPodekovani.model"></ContainerPartRef>
+    </Container>
+   </ContainerPart>
+   <Container id="Hodnoty">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <InlineFieldStyle parentName="Invisible"></InlineFieldStyle>
+       <FontSize>0.1pt</FontSize>
+       <TextColor>rgb(255,255,255)</TextColor>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <Par>
+     <Span>
+      <InlineField dataNode="$form.parameters.USERPROFILE"></InlineField>
+      <InlineField dataNode="$form.parameters.CUSTTYPE"></InlineField>
+      <InlineField dataNode="$form.parameters.CUSTSZK"></InlineField>
+      <InlineField dataNode="$form.parameters.CORSZK_ODPK"></InlineField>
+      <InlineField dataNode="$form.parameters.PRINT_ODPK"></InlineField>
+      <InlineField dataNode="$form.parameters.OPPORTUNITY"></InlineField>
+      <InlineField dataNode="$form.parameters.PRINT_ODPK_GDPR"></InlineField>
+      <InlineField dataNode="$form.parameters.BEZ_ZASTOUPENI_SUZ"></InlineField>
+      <InlineField dataNode="$form.parameters.PRINT_FROM_BP"></InlineField>
+     </Span>
+    </Par>
+   </Container>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$showSignature.valueOf()]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="PodpisZC">
+     <Style>
+      <VerticalPosition>last</VerticalPosition>
+     </Style>
+     <ContainerPartRef uri="\\CRM_Tisk\modely\FormularPodpisy_v6_2026.model">
+      <Param name="form" type="datanoderef">$form</Param>
+      <Param name="header01">"Zákazník - místo a datum:"</Param>
+      <Param name="header02">"Za innogy - místo a datum:"</Param>
+     </ContainerPartRef>
+    </Container>
+   </ContainerPart>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaLogo</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\ZprostredkovatelStaticCont.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+ <Section>
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM_form_obchodni_podminky.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <Container id="ObchodniPodminky">
+   <Table>
+    <Columns></Columns>
+    <Style>
+     <RowStyle>
+      <CellStyle>
+       <ContainerStyle>
+        <ParStyle name="Title">
+         <SpanStyle>
+          <FontStyle>bold</FontStyle>
+         </SpanStyle>
+        </ParStyle>
+        <ParStyle>
+         <SpanStyle>
+          <FontSize>6.8pt</FontSize>
+         </SpanStyle>
+        </ParStyle>
+       </ContainerStyle>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+     <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.0cm" right="0.15cm" bottom="0.0cm" left="0.0cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Style parentName="Title">
+         <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+        </Style>
+        <Span>
+         <Text>OBCHODNÍ PODMÍNKY pro elektronickou komunikaci</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>vydané držitelem licence pro obchod s plynem a elektřinou:
+innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10  - Strašnice, IČ: 49903209, DIČ: CZ49903209, zápis v obchodním rejstříku: MěS v Praze, sp. zn.: C 220583 (dále jen „obchodník”)</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title">
+         <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Text>Čl. 1 Rozsah</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.1</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Tyto obchodní podmínky pro elektronickou komunikaci (dále jen „OP“) podrobněji upravují vztahy mezi obchodníkem a zákazníkem kategorie domácnost/obyvatelstvo a kategorie maloodběr/podnikatel, při sjednání elektronického způsobu komunikace obchodníka směrem k zákazníkovi.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.2</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Tyto OP se vztahují na zákazníky, kteří si sjednali nebo aktivovali elektronický způsob komunikace (dále jen „ELKO“) jako doplňkovou službu k jejich smlouvě o sdružených službách dodávky plynu/elektřiny. Pro zákazníky, kteří zvolili jiný způsob doručování (například poštou), upravují způsob komunikace i nadále obchodní podmínky sdružených služeb dodávky plynu/elektřiny. Tím není dotčeno právo obchodníka využít nevýhradně též elektronickou formu komunikace na základě souhlasu zákazníka vyjádřeného v rámci smlouvy/obchodních podmínek.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.3</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Rozsah dokumentů, které je možno doručit elektronicky, určuje obchodník, a závisí zejména na povaze dokumentu, jeho obsahu a prostředí/aplikace/e-mailu, do kterého má být doručováno. Tento rozsah může být v čase odlišný jak z důvodu vzniku/zániku druhů dokumentů obchodníkem používaných v obchodním styku, tak i technickými podmínkami v době vzniku konkrétního dokumentu. Obchodník zákazníka vhodným způsobem informuje o kategoriích elektronicky zasílaných dokumentů, pokud již nejsou uvedeny v těchto OP. Obchodník si vyhrazuje v odůvodněných případech (například v případě nemožnosti doručit do e-mailové schránky, aplikace, nereagování zákazníka na zaslané dokumenty apod.) právo zaslání dokumentů i jinými distribučními kanály, než jsou se zákazníkem sjednány.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.4</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Sjednáním, nebo aktivováním ELKO zákazník vyjadřuje souhlas s těmito obchodními podmínkami.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.5</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>V případě odlišné úpravy v těchto OP a platných obchodních podmínkách sdružených služeb dodávky elektřiny/plynu, nebo obchodních podmínkách upravujících plnění poskytované podle jiné smlouvy, kterou uzavřel obchodník se zákazníkem, má přednost úprava v OP.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.6</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>ELKO podle úpravy uvedené v těchto OP může probíhat pouze v souvislosti s plněním dle platné smlouvy o sdružených službách dodávky elektřiny/plynu, nebo jiné platné smlouvy, nebo v souvislosti s takovou dříve platnou smlouvou. Pro ELKO dle čl. 2 těchto OP je nezbytné, aby zákazník trvale plnil podmínky umožňující využívání portálu/aplikace innosvět, včetně akceptace obchodních podmínek, které využívání portálu/aplikace innosvět upravují. Pro ELKO dle čl. 3 těchto OP je nezbytné, aby zákazník splnil podmínky dle čl. 3.1 těchto OP. Pro ELKO dle čl. 4 těchto OP je nezbytné, aby měl zákazník platnou e-mailovou adresu na kterou je doručování elektronické komunikace aktuálně sjednáno. Pro případ, že některá ze stran s odstupem zjistí chybu v doméně (část e-mailové adresy za znakem „@“) způsobenou překlepem nebo odlišností v psané formě, iniciuje/provede opravu.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.7</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>ELKO bude obchodníkem zrušena a převedena do listinné podoby:</Text>
+        </Span>
+       </Par>
+       <Container>
+        <Style>
+         <ParStyle>
+          <LeftIndent>0.3cm</LeftIndent>
+          <FirstIndent>-0.3cm</FirstIndent>
+         </ParStyle>
+        </Style>
+        <Par>
+         <Span>
+          <Text>a) v případě smrti zákazníka,</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>b) pokud v průběhu plnění dle platné smlouvy nebo v souvislosti s takovou
+</Text>
+         </Span>
+         <Span>
+          <Text>dříve platnou smlouvou dojde na straně zákazníka ke změně vylučující
+</Text>
+         </Span>
+         <Span>
+          <Text>ELKO a pokud se o této změně obchodník dozví.</Text>
+         </Span>
+        </Par>
+        <Container></Container>
+       </Container>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>1.8</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Ochrana osobních údajů při poskytování této služby se řídí dle příslušných obchodních podmínek smlouvy o sdružených službách dodávky elektřiny/plynu, nebo obchodních podmínek upravujících plnění poskytované podle jiné smlouvy, kterou uzavřel obchodník se zákazníkem, ke které se doručované dokumenty vážou.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Čl. 2 ELKO do portálu/aplikace innosvět</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.1</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Zákazník je oprávněn požádat obchodníka o aktivaci ELKO do portálu/aplikace innosvět, nebo změnu formy doručování v portálu/aplikaci innosvět přímo aktivovat. </Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.2</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Aktivace či deaktivace ELKO se týká vždy všech odběrných míst zákazníka. </Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.3</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Pokud zákazník změní formu doručování dle čl. 2.1, dochází ke změně způsobu doručování vybraných dokumentů dle čl. 1.3 těchto OP, zejména pak smluv, dodatků, a vyúčtování (včetně nového rozpisu záloh), prostřednictvím tohoto portálu.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.4</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Účinnost změny nastává nejpozději druhý pracovní den po nastavení této změny a je oznámena prostřednictvím e-mailu, SMS, Push zprávy, nebo jiným vhodným způsobem.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.5</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Zákazník je oprávněn požádat obchodníka o deaktivaci ELKO prostřednictvím portálu/aplikace innosvět. Deaktivací ELKO prostřednictvím portálu/aplikace innosvět dochází ke změně způsobu doručování na doručování v listinné podobě, pokud současně nedošlo ke sjednání, nebo aktivaci jiného způsobu elektronického doručování.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>2.6</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Pokud zákazník deaktivuje ELKO, má se za to, že změna způsobu doručování byla učiněna s účinností nejpozději od druhého pracovního dne po zadání požadavku. 
+</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style>
+       <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.15cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Style parentName="Title">
+         <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Text>Čl. 3 ELKO do e-mailu</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.1</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Zákazník je oprávněn požádat obchodníka o aktivaci ELKO do e-mailu zákazníka.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.2</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Aktivace či deaktivace se týká všech odběrných míst zákazníka.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.3</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Využívání ELKO není na straně obchodníka zpoplatněno.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.4</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Aktivaci či deaktivaci ELKO je možno provést prostřednictvím kontaktních míst obchodníka, přičemž pro aktivaci této formy komunikace se za takové místo považuje i portál/aplikace innosvět.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.5</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Pokud zákazník změní formu doručování dle čl. 3.1, dochází ke změně způsobu doručování vybraných dokumentů dle čl. 1.3 těchto OP, zejména pak smluv, dodatků, a vyúčtování (včetně nového rozpisu záloh), prostřednictvím e-mailu zákazníka.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.6</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Účinnost změny nastává nejpozději druhý den po nastavení této změny a je oznámena prostřednictvím e-mailu, SMS, nebo jiným vhodným způsobem.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.7</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Zákazník je oprávněn požádat obchodníka o deaktivaci ELKO. Deaktivací ELKO dochází ke změně způsobu doručování na doručování v listinné podobě, pokud současně nedošlo ke sjednání, nebo aktivaci jiného způsobu ELKO.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>3.8</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Pokud je ELKO na žádost zákazníka deaktivována, má se za to, že změna způsobu doručování byla učiněna nejpozději s účinností od druhého pracovního dne po zadání požadavku.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title">
+         <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Text>Čl. 4 Společná ustanovení</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>4.1</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Obchodník nenese odpovědnost za jakoukoliv škodu případně vzniklou zákazníkovi v souvislosti s ELKO, zejména pak v souvislosti s:</Text>
+        </Span>
+       </Par>
+       <Container>
+        <Style>
+         <ParStyle>
+          <LeftIndent>0.3cm</LeftIndent>
+          <FirstIndent>-0.3cm</FirstIndent>
+         </ParStyle>
+        </Style>
+        <Par>
+         <Span>
+          <Text>a) poruchou na zařízení zákazníka nebo třetí osoby v důsledku nemožnosti navázání spojení,</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>b) špatnou kvalitou datového přenosu prostřednictvím veřejných komunikačních sítí,</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>c) zveřejněním dat v průběhu přenosu prostřednictvím veřejných komunikačních sítí,</Text>
+         </Span>
+        </Par>
+        <Par>
+         <Span>
+          <Text>d) zneužitím přístupových klíčů a hesel zákazníka ze strany třetích osob.</Text>
+         </Span>
+        </Par>
+       </Container>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>4.2</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Obchodník si vyhrazuje právo omezit nebo přerušit ELKO na dobu nezbytně nutnou. V takovém případě je obchodník povinen/oprávněn doručovat dokumenty náhradním způsobem v listinné podobě na sjednanou zasílací adresu zákazníka.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Text>4.3</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>Obchodník je oprávněn měnit nebo nahradit stávající OP a to zejména z důvodu změny legislativy nebo technických podmínek.  Oznámení o změně OP zveřejní nejméně jeden měsíc před okamžikem, kdy mají nové OP nabýt účinnosti, a to formou oznámení v portálu/aplikaci innosvět, nebo zprávou prostřednictvím e-mailu, nebo SMS zprávou a na webových stránkách obchodníka. Takové oznámení se pokládá za návrh změny OP a bude v něm určeno datum, od něhož má být změna účinná. V případě, že zákazník do doby nabytí účinnosti změny obchodních podmínek neukončí užívání ELKO, má se za to, že zákazník tyto změny akceptoval. Změny v OP elektronické komunikace nejsou považovány za změny smluvních podmínek sdružených služeb dodávky plynu/elektřiny nebo jiných smluv uzavřených mezi obchodníkem a zákazníkem.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+        </Style>
+        <Span>
+         <Text>OP jsou platné a účinné od 20. 7. 2023.
+</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </Container>
+ </Section>
+</DocumentPart>

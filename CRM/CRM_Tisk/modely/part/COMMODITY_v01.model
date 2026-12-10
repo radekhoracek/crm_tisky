@@ -1,0 +1,237 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+  </ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>389600.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form">
+   <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+  </Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Tímto navrhuji ukončení Smlouvy o sdružených službách dodávky </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION</Data>
+       <Text> dohodou ke dni</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>145100.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>z důvodu (uveďte konkrétní důvod):</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>233600.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Přílohy dokládající důvod návrhu (název a počet stran):</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <LineSpacing type="at_least" value="0.32cm"></LineSpacing>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle></FontStyle>
+       </Style>
+       <Text>Zároveň zplnomocňuji Obchodníka k provedení všech úkonů souvisejících s ukončením smlouvy o připojení uzavřené mezi mnou a provozovatelem distribuční soustavy vztahující se k předmětnému místu spotřeby, a to ke dni ukončení Smlouvy o sdružených službách.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <LineSpacing type="at_least" value="0.32cm"></LineSpacing>
+      </Style>
+      <Span>
+       <Text>Jsem si vědom(a), že je nezbytné respektovat lhůty a pravidla platného řádu distributora, a proto může být mnou navržený termín ukončení</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <LineSpacing type="at_least" value="0.32cm"></LineSpacing>
+      </Style>
+      <Span>
+       <Text>Smlouvy posunut o příslušný počet dnů odpovídající tam uvedeným lhůtám.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <LineSpacing type="at_least" value="0.32cm"></LineSpacing>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Prohlašuji, že veškeré výše uvedené údaje v tomto návrhu jsou pravdivé a úplné. Jsem si vědom(a) možných následků při uvedení nepravdivých údajů a dále prohlašuji Obchodníkovi, že jsem oprávněn(a) k ukončení Smlouvy o sdružených službách dodávky </Text>
+       <Data>$form.parameters.COMMODITY_DESCRIPTION_I</Data>
+       <Text>.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <LineSpacing type="at_least" value="0.32cm"></LineSpacing>
+      </Style>
+      <Span>
+       <Text>Tento návrh podléhá individuálnímu posouzení jeho důvodnosti, o jehož výsledku bude Zákazník Obchodníkem vyrozuměn.</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

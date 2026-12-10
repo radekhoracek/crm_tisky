@@ -1,0 +1,32 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="months" ref="\\CRM\data\months.datamodel" provided="true">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <DocumentPart>
+  <VisibleIf><![CDATA[$form.header.FROM_CAMPAIGN.valueOf()]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPartRef uri="modely\CRM009_18_formular.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+  <DocumentPartRef uri="modely\CRM009_18_smluvni_ujednani.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+ </DocumentPart>
+ <DocumentPart>
+  <VisibleIf><![CDATA[else]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <DocumentPartRef uri="modely\CRM009_18_smluvni_ujednani.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+  <DocumentPartRef uri="modely\CRM009_18_formular.model">
+   <Param name="form">$form</Param>
+  </DocumentPartRef>
+ </DocumentPart>
+ <DocumentPartRef uri="modely\Teploty.model">
+  <Param name="months" type="datanoderef">$months</Param>
+  <Param name="form">$form</Param>
+ </DocumentPartRef>
+</DocumentPart>

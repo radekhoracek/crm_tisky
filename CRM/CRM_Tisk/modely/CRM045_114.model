@@ -1,0 +1,56 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM045_v101.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="\\CRM_Tisk\modely\CRM045ZakladBW.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>10.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Signatures">
+    <ContainerPartRef uri="modely\PodpisKonvalinaPechman.model"></ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\StaticContainer\ZakaznikSimple.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\StaticContainer\PatickaObchodnikBySalesPart.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

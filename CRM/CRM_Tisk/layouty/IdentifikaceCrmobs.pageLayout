@@ -1,0 +1,28 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\DocIdent.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <RegionOrder>
+  <RegionRef>IdentOkpMark</RegionRef>
+  <RegionRef>NewLc</RegionRef>
+  <RegionRef>Page</RegionRef>
+  <RegionRef>DocIdent</RegionRef>
+ </RegionOrder>
+ <Region name="IdentOkpMark">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="24377.0mpt" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NewLc">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="0.51cm" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Page">
+  <Left distance="255118.0mpt" anchorSide="same"></Left>
+  <Top distance="813543.0mpt" anchorSide="same"></Top>
+  <Right distance="226772.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10774.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

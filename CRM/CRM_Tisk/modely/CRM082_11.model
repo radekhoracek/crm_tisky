@@ -1,0 +1,822 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NewLc</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <DynamicStyles>
+     <DynamicStyleRef></DynamicStyleRef>
+    </DynamicStyles>
+    <Style>
+     <Height>fill</Height>
+     <VerticalAlignment>center</VerticalAlignment>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>14.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>POTVRZENÍ</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>10.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> O PŘIZNÁNÍ INDIVIDUÁLNÍ SLEVY</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\FormularObchodnik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <ContainerPart>
+    <DataDefinition>
+     <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+      <Output text-prefix="" text-suffix=""></Output>
+      <ResolvedParams>
+       <Param type="datanoderef"><![CDATA[$form]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+     <DataNodeDef name="telefonPlusEmail" data-type="boolean">
+      <Description></Description>
+      <Input true-value="true" false-value="false"></Input>
+      <Output true-value="X" false-value=""></Output>
+      <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+       <Values></Values>
+      </Validation>
+      <ResolvedParams>
+       <Param><![CDATA[false]]></Param>
+      </ResolvedParams>
+     </DataNodeDef>
+    </DataDefinition>
+    <ContainerPart>
+     <DataDefinition></DataDefinition>
+     <Container id="Zakaznik">
+      <Par>
+       <Style parentName="SectionTitle"></Style>
+       <Span>
+        <Text>ZÁKAZNÍK </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>7.0pt</FontSize>
+        </Style>
+        <Text>(ztotožněn dle občanského průkazu/obchodního rejstříku)</Text>
+       </Span>
+      </Par>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>58335.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>131250.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>63750.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>63750.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>87750.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Kategorie</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField description="" dataNode="$form.parameters.CB_CUSTCAT_H">
+             <Style parentName="CheckboxMediumCentered"></Style>
+            </InlineField>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxLabel"></Style>
+            <Text>Domácnost</Text>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxSpaceBefore"></Style>
+            <InlineField dataNode="$form.parameters.CB_CUSTCAT_B">
+             <Style parentName="CheckboxMediumCentered"></Style>
+            </InlineField>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxLabel"></Style>
+            <Text>Podnikatel</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Číslo Zákazníka</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTNUMB"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Číslo obj. Zákazníka:*)</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.ORDER_NUM"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>110085.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Titul, jméno, příjmení / Firma:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTNAME"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>79335.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>63000.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>55500.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Datum narození / IČ:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTBDATEIC"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Zapsán v OR:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTREGISTER"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>33000.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Adresa:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTADDRESS"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>45000.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>268500.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form"></Style>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Zastoupen:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Style parentName="InputArea"></Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CB_PROXY1">
+             <Style parentName="CheckboxMediumCentered"></Style>
+            </InlineField>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxLabel"></Style>
+            <Text>statut. orgán</Text>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxSpaceBefore"></Style>
+            <InlineField dataNode="$form.parameters.CB_PROXY3">
+             <Style parentName="CheckboxMediumCentered"></Style>
+            </InlineField>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxLabel"></Style>
+            <Text>plná moc</Text>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxSpaceBefore"></Style>
+            <InlineField dataNode="$form.parameters.CB_PROXY2">
+             <Style parentName="CheckboxMediumCentered"></Style>
+            </InlineField>
+           </Span>
+           <Span>
+            <Style parentName="CheckboxLabel"></Style>
+            <Text>ze zákona</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+      <ContainerPart>
+       <VisibleIf><![CDATA[$telefonPlusEmail.valueOf()]]></VisibleIf>
+       <DataDefinition></DataDefinition>
+       <Table>
+        <Columns>
+         <Column>
+          <Style>
+           <ColumnWidth>45000.0mpt</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>186750.0mpt</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>38666.0mpt</ColumnWidth>
+          </Style>
+         </Column>
+         <Column>
+          <Style>
+           <ColumnWidth>auto</ColumnWidth>
+          </Style>
+         </Column>
+        </Columns>
+        <Style parentName="Form"></Style>
+        <Row>
+         <Cell>
+          <Container>
+           <Par>
+            <Span>
+             <Text>Telefon:</Text>
+            </Span>
+            <Span>
+             <Style>
+              <FontStyle>superscript</FontStyle>
+             </Style>
+             <Text>*)</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Style parentName="InputArea"></Style>
+           <Par>
+            <Span>
+             <InlineField dataNode="$form.parameters.CUSTTEL1"></InlineField>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Par>
+            <Style>
+             <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Margin>
+            </Style>
+            <Span>
+             <Text>E-mail:</Text>
+            </Span>
+            <Span>
+             <Style>
+              <FontStyle>superscript</FontStyle>
+             </Style>
+             <Text>*)</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+         <Cell>
+          <Container>
+           <Style parentName="InputArea"></Style>
+           <Par>
+            <Span>
+             <InlineField dataNode="$form.parameters.CUSTEMAIL">
+              <Style parentName="FormField"></Style>
+             </InlineField>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </Row>
+       </Table>
+      </ContainerPart>
+     </Container>
+    </ContainerPart>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.parameters.DIS_CATEGORY.valueOf() == "SLEVA_KOM_YSLEVA"]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Partnerska_sleva">
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>64335.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>204750.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>126750.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style parentName="Form"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Zaměstnavatel:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Style parentName="InputArea"></Style>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.DIS_PAR_OR"></InlineField>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Identifikační číslo zaměstnance:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Style parentName="InputArea"></Style>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.DIS_PAR_ID"></InlineField>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </ContainerPart>
+   <Container>
+    <Par>
+     <Span>
+      <Text></Text>
+     </Span>
+    </Par>
+   </Container>
+   <ContainerPartRef uri="modely\CRM082_SjednanePodminky.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Container id="SjednaneZasady">
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.6cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>9.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Sjednané zásady poskytování individuální slevy</Text>
+     </Span>
+    </Par>
+    <Container id="BODY">
+     <Style>
+      <ParStyle>
+       <SpanStyle>
+        <FontSize>7.5pt</FontSize>
+       </SpanStyle>
+      </ParStyle>
+     </Style>
+     <ContainerPartRef>
+      <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+     </ContainerPartRef>
+    </Container>
+   </Container>
+   <Container>
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.5pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPart>
+     <VisibleIf><![CDATA[["POJ_SLEVA_20_ZP", "POJ_SLEVA_20_EE"].includes($form.parameters.DIS_PRODUCT_ID.valueOf())]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="SLEVY_VOLNE_POJ">
+      <Par>
+       <Span>
+        <Text>Uvedená sleva je vázána  na existenci platné a účinné komoditní smlouvy/dodatku EIC/EAN </Text>
+        <Data>$form.parameters.PREMEXT</Data>
+        <Text> se sjednaným datem účinnosti od </Text>
+        <Data>$form.parameters.CONTRVALIDFROM</Data>
+        <Text>. V tomto případě je sleva poskytována nejdříve od prvního dne kalendářního měsíce následujícího po datu účinnosti uvedené komoditní smlouvy/dodatku. innogy je oprávněna s okamžitou platností poskytování přiznané slevy ukončit, a to v případě, že daná komoditní smlouva/dodatek nenabyde účinnosti nebo bude ukončena.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$form.parameters.DIS_CATEGORY.valueOf() == "SLEVA_SPS_UKAR"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="SLEVY_VOLNE_UKAR">
+      <Par>
+       <Span>
+        <Text>Uvedená sleva je vázána na existenci platné a účinné komoditní smlouvy EIC/EAN </Text>
+        <Data>$form.parameters.PREMEXT</Data>
+        <Text> a jejího dodatku se sjednaným datem účinnosti </Text>
+        <Data>$form.parameters.CONTRVALIDFROM</Data>
+        <Text>. V tomto případě je sleva poskytována nejdříve od prvního dne kalendářního měsíce následujícího po datu účinnosti uvedeného dodatku k této komoditní smlouvě. innogy je oprávněna s okamžitou platností poskytování přiznané slevy ukončit, a to v případě, že tento dodatek komoditní smlouvy nenabyde účinnosti.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$form.parameters.DIS_CATEGORY.valueOf() == "SLEVA_SPS_VIR_PCKG"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="SLEVY_VOLNE_VIR_PCKG">
+      <Par>
+       <Span>
+        <Text>Uvedená sleva je vázána na existenci platné a účinné komoditní smlouvy EIC/EAN </Text>
+        <Data>$form.parameters.PREMEXT</Data>
+        <Text> se sjednaným datem účinnosti </Text>
+        <Data>$form.parameters.CONTRVALIDFROM</Data>
+        <Text>. V tomto případě je sleva poskytována nejdříve od prvního dne kalendářního měsíce následujícího po datu účinnosti komoditní smlouvy. innogy je oprávněna s okamžitou platností poskytování přiznané slevy ukončit, a to v případě, že tato komoditní smlouva nenabyde účinnosti.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[["SLEVA_KOMODITA", "SLEVA_KOM_YSLEVA", "SLEVA_KOM_CASHBACK"].includes($form.parameters.DIS_CATEGORY.valueOf())]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="KOMODITA">
+      <ContainerPartRef uri="modely\PodpisyBezZakaznika.model">
+       <Param name="form" type="datanoderef">$form</Param>
+      </ContainerPartRef>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$form.parameters.DIST_CHANNEL.valueOf() == "ZC" && ["SLEVA_INNO_ZV", "SLEVA_INNO_UKAR"].includes($form.parameters.DIS_CATEGORY.valueOf())]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="NEKOMODITA_ZC">
+      <ContainerPartRef uri="modely\FormularPodpisy.model">
+       <Param name="form" type="datanoderef">$form</Param>
+      </ContainerPartRef>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[["SLEVA_SPS", "SLEVA_SPS_UKAR", "SLEVA_SPS_VIR_PCKG", "SLEVA_POJISTENI", "SLEVA_ASISTENCE"].includes($form.parameters.DIS_CATEGORY.valueOf()) || ($form.parameters.DIST_CHANNEL.valueOf() != "ZC" && ["SLEVA_INNO_ZV", "SLEVA_INNO_UKAR"].includes($form.parameters.DIS_CATEGORY.valueOf()))			]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="NEKOMODITA_OTHER">
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>126915.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>54047.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style parentName="Form">
+        <RowStyle>
+         <CellStyle>
+          <Padding top="0.0cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+         </CellStyle>
+        </RowStyle>
+        <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.0mpt"></Padding>
+       </Style>
+       <Row>
+        <Cell>
+         <ColSpan><![CDATA[2]]></ColSpan>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Místo a datum:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+            <InlineField dataNode="$form.parameters.WHERE_CUST"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+            <InlineField dataNode="$form.parameters.DATE_CUST"></InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$form.parameters.DIS_CATEGORY.valueOf() == "SLEVA_POJISTENI"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="DOPL_POJ">
+      <Par id="">
+       <Style>
+        <SpanStyle>
+         <FontSize>7.0pt</FontSize>
+        </SpanStyle>
+        <LeftIndent>0.25cm</LeftIndent>
+        <FirstIndent>-0.25cm</FirstIndent>
+       </Style>
+       <Span>
+        <Text>*) V případě, že je sleva přiznávána zákazníkovi před přidělením čísla Pojištění domácnosti, je identifikováno zákaznickým číslem innogy. Tato sleva bude následně přiznána pouze na první smlouvu Pojištění domácnosti sjednanou pod tímto zákaznickým číslem po datu vystavení tohoto dokumentu.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[["SLEVA_SPS", "SLEVA_SPS_UKAR", "SLEVA_SPS_VIR_PCKG"].includes($form.parameters.DIS_CATEGORY.valueOf()) ]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="DOPL_SPS">
+      <Par id="">
+       <Style>
+        <SpanStyle>
+         <FontSize>7.0pt</FontSize>
+        </SpanStyle>
+        <LeftIndent>0.25cm</LeftIndent>
+        <FirstIndent>-0.25cm</FirstIndent>
+       </Style>
+       <Span>
+        <Text>*) V případě, že je sleva zákazníkovi přiznávána před sepsáním Smlouvy o zajištění služby Servis plynových spotřebičů, je místo plnění identifikováno zákaznickým číslem innogy. Tato sleva bude následně přiznána na první Smlouvou o zajištění služby Servis plynových spotřebičů splňující podmínky pro její poskytnutí, která bude založena pod výše uvedeným zákaznickým číslem.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+    <ContainerPart>
+     <VisibleIf><![CDATA[$form.parameters.DIS_CATEGORY.valueOf() == "SLEVA_ASISTENCE"]]></VisibleIf>
+     <DataDefinition></DataDefinition>
+     <Container id="DOPL_ASISTENCE">
+      <Par id="">
+       <Style>
+        <SpanStyle>
+         <FontSize>7.0pt</FontSize>
+        </SpanStyle>
+        <LeftIndent>0.25cm</LeftIndent>
+        <FirstIndent>-0.25cm</FirstIndent>
+       </Style>
+       <Span>
+        <Text>*) V případě, že je sleva přiznávána zákazníkovi před přidělením čísla Domácí asistence, je identifikováno zákaznickým číslem innogy. Tato sleva bude následně přiznána pouze na první smlouvu Domácí asistence sjednanou pod tímto zákaznickým číslem po datu vystavení tohoto dokumentu.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </ContainerPart>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,76 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\DocIdent.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <RegionOrder>
+   <RegionRef>NadpisFormular</RegionRef>
+   <RegionRef>Obchodnik</RegionRef>
+   <RegionRef>Body</RegionRef>
+   <RegionRef>PatickaVlevo1</RegionRef>
+   <RegionRef>PatickaVpravo1</RegionRef>
+   <RegionRef>Barcode</RegionRef>
+   <RegionRef>Logo</RegionRef>
+   <RegionRef>Page</RegionRef>
+   <RegionRef>DocIdent</RegionRef>
+  </RegionOrder>
+  <Region name="NadpisFormular">
+   <Left distance="42518.0mpt" anchorSide="same"></Left>
+   <Top distance="36000.0mpt" anchorSide="same"></Top>
+   <Right distance="141734.0mpt" anchorSide="same"></Right>
+   <Bottom distance="763370.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Obchodnik">
+   <Left distance="42519.0mpt" anchorSide="same"></Left>
+   <Top distance="78519.0mpt" anchorSide="same"></Top>
+   <Right distance="141734.0mpt" anchorSide="same"></Right>
+   <Bottom distance="722552.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Body">
+   <Left distance="42519.0mpt" anchorSide="same"></Left>
+   <Top distance="119622.0mpt" anchorSide="same"></Top>
+   <Right distance="30048.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29197.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVlevo1">
+   <Left distance="42519.0mpt" anchorSide="same"></Left>
+   <Top distance="812692.0mpt" anchorSide="same"></Top>
+   <Right distance="297922.0mpt" anchorSide="same"></Right>
+   <Bottom distance="15024.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVpravo1">
+   <Left distance="386645.0mpt" anchorSide="same"></Left>
+   <Top distance="812692.0mpt" anchorSide="same"></Top>
+   <Right distance="30615.0mpt" anchorSide="same"></Right>
+   <Bottom distance="15024.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="42517.0mpt" anchorSide="same"></Left>
+   <Top distance="8789.0mpt" anchorSide="same"></Top>
+   <Right distance="225073.0mpt" anchorSide="same"></Right>
+   <Bottom distance="805888.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Logo">
+   <Left distance="17.0cm" anchorSide="same"></Left>
+   <Top distance="1.2cm" anchorSide="same"></Top>
+   <Right distance="56694.0mpt" anchorSide="same"></Right>
+   <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Page">
+   <Left distance="267307.0mpt" anchorSide="same"></Left>
+   <Top distance="812692.0mpt" anchorSide="same"></Top>
+   <Right distance="208630.0mpt" anchorSide="same"></Right>
+   <Bottom distance="7087.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout parentRef="layouty\IdentifikacePage.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="42519.0mpt" anchorSide="same"></Left>
+   <Top distance="1.6cm" anchorSide="same"></Top>
+   <Right distance="28346.0mpt" anchorSide="same"></Right>
+   <Bottom distance="22677.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

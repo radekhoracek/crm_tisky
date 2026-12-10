@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" style="margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important;">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="x-apple-disable-message-reformatting">
+	<style>		
+		#signature {
+			color: #64B42D !important;
+		}
+		#tblBorder {
+			border-spacing: 0px;
+			border-width: 2px !important;
+			border-style: solid;
+			border-color: #64B42D !important;
+		}
+	</style>
+	<style>div#content p {
+	font-size: 14px;
+	line-height: 22px;
+	font-family: Verdana, Arial, sans-serif !important;
+	mso-margin-top-alt: 16px;
+	margin-top: 16px;
+	margin-right: 0;
+	margin-bottom: 16px;
+	margin-left: 0;
+}
+
+div*
+{
+	font-family: Verdana, Arial, sans-serif !important;
+}
+
+a:link {
+	text-decoration: none !important;
+	color:rgb(255, 140, 0) !important;
+}
+
+a:visited {
+	text-decoration: none !important;
+	color:rgb(255, 140, 0) !important;
+}
+
+a.button-link {
+	color: #fff;
+}
+
+a.button-link:visited {
+	color: white !important;
+}
+
+@media (max-width: 513px) {
+	.leftBlock {
+		max-width: unset !important;
+	}
+	
+		#signature {
+			color: ${themeColor} !important;
+		}
+}
+
+@media (max-width: 680px) {
+	#sectionImage img {
+		width: 100%;
+		height: auto;
+	}
+}
+
+#sHeader
+{
+	height: 220px !important;
+}
+#sHeader tr*
+{
+	
+	Padding: 0px 0px 0px 0px !important;
+}
+#header 
+{
+	
+	Padding: 0px 0px 0px 0px !important;
+}
+#srdceObr
+{
+	height: 45px !important;
+	width: 45px !important;
+	
+}
+#portalObr
+{
+	height: 37px !important;
+	width: 55px !important;
+	
+}
+#prasatkoObr
+{
+	height: 45px !important;
+	width: 55px !important;
+	
+}
+#PS 
+{
+	background-color:rgb(224,224,224) !important;
+}
+#content table #PS table
+{
+	padding: 0px 0px 0px 0px !important;
+	text-align: center !important;
+}
+#title
+{
+	display:none !important;
+}
+#PS #textOdkazy a
+{
+	text-decoration: none !important;
+	color:rgba(255, 140, 0, 1.0) !important;
+}
+#vaseInnogy #section span
+{
+	color: black !important;
+}
+
+#footer a:link, #footer a:visited
+{
+	text-decoration: none !important;
+	color:rgba(255, 140, 0, 1.0) !important;
+}
+#portalTextFialova
+{
+	color: rgb(122,15,98) !important;
+}
+
+#prasatkoTextZelena
+{
+	color: rgb(105,182,51) !important;
+}
+
+
+#srdceTextRuzova
+{
+	color: rgb(229,32,104) !important;
+}
+
+</style>
+</head>
+<body style="margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important;" bgcolor="#eeecec">
+	<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#eeecec"> 
+		<tr>
+			<td align="center">
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0;">
+											<div id="sectionImage" style="color: #3C3732; margin: 0; ">
+										        	<img src="https://www.cdn-ml.net/f/WXoB/fixObdobi_LexOZ2_720w.jpg" width="710" height="217" style="width: 100% !important; height: auto; padding: 0px 0px 0px 0px;">
+
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#E0E0E0" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 2px 0px">
+											<div id="sSedyRamecek" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<span style="padding: 2px 0px !important; margin: 0pt 0pt 0pt 0pt; font-size: 9pt; font-family: Arial, Helvetica, sans-serif; color: rgba(0, 0, 0, 1); font-weight: normal; font-style: normal; text-decoration: none">Tento e-mail byl rozeslán automaticky. Prosíme neodpovídejte na&nbsp;něj, odpověď nebude zpracována.</span>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 35px 0px 15px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<div id="h1Oznameni" style="color: rgb(0, 135, 90) !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt">
+ <p style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;"><span style="background-color: rgba(255, 255, 255, 1.0);margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 16.5pt;font-family: Arial, Helvetica, sans-serif;color: rgba(0, 135, 90, 1.0);font-weight: bold;font-style: normal;text-decoration: none;">Informace ke smlouvě s&nbsp;innogy </span><span style="background-color: rgba(255, 255, 255, 1.0);margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 16.5pt;font-family: Arial, Helvetica, sans-serif;color: rgba(0, 135, 90, 1.0);font-weight: bold;font-style: normal;text-decoration: none;">na&nbsp;odběrném místě s&nbsp;EAN:&nbsp;859R53T45</span></p>
+</div>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 20px 0px 15px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; font-weight: normal; font-style: normal; text-decoration: none">Dobrý den, pane Ceku,</span>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0px 0px 15px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<p id="content1" class="emailStandard" style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: 0 0 0 0 !important; margin: 0 0 10px 0 !important"><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: normal; font-style: normal; text-decoration: none">děkujeme, že můžeme být Vaším dodavatelem energií právě my. Vaše dřívější rozhodnutí zafixovat si smlouvu Vám zaručilo klid a jistotu pevně sjednané ceny, ať už se na&nbsp;energetickém trhu dělo cokoliv. Nyní se&nbsp;blíží termín prodloužení Vaší smlouvy, a&nbsp;tak Vám s&nbsp;předstihem</span><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: normal; font-style: normal; text-decoration: none">&nbsp;</span><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: bold; font-style: normal; text-decoration: none">posíláme souhrn všech důležitých informací pro další období</span><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: normal; font-style: normal; text-decoration: none">. Stejně tak v příloze najdete nový ceník, který Vám začne platit od 01.02.2024.</span></p>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0px 0px 15px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<p id="content3" class="emailStandard" style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: 0 0 0 0 !important; margin: 0 0 10px 0 !important"><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: bold; font-style: normal; text-decoration: none">Nemusíte nic dělat, Vaše smlouva platí, prodloužení nastane automaticky.</span></p>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0px 0px 15px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<p id="content4" class="emailStandard" style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: 0 0 0 0 !important; margin: 0 0 10px 0 !important"><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: normal; font-style: normal; text-decoration: none">O kontrolu nastavení Vašich záloh se postaráme. Zálohy prosím hraďte nadále tak jako dosud. </span><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; background-color: rgba(255, 255, 255, 1); font-weight: bold; font-style: normal; text-decoration: none">Pokud bude třeba zálohu po&nbsp;prodloužení smlouvy upravit, zašleme Vám včas nový plán záloh.</span></p><p id="content4" class="emailStandard" style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: 0 0 0 0 !important; margin: 0 0 10px 0 !important"><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; font-weight: normal; font-style: normal; text-decoration: none">Vážíme si Vaší věrnosti a u</span><span style="color: rgb(60, 55, 50) !important; font-family: Verdana, Arial, sans-serif !important; font-size: 14px !important; line-height: 22px !important; padding: inherit !important; margin: inherit !important; font-weight: normal; font-style: normal; text-decoration: none">jišťujeme Vás, že pro Vaši spokojenost děláme maximum.</span></p>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0px 0px 25px 0px">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<span style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 14.0pt;font-family: Arial, Helvetica, sans-serif;color: rgba(0, 0, 0, 1.0);font-weight: bold;font-style: normal;text-decoration: none;"><br>
+ Vaše innogy</span>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#FFFFFF" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 0px 0px 25px 0px">
+											<div id="sNedilnaSoucast" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<span style="background-color: rgba(255, 255, 255, 1.0);margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 10.5pt;font-family: Arial, Helvetica, sans-serif;color: rgba(60, 55, 50, 1.0);font-weight: normal;font-style: normal;text-decoration: none;">Nedílnou součástí tohoto e-mailu jsou přílohy:<br></span><span style="background-color: rgba(255, 255, 255, 1.0);margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 10.5pt;font-family: Arial, Helvetica, sans-serif;color: rgba(60, 55, 50, 1.0);font-weight: normal;font-style: normal;text-decoration: none;">• Podmínky pokračování smlouvy<br></span><span style="background-color: rgba(255, 255, 255, 1.0);margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;font-size: 10.5pt;font-family: Arial, Helvetica, sans-serif;color: rgba(60, 55, 50, 1.0);font-weight: normal;font-style: normal;text-decoration: none;">• Ceník</span>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+		<tr>
+			<td align="center">
+			
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#E0E0E0" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px; ">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="680">
+							<![endif]-->
+							<div style="display:inline-block; max-width:100%; vertical-align:middle; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px; ">
+									<tr>
+										<td align="left" valign="top" style="padding: 16px 0">
+											<div id="section" style="color: #3C3732; font-family: verdana, arial, sans-serif; font-size: 14px; line-height: 22px; margin: 0; ">
+												<div id="PS" style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;">
+ <table class="TableInfoBlock" style="border: 2px solid rgb(84, 0, 140) !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt">
+  <tr style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;">
+   <td style="width: 33% !important; margin: 0pt 0pt 0pt 0pt; padding: 5.67pt 8.5pt 0pt 8.5pt; border: none">
+    <div style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;">
+     <img id="imgPortal" width=55 height=37 style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;" src="data:image/png;base64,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">
+    </div></td>
+  </tr>
+  <tr id="textOdkazy" style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;">
+   <td style="width: 33% !important; text-align: left !important; vertical-align: top !important; font-size: 9px !important; margin: 0pt 0pt 0pt 0pt; padding: 2.83pt 8.5pt 5.67pt 8.5pt; border: none">
+    <div style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;">
+     <p id="portalTextFialova" class="ParTitlePicto" style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 2.83pt 0.0pt;"><span style="color: rgb(122, 15, 98) !important; font-size: 12px !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt; font-family: Arial, Helvetica, sans-serif; font-weight: normal; font-style: normal; text-decoration: none">Portál a aplikace innosvět</span></p>
+     <p style="margin: 0.0pt 0.0pt 0.0pt 0.0pt;padding: 0.0pt 0.0pt 0.0pt 0.0pt;"><span style="font-size: 12px !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt; font-family: Arial, Helvetica, sans-serif; font-weight: normal; font-style: normal; text-decoration: none">innosvět je váš online pomocník ve světě energií a funguje podobně jako internetové bankovnictví. S&nbsp;innosvětem budete mít vše kolem energií vždy pod kontrolou. Najdete zde aktuální přehled o zálohách i&nbsp;fakturách, veškeré dokumenty i&nbsp;odhad budoucího přeplatku či nedoplatku. Více na </span><span class="SpanHighlightOrange" style="font-size: 12px !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt; font-family: Arial, Helvetica, sans-serif; color: rgba(255, 140, 0, 1); font-weight: normal; font-style: normal; text-decoration: none"><a href="https://www.innogy.cz/innosvet/">innosvet.cz</a></span><span style="font-size: 12px !important; margin: 0pt 0pt 0pt 0pt; padding: 0pt 0pt 0pt 0pt; font-family: Arial, Helvetica, sans-serif; font-weight: normal; font-style: normal; text-decoration: none">.</span></p>
+    </div></td>
+  </tr>
+ </table>
+</div>
+											</div>
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+
+			</td>
+		</tr>
+			<tr>
+			<td align="center">
+				<!--[if (gte mso 9)|(IE)]>
+				<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+				<tr>
+				<td align="center" valign="top" width="680">
+				<![endif]-->
+				<table bgcolor="#666666" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:680px; padding: 0px 10px 0px 20px;">
+					<tr>
+						<td align="center" valign="top" style="font-size: 0; padding-bottom: 10px;">
+							<!--[if (gte mso 9)|(IE)]>
+							<table align="center" border="0" cellspacing="0" cellpadding="0" width="680">
+							<tr>
+							<td align="left" valign="top" width="480">
+							<![endif]-->
+							<div class="leftBlock" style="display:inline-block; max-width:75%; min-width:300px; vertical-align:top; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:480px;">
+									<tr>
+										<td align="left" valign="middle" style="font-family: verdana, arial, sans-serif; font-size: 12px; line-height: 15px; color: #FFFFFF; padding-top: 10px;">
+
+
+	
+	Tento e-mail Vám byl zaslán jako servisní sdělení na&nbsp;základě Vaší smlouvy jménem společnosti innogy Energie,&nbsp;s.r.o., Limuzská&nbsp;3135/12, 100&nbsp;00 Praha&nbsp;10, IČ:&nbsp;49903209, zápis v&nbsp;OR: Městský soud v&nbsp;Praze, oddíl&nbsp;C, vložka&nbsp;220583.<br><br>
+	Bližší informace o zpracování&nbsp;osobních&nbsp;údajů <a href="https://www.innogy.cz/ochrana-osobnich-udaju/">naleznete zde</a>.<br><br>
+		Kód pro&nbsp;komunikaci: 59989975D55
+
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							<td width="20" style="font-size: 1px;">&nbsp;</td>
+							<td align="right" valign="top" width="160">
+							<![endif]-->
+							<div class="rightBlock" style="display:inline-block; max-width:25%; min-width:150px; vertical-align:top; width:100%;">
+								<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:160px; float: right;">
+									<tr>
+										<td align="center" valign="top" style="padding-top: 10px;">
+											<img src="https://cdn-ml.net/f/WXoB/780/logo-s-ramem-309x190-negativni_innogy%20a%20MVM.png" alt="Innogy a MVM" border="0" width="120" height="74" style="width: 120px; height: 74px;">
+										</td>
+									</tr>
+								</table>
+							</div>
+							<!--[if (gte mso 9)|(IE)]>
+							</td>
+							</tr>
+							</table>
+							<![endif]-->
+						</td>
+					</tr>
+				</table>
+				<!--[if (gte mso 9)|(IE)]>
+				</td>
+				</tr>
+				</table>
+				<![endif]-->
+			</td>
+		</tr>	</table>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="\library\innogy\layouty\adresa_prijemce.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Paticka">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="789448.0mpt" anchorSide="same"></Top>
+  <Right distance="178583.0mpt" anchorSide="same"></Right>
+  <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaLogo">
+  <Left distance="14.7cm" anchorSide="same"></Left>
+  <Top distance="789448.0mpt" anchorSide="same"></Top>
+  <Right distance="56589.0mpt" anchorSide="same"></Right>
+  <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="2.0cm" anchorSide="same"></Left>
+  <Top distance="8.7cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="68032.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="481889.0mpt" anchorSide="same"></Left>
+  <Top distance="32415.0mpt" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="724435.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="CarovyKod">
+  <Left distance="56691.0mpt" anchorSide="same"></Left>
+  <Top distance="28062.0mpt" anchorSide="same"></Top>
+  <Right distance="169797.0mpt" anchorSide="same"></Right>
+  <Bottom distance="782930.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Nadpis">
+  <Left distance="56691.0mpt" anchorSide="same"></Left>
+  <Top distance="70866.0mpt" anchorSide="same"></Top>
+  <Right distance="147403.0mpt" anchorSide="same"></Right>
+  <Bottom distance="731338.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NewLc">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="0.51cm" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="IdentOkpMark">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="24377.0mpt" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="KodRwe">
+  <Left distance="293669.0mpt" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="1.41cm" anchorSide="same"></Right>
+  <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="TemplDesc">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="822614.0mpt" anchorSide="same"></Top>
+  <Right distance="301606.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Misto">
+  <Left distance="234710.0mpt" anchorSide="same"></Left>
+  <Top distance="228045.0mpt" anchorSide="same"></Top>
+  <Right distance="182550.0mpt" anchorSide="same"></Right>
+  <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Datum">
+  <Left distance="412725.0mpt" anchorSide="same"></Left>
+  <Top distance="228045.0mpt" anchorSide="same"></Top>
+  <Right distance="56692.0mpt" anchorSide="same"></Right>
+  <Bottom distance="599388.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Zprostredkovatel">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="812409.0mpt" anchorSide="same"></Top>
+  <Right distance="56693.0mpt" anchorSide="same"></Right>
+  <Bottom distance="16441.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="DocIdent">
+  <Left distance="28393.0mpt" anchorSide="same"></Left>
+  <Top distance="0.0cm" anchorSide="same"></Top>
+  <Right distance="28300.0mpt" anchorSide="same"></Right>
+  <Bottom distance="813543.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

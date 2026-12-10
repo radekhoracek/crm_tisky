@@ -1,0 +1,121 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style parentName="ContainerCrmObchodnikZakaznik">
+   <VerticalPosition>last</VerticalPosition>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>Obchodník</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle></FontStyle>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.SALESNAME">
+     <Style parentName="AllowInput">
+      <MaxLength>40</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.SALESADDRESS1">
+     <Style parentName="AllowInput">
+      <MaxLength>40</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.SALESADDRESS2">
+     <Style parentName="AllowInput">
+      <MaxLength>40</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <Tabs>
+     <Tab position="2.8cm" tabType="left" underlineStyle="default"></Tab>
+    </Tabs>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>IČ: </Text>
+    <InlineField dataNode="$form.parameters.SALESIC">
+     <Style parentName="AllowInput">
+      <MaxLength>8</MaxLength>
+      <Multiline>false</Multiline>
+      <Width>3.0cm</Width>
+     </Style>
+    </InlineField>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>	DIČ: </Text>
+    <InlineField dataNode="$form.parameters.SALESDIC">
+     <Style parentName="AllowInput">
+      <MaxLength>10</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <Tabs>
+     <Tab position="4.0cm" tabType="left" underlineStyle="default"></Tab>
+    </Tabs>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>Zápis v OR: </Text>
+    <InlineField dataNode="$form.parameters.SALESREGISTER1">
+     <Style parentName="AllowInput">
+      <MaxLength>30</MaxLength>
+      <Multiline>false</Multiline>
+      <Width>3.7cm</Width>
+     </Style>
+    </InlineField>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>, </Text>
+    <InlineField dataNode="$form.parameters.SALESREGISTER2">
+     <Style parentName="AllowInput">
+      <MaxLength>20</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

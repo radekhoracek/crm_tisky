@@ -1,0 +1,52 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\CRM098_v04_S01.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+ </First>
+ <Back>
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body" contentRotation="0">
+   <Left distance="2.1cm" anchorSide="same"></Left>
+   <Top distance="1.0cm" anchorSide="same"></Top>
+   <Right distance="1.4cm" anchorSide="same"></Right>
+   <Bottom distance="58110.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </Back>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="59527.0mpt" anchorSide="same"></Left>
+   <Top distance="28346.0mpt" anchorSide="same"></Top>
+   <Right distance="39685.0mpt" anchorSide="same"></Right>
+   <Bottom distance="46488.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVlevoFormular">
+   <Left distance="59527.0mpt" anchorSide="same"></Left>
+   <Top distance="803905.0mpt" anchorSide="same"></Top>
+   <Right distance="221953.0mpt" anchorSide="same"></Right>
+   <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaVpravoFormular">
+   <Left distance="13.18cm" anchorSide="same"></Left>
+   <Top distance="28.36cm" anchorSide="same"></Top>
+   <Right distance="39969.0mpt" anchorSide="same"></Right>
+   <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="TemplDesc">
+   <Left distance="59526.0mpt" anchorSide="same"></Left>
+   <Top distance="822614.0mpt" anchorSide="same"></Top>
+   <Right distance="301607.0mpt" anchorSide="same"></Right>
+   <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="KodRwe">
+   <Left distance="293669.0mpt" anchorSide="same"></Left>
+   <Top distance="822613.0mpt" anchorSide="same"></Top>
+   <Right distance="1.41cm" anchorSide="same"></Right>
+   <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

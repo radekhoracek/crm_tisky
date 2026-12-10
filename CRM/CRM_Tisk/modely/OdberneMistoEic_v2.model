@@ -1,0 +1,393 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Odberne_misto">
+  <Par>
+   <Style parentName="OdstavecNadpisCrmobs"></Style>
+   <Span>
+    <Style>
+     <Margin top="0.1cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Text>Odběrné místo Zákazníka </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontStyle></FontStyle>
+    </Style>
+    <Text>(v tomto dokumentu „OM“)</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Adresa:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PREMADDRESS"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>45000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>165835.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.1cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>87996.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>EIC kód:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PREMEAN"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+      </Style>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle></FontStyle>
+        </Style>
+        <Text>Plánovaná spotřeba:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.EYCH">
+         <Style>
+          <Align>right</Align>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>kWh/rok</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>77835.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.4cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>3.6cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>2.6cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Umístění plynoměru:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CB_GMETLOC_OUT">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>venkovní</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore"></Style>
+        <InlineField description="" dataNode="$form.parameters.CB_GMETLOC_IN">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>vnitřní</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+      </Style>
+      <Par>
+       <Span>
+        <Text>Výrobní číslo plynoměru:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text></Text>
+        <InlineField description="" dataNode="$form.parameters.GMETPRODNUM">
+         <DynamicStyles>
+          <DynamicStyleRef name="AllowInput"><![CDATA[$form.parameters.OPPORTUNITY.valueOf() != "X"]]></DynamicStyleRef>
+         </DynamicStyles>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+      </Style>
+      <Par>
+       <Span>
+        <Text>Stav plynoměru:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.GMETQUAN">
+         <DynamicStyles>
+          <DynamicStyleRef name="AllowInput"><![CDATA[$form.parameters.OPPORTUNITY.valueOf() != "X"]]></DynamicStyleRef>
+         </DynamicStyles>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>4.1cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Vaše upřesnění místa odběru:</Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <InlineField dataNode="$form.parameters.PREMSPECIFY">
+         <Style parentName="AllowInput"></Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>6.8cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>2.8cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs">
+    <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>Požadovaný termín zahájení dodávky ("TZD"):</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text></Text>
+        <InlineField dataNode="$form.parameters.CONTRACT_START"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

@@ -1,0 +1,294 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Podpisy">
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>40000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>18000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>78755.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>56901.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>18000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>130000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>18000.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="Form">
+    <RowStyle>
+     <CellStyle>
+      <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+     </CellStyle>
+    </RowStyle>
+   </Style>
+   <Row>
+    <Cell rowSpan="4">
+     <Style>
+      <BackgroundColor>rgb(0,0,0)</BackgroundColor>
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+      <VerticalAlignment>last</VerticalAlignment>
+     </Style>
+     <Container>
+      <Image uri="mtx:grafika/signature_title_plain.png">
+       <Style>
+        <Height>3.0cm</Height>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell colSpan="3">
+     <Container>
+      <Par>
+       <Span>
+        <Text>Zákazník - místo a datum:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="4">
+     <Container>
+      <Par>
+       <Span>
+        <Text>Za innogy - místo a datum:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell colSpan="2">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.WHERE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.DATE_CUST"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="3">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.WHERE_SAL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.DAT_VYSTAV"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell>
+     <Style>
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Image uri="mtx:grafika/black_triangle_plain.svg">
+       <Style>
+        <Width>0.6cm</Width>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell colSpan="2">
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineSignature fieldId="PODPIS_ZAKANIKA">
+         <Style>
+          <Height>1.0cm</Height>
+         </Style>
+        </InlineSignature>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea">
+       <Padding top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+      </Style>
+      <Image uri="mtx://innogy/grafika/podpisy/podpis_Konvalina_black.jpg">
+       <Style>
+        <HorizontalPosition>center</HorizontalPosition>
+        <Width>4.0cm</Width>
+        <Height>1.0cm</Height>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="2">
+     <Container>
+      <Style parentName="InputArea">
+       <Padding top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+      </Style>
+      <Image uri="mtx://innogy/grafika/podpisy/podpis_Trubka_Martin_black.jpg">
+       <Style>
+        <HorizontalPosition>center</HorizontalPosition>
+        <Width>4.0cm</Width>
+        <Height>1.0cm</Height>
+        <Stretch>keep_aspect_ratio</Stretch>
+       </Style>
+      </Image>
+     </Container>
+    </Cell>
+   </Row>
+   <Row>
+    <Cell colSpan="3">
+     <Container>
+      <Par>
+       <Span>
+        <Text>Podpis/e-podpis/elektronická akceptace</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Ing. David Konvalina, </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>7.0pt</FontSize>
+        </Style>
+        <Text>ředitel prodeje domácnostem a maloodběratelům</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell colSpan="2">
+     <Container>
+      <Par>
+       <Span>
+        <Text>Ing. Martin Trubka, </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontSize>7.0pt</FontSize>
+        </Style>
+        <Text>ředitel řízení produktového portfolia</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

@@ -1,0 +1,424 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <Table id="">
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>80000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>191291.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>3.5cm</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Tabulka F gray background"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Číslo plynoměru:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.GMETPRODNUM">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>center</Align>
+      </Style>
+      <Span>
+       <Text>Stav plynoměru:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.GMETQUAN">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>80000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>128811.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>94784.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>75212.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column></Column>
+   <Column></Column>
+  </Columns>
+  <Style parentName="Tabulka F gray background"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Číslo elektroměru:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.METPRODNUM">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>center</Align>
+      </Style>
+      <Span>
+       <Text>Stav elektroměru: VT:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+       <InlineField dataNode="$form.parameters.METQUANTH">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>center</Align>
+      </Style>
+      <Span>
+       <Text>/NT:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.METQUANTL">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>126596.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Tabulka F gray background"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Fakturu – konečný účet zaslat:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Style>
+      <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+      <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.4cm"></Margin>
+     </Style>
+     <Par>
+      <Span>
+       <Text> </Text>
+      </Span>
+      <Span>
+       <InlineRadioButton fieldId="S05_grp0A" valueIndex="0" groupId="S05_grp0" dataNode="$form.parameters.CB_AFFID_ADDR_OLD">
+       </InlineRadioButton>
+       <Text> </Text>
+      </Span>
+      <Span>
+       <Text>  dle smlouvy s Původním zákazníkem       </Text>
+      </Span>
+      <Span>
+       <Text> </Text>
+      </Span>
+      <Span>
+       <InlineRadioButton fieldId="S05_grp0B" valueIndex="1" groupId="S05_grp0" dataNode="$form.parameters.CB_AFFID_ADDR_DIFF">
+       </InlineRadioButton>
+       <Text>  </Text>
+      </Span>
+      <Span>
+       <Text>na jinou adresu:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>80000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Tabulka F gray background"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Jméno, příjmení:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.LASTINVNAME">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>80000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Tabulka F gray background"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Adresa (včetně PSČ):</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Style parentName="Cell background white"></Style>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.LASTINVADDRESS">
+        <Style parentName="FormField"></Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="Tabulka F hrana"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

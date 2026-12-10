@@ -1,0 +1,52 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Logo</RegionRef>
+  </Style>
+  <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+   <Style>
+    <FillContainerWidth>true</FillContainerWidth>
+    <FillContainerHeight>true</FillContainerHeight>
+   </Style>
+  </Image>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Misto</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <Align>right</Align>
+    <Margin top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+   </Style>
+   <Span>
+    <Data>$form.parameters.WHERE</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Datum</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+   </Style>
+   <Span>
+    <Data>$form.parameters.DAT_VYSTAV</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>PatickaLogo</RegionRef>
+  </Style>
+  <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+ </StaticContainer>
+ <SectionPartRef uri="modely\Adresa.model">
+  <Param name="form" type="datanoderef">$form</Param>
+ </SectionPartRef>
+</SectionPart>

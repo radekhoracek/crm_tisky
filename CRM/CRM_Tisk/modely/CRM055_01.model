@@ -1,0 +1,543 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>ČESTNÉ PROHLÁŠENÍ </Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> </Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\SALES_v02.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>ZÁKAZNÍK</Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> (dle občanského průkazu / OR)</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\CBCUSTCAT_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Sjednané podmínky pro úhradu JISTOTY</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\COMPL_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Hlavní zásady doplňkové služby DEPOZIT:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Poskytování doplňkové služby Depozit se řídí Obchodními podmínkami a Podmínkami doplňkové služby Depozit.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Doplňková služba je sjednána na dobu určitou a nelze ji vypovědět.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Složená finanční jistota je úročena sjednaným % ročního úroku od okamžiku jejího připsání na účet innogy do data jejího vyúčtování.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Složení jistoty Zákazníkem nenahrazuje jeho povinnost hradit zálohy za odběr Komodity, pokud byly sjednány. Složení jistoty Zákazníkem zároveň nebrání přerušení či ukončení dodávky ze strany innogy při vzniku neoprávněného odběru.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Řádným uplynutím doby, na kterou byla doplňková služby sjednána, dochází k uvolnění finanční jistoty složené ve prospěch innogy Zákazníkem. Uvolněná jistota je Zákazníkovi vyplacena spolu s přirostlým úrokem nejpozději v nejbližším následujícím řádném vyúčtování.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Zákazník má právo požádat o vyplacení uvolněné jistoty před datem řádného vyúčtování. V takovém případě je jistota úročena pouze do data vystavení zúčtovacího dokladu.</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\FormularPodpisy_v3_2026.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRMXXX_texty.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>PODMÍNKY DOPLŇKOVÉ SLUŽBY </Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text>DEPOZIT</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>vydané držitelem licence pro obchod s plynem a elektřinou:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, Strašnice, IČ: 49903209, DIČ: CZ699008577,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>zápis v obchodním rejstříku: MěS v Praze, sp. zn: C 220583 (v dokumentu jako „innogy“)</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Numbering id="1">
+    <Style parentName="OdrážkyPomlčka">
+     <Levels>
+      <Level number="1" firstLineIndent="-0.5cm" indent="0.5cm">
+       <Text pattern="Čl. %1."></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       <FontStyle>bold</FontStyle>
+      </Level>
+      <Level number="2" firstLineIndent="-0.55cm" indent="0.55cm">
+       <Text pattern="%1.%2"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       <FontSize>9.0pt</FontSize>
+      </Level>
+      <Level number="3" firstLineIndent="-0.3cm" indent="0.9cm">
+       <Text pattern="–"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+     </Levels>
+    </Style>
+   </Numbering>
+   <Container>
+    <Style>
+     <ColumnsDefinition>
+      <ColumnDefinition gap="0.3cm">
+       <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+      </ColumnDefinition>
+      <ColumnDefinition gap="0.0cm">
+       <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+      </ColumnDefinition>
+     </ColumnsDefinition>
+    </Style>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Úvodní ustanovení</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Text>Tyto Podmínky doplňkové služby Depozit (dále jen „Podmínky“) podrobněji upravují smluvní vztahy vznikající na základě zák. č. 458/2000 Sb., energetický zákon, ve znění pozdějších předpisů, při dodávce plynu a/nebo elektřiny (dále též „Komodita“) mezi innogy a zákazníkem, který s innogy sjednal doplňkovou službu Depozit (dále jen „Zákazník“).</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Text>Podmínky jsou nedílnou součástí Smlouvy o sdružených službách dodávky komodity uzavřené mezi innogy a Zákazníkem (dále jen „Smlouva“), a to po dobu poskytování doplňkové služby Depozit. Ustanovení Podmínek mají přednost před ustanoveními Obchodních podmínek sdružených služeb dodávky Komodity platných pro Smlouvu Zákazníka (dále jen „OP“), pokud by byly s nimi v rozporu.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Účel a předmět doplňkové služby Depozit</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Účelem a předmětem doplňkové služby Depozit je zajištění platebních závazků dle Smlouvy ze strany Zákazníka poskytnutím jistoty ve formě složení úročené peněžité částky v případech, kdy je plnění Smlouvy ze strany innogy (dodávka Komodity) spojeno se zvýšeným kreditním rizikem.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Identifikaci a vyhodnocení míry kreditního rizika Zákazníka provádí výlučně innogy svým interně stanoveným postupem.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Doplňková služba Depozit se primárně sjednává ke Smlouvě o sdružených službách dodávky Komodity</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>s předem nepředvídatelným či obtížně stanovitelným objemem odebírané Komodity,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>se Zákazníkem, jehož sídlo, resp. bydliště leží mimo území EU a země Evropského sdružení volného obchodu,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>uzavírané se Zákazníkem nebo jeho právním nástupcem, který v rámci dřívějšího smluvního vztahu s innogy opakovaně neplnil své peněžité závazky řádně a/ nebo včas (přičemž může jít o smlouvy na různé komodity a nemusí se jednat o smluvní vztah bezprostředně předcházející),</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>se Zákazníkem v likvidaci, v konkursu, reorganizaci, oddlužení, či jinak obdobně rizikovým.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Zákazník uzavírající Smlouvu předvídanou v čl. 2.3. je povinen jistotu poskytnout ve formě, výši a za podmínek sjednaných ve Smlouvě a těchto Podmínkách. Řádné poskytnutí nebo doplnění jistoty v souladu se Smlouvou a těmito Podmínkami je odkládací podmínkou vůči povinnosti innogy dodat Zákazníkovi Komoditu dle Smlouvy. V případě neposkytnutí nebo nedoplnění jistoty dle těchto Podmínek nebo v případě odstoupení od Dohody o sjednání doplňkové služby Depozit uzavřené distančním způsobem nebo mimo prostor obvyklý k podnikání innogy dle občanského zákoníku ze strany zákazníka, je innogy oprávněna odstoupit od Smlouvy, a to způsobem uvedeným v OP.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Forma a výše jistoty</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Jistota se sjednává výhradně ve formě složení peněžité částky na účet innogy určený k platbám dle Smlouvy a oznámený Zákazníkovi, v zákonné měně ČR, ve výši odpovídající 25 % z předpokládané celkové ceny za dodávku Komodity za 12 po sobě jdoucích kalendářních měsíců (včetně ceny za službu distribuční soustavy i ceny ostatních regulovaných služeb, daní a poplatků), není-li dohodnuta v konkrétním případě se Zákazníkem částka vyšší. Konkrétní výši částky v penězích odpovídající procentnímu vyjádření dle předchozí věty stanoví innogy podle principů platných pro výpočet záloh dle OP a oznámí ji spolu s termínem splatnosti Zákazníkovi, příp. tyto údaje uvede ve Smlouvě.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Pro Zákazníky, kteří uzavírají Smlouvu pro místo spotřeby vybavené průběhovým měřením spotřeby, se doplňková služba Depozit sjednává na dobu 12 měsíců, pro ostatní Zákazníky na dobu 18 měsíců, a to vždy ode dne připsání jistoty na účet innogy nebo do konce smluvního vztahu, podle toho, která skutečnost nastane dříve.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Složení jistoty nenahrazuje povinnost Zákazníka hradit zálohy a platby v souladu se Smlouvou. V případě vzniku neoprávněného odběru na straně Zákazníka způsobeného opakovaným neplněním smluvených platebních povinností nemá složená jistota vliv na právo innogy požadovat odpojení Zákazníka pro neplacení. Jistotu dle těchto Podmínek nelze nahradit žádnou z ostatních forem jistoty upravených v občanském zákoníku.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Nakládání s jistotou</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Jistota je po celou dobu jejího složení Zákazníkem uložena na účtu innogy a z její strany úročena. Úrok je stanoven v Dohodě o sjednání doplňkové služby Depozit. Úrok je počítán pouze z částky skutečně složené na účet innogy a je Zákazníkovi připisován jedenkrát ročně a/ nebo při vrácení jistoty ke dni vystavení vyúčtování.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V případě, že Zákazník hradí své závazky podle Smlouvy řádně a včas po celou dobu, na kterou byla jistota sjednána, nebo dojde-li k ukončení Smlouvy a innogy nebude mít vůči Zákazníkovi pohledávku, je innogy povinna vrátit jistotu Zákazníkovi včetně úroků přirostlých za celou dobu jejího poskytnutí. Jistotu není možné vracet v hotovosti, bude zahrnuta do nejbližšího vyúčtování po uplynutí doby, na kterou byla doplňková služba Depozit sjednána a vrácena v souladu s OP stejným způsobem a za stejných podmínek jako přeplatek.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>innogy je oprávněna (nikoli však povinna) jednostranně,bez dalšího na základě dohody vyplývající z těchto Podmínek, oproti složené jistotě započíst:</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>v průběhu smluvního vztahu jakoukoliv splatnou peněžitou pohledávku, s jejíž úhradou je Zákazník v prodlení delším než 10 dní,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>v případě nejbližšího řádného vyúčtování po uplynutí doby, na kterou byla doplňková služba Depozit sjednána, jakoukoli splatnou peněžitou pohledávku za Zákazníkem,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="3"></NumberingRef>
+     <Span>
+      <Text>v případě ukončení smluvního vztahu jakoukoli peněžitou pohledávku za Zákazníkem, byť i dosud nesplatnou.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>innogy je povinna o provedeném zápočtu Zákazníka informovat a, má-li smluvní vztah a poskytování služby Depozit nadále pokračovat, v oznámení zároveň určit lhůtu, jež nebude kratší než 10 dní, ve které je Zákazník povinen doplnit jistotu na původně sjednanou výši.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Tyto Podmínky jsou platné a účinné od 1. 7. 2024 pro Smlouvy/Dodatky, u nichž byla na základě požadavku innogy od tohoto data nově sjednána doplňková služba Depozit.</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVasAProstrednik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

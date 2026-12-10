@@ -1,0 +1,18 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DefaultPageLayout parentRef="layouty\Identifikace.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="42519.0mpt" anchorSide="same"></Left>
+   <Top distance="53007.0mpt" anchorSide="same"></Top>
+   <Right distance="42520.0mpt" anchorSide="same"></Right>
+   <Bottom distance="23528.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Barcode">
+   <Left distance="42517.0mpt" anchorSide="same"></Left>
+   <Top distance="8789.0mpt" anchorSide="same"></Top>
+   <Right distance="225073.0mpt" anchorSide="same"></Right>
+   <Bottom distance="805888.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

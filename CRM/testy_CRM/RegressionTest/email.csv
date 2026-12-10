@@ -1,0 +1,7 @@
+template,source,input,output
+CRM/sablony/email/MAIL1Ax,ISU,RegressionTest/email_input/MAIL1Ax.xml,RegressionTest/email_output/MAIL1Ax.txt
+CRM/sablony/email/MAIL1x,ISU,RegressionTest/email_input/MAIL1x.xml,RegressionTest/email_output/MAIL1x.txt
+CRM/sablony/email/LEX_OZ2_konecFixObdobi,ISU,RegressionTest/email_input/LEX_OZ2_konecFixObdobi.xml,RegressionTest/email_output/LEX_OZ2_konecFixObdobi.txt
+CRM/sablony/email/LEX_OZ2_konecFixObdobi_M2,ISU,RegressionTest/email_input/LEX_OZ2_konecFixObdobi.xml,RegressionTest/email_output/LEX_OZ2_konecFixObdobi_M2.txt
+CRM/sablony/email/LEX_OZ2_konecFixObdobi_M3,ISU,RegressionTest/email_input/LEX_OZ2_konecFixObdobi.xml,RegressionTest/email_output/LEX_OZ2_konecFixObdobi_M3.txt
+kampane/sablony/email/pronajimatel,ISU,RegressionTest/email_input/pronajimatel.xml,RegressionTest/email_output/pronajimatel.txt

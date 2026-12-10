@@ -1,0 +1,9 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Image uri="mtx://CRM_Tisk/grafika/signature_konvalina_pechman.jpg">
+  <Style>
+   <Height>2.8cm</Height>
+   <Stretch>keep_aspect_ratio</Stretch>
+  </Style>
+ </Image>
+</ContainerPart>

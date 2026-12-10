@@ -1,0 +1,16 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom">
+ <TestCase name="testcase" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM_Kampane">
+   <RootPartInstance partIndex="0" systemDestination="preview" documentName=";" systemEnvPropertiesHash="cfe2ce70ea5d26bb272d92948b8ed4bc867b31b0">
+    <Data>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+ </TestCase>
+</TestCases>

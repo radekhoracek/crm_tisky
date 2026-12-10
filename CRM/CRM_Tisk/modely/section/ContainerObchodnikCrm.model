@@ -1,0 +1,77 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style parentName="ContainerCrmObchodnikZakaznik">
+   <VerticalPosition>last</VerticalPosition>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>Obchodník</Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle></FontStyle>
+    </Style>
+    <Data>$form.parameters.SALESNAME</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.SALESADDRESS1</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.SALESADDRESS2</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <Tabs>
+     <Tab position="2.8cm" tabType="left" underlineStyle="default"></Tab>
+    </Tabs>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>IČ: </Text>
+    <Data>$form.parameters.SALESIC</Data>
+    <Text>	DIČ: </Text>
+    <Data>$form.parameters.SALESDIC</Data>
+   </Span>
+  </Par>
+  <Par>
+   <Style>
+    <Tabs>
+     <Tab position="4.0cm" tabType="left" underlineStyle="default"></Tab>
+    </Tabs>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text>Zápis v OR: </Text>
+    <Data>$form.parameters.SALESREGISTER3</Data>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

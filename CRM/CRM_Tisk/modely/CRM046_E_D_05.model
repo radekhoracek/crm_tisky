@@ -1,0 +1,1220 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="DeliveryAddress">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA["Adresa pro doručování: innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava - Moravská Ostrava, info@"]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM046_v11.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPart>
+   <DataDefinition>
+    <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+     <Output text-prefix="" text-suffix=""></Output>
+     <ResolvedParams>
+      <Param type="datanoderef"><![CDATA[$form]]></Param>
+     </ResolvedParams>
+    </DataNodeDef>
+   </DataDefinition>
+   <SectionPart>
+    <DataDefinition></DataDefinition>
+    <StaticContainer>
+     <Style>
+      <RegionRef>Barcode</RegionRef>
+     </Style>
+     <Image type="de.kwsoft.mtext.tonic.barcode">
+      <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>1</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>CODE128</Code>
+</Barcode>]]></InlineImageData>
+      <InlineImageParams>
+       <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+      </InlineImageParams>
+      <Hyperlink type="string"><![CDATA[""]]></Hyperlink>
+      <Style>
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.02cm"></Margin>
+       <WrapText>through</WrapText>
+       <Width>64.0mm</Width>
+       <Height>0.9cm</Height>
+       <Stretch>scale_to_fill</Stretch>
+      </Style>
+     </Image>
+     <Container>
+      <Style>
+       <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+       <Margin top="0.5cm" right="0.0mpt" bottom="0.0mpt" left="0.0cm"></Margin>
+       <Height>fill</Height>
+      </Style>
+      <Par>
+       <Style>
+        <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+       </Style>
+       <Span>
+        <Style>
+         <FontSize>5.0pt</FontSize>
+        </Style>
+        <Data>$form.parameters.barcode</Data>
+       </Span>
+      </Par>
+     </Container>
+    </StaticContainer>
+   </SectionPart>
+  </SectionPart>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Container>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>12.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Data>$form.parameters.HEADER1</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Data>$form.parameters.HEADER2</Data>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>8.0pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>(dle zák. č. 458/2000 Sb. energetického zákona - „EZ“ a zák. č. 89/2012 Sb. občanského zákoníku - „OZ“)</Text>
+     </Span>
+    </Par>
+   </Container>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>HorniSekce</RegionRef>
+   </Style>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>63259.0mpt</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Style parentName="SectionTitle"></Style>
+        <Span>
+         <Text>OBCHODNÍK:</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALES_PART_I</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Data>$form.parameters.SALES_PART_II</Data>
+        </Span>
+        <Span>
+         <Data>$form.parameters.SALES_POM</Data>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Table>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style parentName="Form">
+     <RowStyle>
+      <CellStyle>
+       <Border></Border>
+      </CellStyle>
+     </RowStyle>
+    </Style>
+    <Row>
+     <Cell>
+      <Style>
+       <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Adresa pro doručování: innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava - Moravská Ostrava, info@innogy.cz</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularObchodnikCrmobs.model">
+    <Param name="form" type="datanoderef">$form</Param>
+    <Param name="lineAdresa">"Adresa pro doručování: innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava - Moravská Ostrava, info@innogy.cz"</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container id="">
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style parentName="DynamicContentFormText">
+     <ParStyle>
+      <SpanStyle></SpanStyle>
+     </ParStyle>
+    </Style>
+    <Par>
+     <Style parentName="OdstavecMinimalizm"></Style>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Výčet dokumentů obsahujících nabídku na uzavření Smlouvy/Dodatku: Smlouva/Dodatek ke smlouvě</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+      </Style>
+      <Text> o sdružených službách dodávky elektřiny
+(pojem „Dodatek“ v tomto dokumentu znamená pouze dodatek ke Smlouvě, jímž je sjednáván produkt), Cenové podmínky produktu platné pro nabídky
+zákazníkům ke dni předložení této informace a ke dni podpisu této nabídky Smlouvy/Dodatku za innogy zveřejněné na webu innogy.cz („Cenové
+podmínky“), které obsahují způsob určení ceny pro smluvní vztah po jeho uzavření (tyto Cenové podmínky tvořící nedílnou součást Smlouvy/Dodatku
+jsou Zákazníkovi předloženy současně s tímto dokumentem k seznámení), dále </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Ceník služeb, Obchodní podmínky</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+      </Style>
+      <Text> sdružených služeb dodávky
+elektřiny („OP“) – zveřejněné též na webu innogy.cz. OP i další shora uvedené části smluvní dokumentace jsou významné pro smluvní vztah, obsahují
+budoucí úpravu vzájemných práv a povinností a mají přednost před ustanoveními OZ. Podléhají (s výjimkou Smlouvy/Dodatku), z důvodů v nich
+uvedených, možnosti změny. Jejich ustanovení se uplatní tehdy, nestanoví-li Smlouva/Dodatek jinak. innogy je správcem osobních údajů Zákazníka.
+Informace o jejich zpracování vyžadované platnými právními předpisy, včetně jejich rozsahu a účelů zpracování, přehledu práv a povinností Zákazníka
+a innogy a aktualizovaného seznamu zpracovatelů osobních údajů, jsou zveřejněny na www.innogy.cz/ochrana-osobnich-udaju/ a při uzavírání Smlouvy/
+Dodatku nebo kdykoli v průběhu jejího trvání budou Zákazníkovi poskytnuty na jeho vyžádání na kontaktních místech innogy. Vedle těchto dokumentů
+se smluvní vztah řídí EZ a OZ. </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>innogy vyzývá Zákazníka, aby se v dostatečném předstihu před uzavřením Smlouvy/Dodatku se všemi
+uvedenými dokumenty důkladně seznámil</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+      </Style>
+      <Text> a v případě dotazů se obrátil na zákaznickou linku innogy 800 11 33 55 nebo některé ze zákaznických
+center (viz www.innogy.cz), kde je poskytován zákaznický servis rovněž v průběhu trvání Smlouvy. </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Zvláště pak je Zákazník vyzván, aby se seznámil s
+celým zněním Smlouvy/Dodatku a s těmito ustanoveními OP obsahujícími důležitá ujednání pro smluvní vztah: čl. 1 a 2, odst. 3.4., 4.1.3., 4.4.,
+5.2., 5.10., 8.1.2., 8.4., 8.7., 10.1., 12.10., 12.12., 12.13.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="OdstavecMinimalizm">
+      <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+      </Style>
+      <Text>Předmět Smlouvy/Dodatku: Na straně jedné závazek innogy dlouhodobě průběžně dodávat Zákazníkovi prostřednictvím distribuční soustavy elektřinu
+v souladu s charakteristikami produktu uvedenými v tomto dokumentu a v Cenových podmínkách, a to počínaje termínem zahájení dodávky („TZD“)
+stanoveným v souladu se Smlouvou/Dodatkem, a dále zajistit na vlastní jméno a účet službu distribuční soustavy (fyzické dodání elektřiny do odběrného
+místa – „OM“), systémové služby a další služby obchodu související s dodávkou, a to do technicky způsobilého OM Zákazníka, do něhož lze zahájit
+dodávku elektřiny v režimu produktu elektřina Dynamik jen v případě, že je vybaveno průběhovým měřením, a na straně druhé závazek Zákazníka
+zaplatit innogy sjednanou cenu elektřiny a dalších služeb dle Cenových podmínek včetně státem regulované ceny za službu distribuční soustavy a
+dalších plateb dle platného cenového výměru Energetického regulačního úřadu („ERÚ“). Všechny způsoby, jimiž lze Smlouvu/Dodatek s innogy uzavřít,
+jsou bez poplatku.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="OdstavecMinimalizm">
+      <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>7.7pt</FontSize>
+      </Style>
+      <Text>Vlastnosti komodity a služby: Silová elektřina ze sítí nízkého napětí ve standardní kvalitě dodávky. Slouží jako energie pro fungování elektrických
+spotřebičů. Střídavý proud, napětí 230/400 V. Fyzická dodávka do technicky způsobilého OM Zákazníka prostřednictvím služby distribuční soustavy.
+Nebezpečí úrazu elektrickým proudem při porušení zásad bezpečnosti. Více na webu innogy.cz.</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="BODY1">
+    <Style parentName="DynamicContentFormText">
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="OdstavecNadpisCrmobs"></Style>
+     <Span>
+      <Style parentName="FormText">
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Základní charakteristika Zákazníkem vybraného produktu elektřina Dynamik:</Text>
+     </Span>
+    </Par>
+    <Container id="ZakladniCharakteristikaProduktuTbl">
+     <Style>
+      <TableStyle>
+       <RowStyle>
+        <CellStyle>
+         <ContainerStyle>
+          <ParStyle>
+           <SpanStyle>
+            <FontSize>7.5pt</FontSize>
+           </SpanStyle>
+          </ParStyle>
+         </ContainerStyle>
+         <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+        </CellStyle>
+        <CellStyle name="CellValue">
+         <ContainerStyle>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+         </ContainerStyle>
+         <Border>
+          <Left width="0.0cm" color="rgb(212,212,212)" style="none"></Left>
+          <Top width="0.1cm" color="rgb(212,212,212)" style="solid"></Top>
+          <Right width="0.03cm" color="rgb(212,212,212)" style="solid"></Right>
+          <Bottom width="0.1cm" color="rgb(212,212,212)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaption">
+         <BackgroundColor>rgb(212,212,212)</BackgroundColor>
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(255,255,255)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(255,255,255)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaptionTop" parentName="CellCaption">
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(212,212,212)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(255,255,255)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+        <CellStyle name="CellCaptionBottom" parentName="CellCaption">
+         <Border>
+          <Left width="0.1cm" color="rgb(212,212,212)" style="solid"></Left>
+          <Top width="0.1cm" color="rgb(255,255,255)" style="solid"></Top>
+          <Right width="0.0cm" color="rgb(212,212,212)" style="none"></Right>
+          <Bottom width="0.1cm" color="rgb(212,212,212)" style="solid"></Bottom>
+         </Border>
+        </CellStyle>
+       </RowStyle>
+       <SpaceBefore resolution="combine">0.05cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+      </TableStyle>
+     </Style>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>9.2cm</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style parentName="TableFullCrmobs"></Style>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>Smlouva na dobu určitou:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Data>$form.parameters.FIELD_9</Data>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text>Nejkratší doba, po kterou bude Smlouva/Dodatek strany zavazovat:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Data>$form.parameters.FIELD_15</Data>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>Pevně sjednaná/-é cena/-y</Text>
+          </Span>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text> za dodávku komodity po dobu trvání Smlouvy/
+Dodatku (bez prodloužení, za standardní tržní situace):</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <ContainerPartRef>
+          <DataContent><![CDATA[$form.parameters.texty.FIELD_16]]></DataContent>
+         </ContainerPartRef>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle></FontStyle>
+           </Style>
+           <Text>Účinnost</Text>
+          </Span>
+          <Span>
+           <Text> Smlouvy/Dodatku:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>od termínu zahájení dodávky</Text>
+          </Span>
+          <Span>
+           <Text> („TZD“) ze strany innogy či převedení na
+daný produkt (viz text Smlouvy/Dodatku)</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+      <Row>
+       <Cell>
+        <Style parentName="CellLastFullCrmobs"></Style>
+        <Container>
+         <ContainerPartRef>
+          <DataContent><![CDATA[$form.parameters.texty.FIELD_28]]></DataContent>
+         </ContainerPartRef>
+        </Container>
+       </Cell>
+       <Cell>
+        <Style parentName="CellLastFullCrmobs"></Style>
+        <Container>
+         <ContainerPartRef>
+          <DataContent><![CDATA[$form.parameters.texty.FIELD_40]]></DataContent>
+         </ContainerPartRef>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+    <Container>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Cena se skládá z těchto složek uvedených v Cenových podmínkách: a) cena za dodávku silové elektřiny –</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> je mezi Smluvními stranami
+stanovena sjednaným způsobem určení ceny v Kč/MWh prostřednictvím cenového vzorce odvozeného od spotových cen (viz Informace o způsobu
+dynamického určení ceny elektřiny níže), do něhož vstupují přímo určené ceny související služby obchodu K; konkrétní přímo určené ceny vstupující do vzorce sjednané jako proměnné, může innogy v souladu s EZ z důvodů uvedených v OP měnit (Zákazník má v případě zvýšení hodnoty takového parametru právo Smlouvu vypovědět – viz dále); sjednána je též výše stálého měsíčního platu v Kč/měsíc; dosažení dohody o těchto Cenových podmínkách je předpokladem uzavření Smlouvy/Dodatku,</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text> b) cena za službu distribuční soustavy –</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> je stanovena cenovým výměrem ERÚ, Smluvní strany si nemohou dohodnout ceny jiné, c) cena za provoz nesíťové infrastruktury, za systémové služby, na podporu elektřiny z podporovaných zdrojů energie – je stanovena cenovým výměrem ERÚ (popř. nařízením vlády), Smluvní strany si nemohou dohodnout ceny jiné.
+Celková platba za dodávku elektřiny za zúčtovací období a/nebo měsíční náklady dodávky se vypočtou podle příslušných obecně závazných právních předpisů na základě shora uvedeného způsobu stanovení ceny (vč. stálých měsíčních platů) uvedených v Cenových podmínkách a údajů o spotřebě naměřené měřidlem/stanovené Zákazníkovi PDS, přičemž se připočítává daň z elektřiny, aktuálně platná DPH v základní sazbě, příp. další daně a poplatky stanovené právními předpisy (v současnosti nejsou uplatňovány). Zákazník bere na vědomí, že zúčtovací období je 1 měsíc, není-li sjednáno jinak. Je-li s uzavřením Smlouvy/Dodatku spojena </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>odměna</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text>, je uvedena v platném Ceníku služeb. Ceny dalších služeb poskytovaných nad rámec smluvních podmínek sdružených služeb dodávky elektřiny jsou stanoveny v Ceníku služeb, popř. v podmínkách doplňkových služeb pro jednotlivé služby.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Informace o způsobu dynamického určení ceny elektřiny</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text>
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Identifikace organizovaného trhu:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Cena za dodávku silové elektřiny se určuje na základě cen denního trhu OTE, a. s. (dále jen „Denní trh“), které jsou dostupné na: https://www.ote-cr.cz/cs/kratkodobe-trhy/elektrina/denni-trh.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Časový interval změny ceny:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Obchodní perioda je čtvrthodinová. Aktuální parametry Denního trhu lze nalézt na:
+https://www.ote-cr.cz/cs/kratkodobe-trhy/elektrina/parametry-kratkodobych-trhu.
+Maximální a minimální cena: Pravidla Denního trhu stanovují maximální cenu jako 4 000 EUR/MWh a minimální cenu jako -500 EUR/MWh. Aktuální
+parametry Denního trhu lze nalézt na: https://www.ote-cr.cz/cs/kratkodobe-trhy/elektrina/parametry-kratkodobych-trhu.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Způsob výpočtu ceny za dodávku elektřiny:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> V zúčtovacím období (zpravidla kalendářní měsíc) tvoří platbu za dodávku elektřiny: 1) Platba za stálý
+měsíční plat C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>smp</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> ve výši podle Cenových podmínek. Pokud bude fakturována pouze část kalendářního měsíce, půjde o alikvotní část této částky.
+2) Cena za silovou elektřinu C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>se</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> v zúčtovacím období je silně přímo závislá na cenách Denního trhu a je součtem cen C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>is</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> za všechny čtvrthodinové
+intervaly spotřeby, přičemž tato cena C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>is</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> je spočtena pro každý čtvrthodinový interval spotřeby jako součin naměřeného spotřebovaného množství
+elektřiny v MWh a relevantní ceny Denního trhu pro daný interval spotřeby přepočtené do Kč/MWh relevantním denním kurzem ČNB zvýšené o cenu
+související služby obchodu K dle Cenových podmínek. Pokud není denní kurz ČNB k dispozici, použije se hodnota denního kurzu v nejbližším
+bezprostředně předcházejícím dni, kdy byla hodnota denního kurzu publikována (https://www.cnb.cz). Cena C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>is</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> za daný interval spotřeby se
+zaokrouhluje na deset desetinných míst. Suma takových cen C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>subscript</FontStyle>
+       </Style>
+       <Text>is</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> za všechny intervaly spotřeby v zúčtovacím období se zaokrouhluje na dvě desetinná místa.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Ceny mohou podléhat mimořádným výkyvům a nelze je předvídat:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Upozorňujeme, že dynamicky určené ceny se mohou v rámci dne, měsíce i roku výrazně měnit v závislosti na změnách cen Denního trhu. Jsou nepředvídatelné a ani jejich dosavadní vývoj nepředpovídá jejich budoucí výši a změny.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Dodávka elektřiny se může realizovat za velmi vysoké ceny:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Především v mimořádných výkyvech a situacích na Denním trhu mohou dynamické
+ceny znamenat velmi vysoké platby za dodávku elektřiny. Doporučujeme pravidelné sledování Denního trhu, aby bylo možné na podobné situace
+reagovat v rámci výpovědní lhůty.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm"></Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Zálohy i fakturované částky mohou být velmi vysoké:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Především v mimořádných výkyvech a situacích na Denním trhu mohou být celkové
+fakturované částky velmi vysoké a rozdílné mezi měsíci v závislosti na odebraném množství. Případně sjednané zálohy mohou být také velmi vysoké,
+přesto nemusí dostačovat kvůli nepředvídatelnosti budoucích cen i spotřeby na pokrytí celkové platby za zúčtovací období, což může vést k vysokým
+nedoplatkům pro takové zúčtovací období.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Další výhody a rizika: </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text>Kromě výše uvedeného může být výsledná cena ovlivněna vývojem směnného kurzu, geopolitické situace, vývoje počasí
+a klimatu, rozvoje obnovitelných zdrojů energie, energetické politiky státu a regulačního rámce apod. Zákazník může z výše uvedeného profitovat,
+zejména pokud přizpůsobí své spotřebitelské chování vývoji cen.
+Pravidla, parametry a podmínky Denního trhu se mohou mimo vliv innogy v průběhu trvání Smlouvy měnit a uplatní se ode dne účinnosti takové změny.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Padding top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Platební podmínky a zálohy:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> innogy si vyhrazuje právo stanovit zálohy, a to od počátku nebo kdykoli v průběhu smluvního vztahu, v takovém případě
+je Zákazník povinen je v průběhu zúčtovacího období pravidelně hradit. Výši zálohy a její změny stanovuje innogy přiměřeně k odhadované ceně
+důvodně předpokládané spotřeby elektřiny pro sjednané zúčtovací období, k ceně distribuce a ostatních služeb, a to podle příslušných právních
+předpisů vč. zohlednění tzv. plánované spotřeby u OTE a.s., je-li relevantní. Možné způsoby úhrady záloh a nedoplatku z vyúčtování jsou: souhlas s
+inkasem, příkaz k úhradě. Hotovostní platba není možná. innogy poskytne Zákazníkovi vyúčtování dodávky elektřiny a distribučních služeb dle platných
+Cenových podmínek, a to za příslušné zúčtovací období</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Pokuty pro spotřebitele a podnikající fyzickou osobu („PFO“):</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> Smlouva utvrzuje řádné splnění významných smluvních povinností obou stran, tedy
+nejen Zákazníka, smluvními pokutami. Proto je Zákazník tímto vyzván k seznámení se se zněním Smlouvy (čl. Pokuty). Pokutu 3 000 Kč je povinen
+uhradit spotřebitel nebo PFO, kteří uvedou innogy v omyl tím, že ukončí Smlouvu dohodou nebo výpovědí dle § 11e EZ, a v rozporu s důvodem v ní
+nepravdivě uvedeným bude v OM pokračovat v odběru u jiného dodavatele. Další pokuty pro spotřebitele, PFO, ostatní Zákazníky (v odlišné výši) a pro
+innogy jsou uvedeny ve Smlouvě/Dodatku.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Další práva Zákazníka na jednostranné ukončení smlouvy (tzn. Smlouvy nebo Dodatku):</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text>
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>1. Zvýší-li innogy cenový parametr K (v Kč/MWh) nebo C</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold,subscript</FontStyle>
+       </Style>
+       <Text>smp</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text> (v Kč/měsíc), nebo změní-li jiné smluvní podmínky</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> (vyjma cenových parametrů),
+a to na základě vlastního obchodního rozhodnutí, v průběhu sjednané doby trvání Smlouvy, a Zákazníkovi změnu oznámí nejpozději 30. den před její
+účinností s poučením o jeho právu změnu odmítnout a Smlouvu ukončit, jsou spotřebitel a PFO oprávněni Smlouvu vypovědět. Lhůta k výpovědi
+končí 10. dnem před účinností změny. Ostatní podmínky pro takovou výpověď Smlouvy jsou upraveny v EZ a OP.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Tabs>
+        <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>2. Byla-li smlouva uzavřena mimo provozovnu innogy</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> (např. externím prodejcem) </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.8pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>nebo na dálku (distančně)</Text>
+      </Span>
+      <Span>
+       <Style>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.2cm"></Padding>
+        <FontSize>7.8pt</FontSize>
+       </Style>
+       <Text> bez současné fyzické přítomnosti
+smluvních stran (např. korespondenčně či přes internet), má spotřebitel právo:
+a) odstoupit od Smlouvy/Dodatku bez udání důvodu do 14 dnů ode dne jejich uzavření; v případě jejich uzavření při nevyžádané návštěvě externího
+    prodejce přímo ve spotřebitelově domácnosti se tato lhůta prodlužuje na 30 dnů ode dne uzavření,
+b) do 15. dne od zahájení dodávky Smlouvu uzavřenou při změně dodavatele (tedy nikoli Dodatek) vypovědět s 15denní výpovědní dobou počínající
+    běžet prvním dnem měsíce následujícího po doručení výpovědi. Toto právo má i spotřebitel, v jehož zastoupení Smlouvu/Dodatek podepsal jeho
+    zprostředkovatel.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style parentName="OdstavecMinimalizm">
+       <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>7.7pt</FontSize>
+       </Style>
+       <Text>Pro dodržení výše uvedených lhůt postačuje, pokud Zákazník v jejich průběhu odstoupení/výpověď prokazatelně odešle. V případě nedodržení lhůt
+právo Zákazníka na odstoupení/výpověď zaniká. Uplatnění uvedených práv Zákazníka není spojeno s žádným postihem ani dalšími náklady. Tím není
+dotčena případná povinnost úhrady již uskutečněné dodávky. Pro účely uplatnění práva odstoupit od Smlouvy/Dodatku dle bodu 2 a) musí Zákazník toto
+své rozhodnutí písemně oznámit innogy na doručovací adresu (způsoby sjednanými v OP, např. písemným vlastnoručně podepsaným dopisem
+zaslaným poštou nebo v oskenované podobě e-mailem). Zákazník může využít níže uvedený formulář nebo může oznámení o odstoupení formulovat
+odlišně, avšak vždy tak, aby jednoznačně vyjadřovalo jeho vůli ukončit konkrétní smluvní vztah. Spotřebitel, který uzavřel Smlouvu/Dodatek distančně elektronicky prostřednictvím on-line rozhraní, může k odstoupení využít tlačítko pro on-line odstoupení zaslané mu v e-mailu potvrzujícím uzavření Smlouvy/Dodatku, neobdrží-li písemně před uzavřením Smlouvy/Dodatku jinou informaci o umístění takového tlačítka. Zákazník je upozorněn, že požádal-li prostřednictvím </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>7.7pt</FontSize>
+       </Style>
+       <Text>termínu zahájení dodávky (TZD) ve Smlouvě stanoveného v souladu s ní (s výhradou jeho možné přiměřené změny z důvodů stojících mimo innogy), aby dodávka elektřiny začala již během lhůty pro odstoupení od smlouvy, není oprávněn odstoupit od smlouvy co do rozsahu již uskutečněné dodávky a uhradí innogy v případě odstoupení od smlouvy částku úměrnou jejímu rozsahu podle Cenových podmínek a ostatních poskytnutých služeb v porovnání s jejich celkovým sjednaným rozsahem, a to do okamžiku nabytí účinnosti do innogy doručeného oznámení o odstoupení od smlouvy. Zálohu či jiné obdobné peněžité plnění uhrazené před odstoupením od smlouvy innogy Zákazníkovi ve lhůtě stanovené právními předpisy vrátí nebo je vyrovná v rámci vyúčtování dodávky zahájené na žádost Zákazníka před uplynutím lhůty pro odstoupení. innogy bude respektovat ve smlouvě zvolený platební prostředek.</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="DynamicContentFormTextCrmobs">
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.9pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+     <BackgroundColor>rgb(230,230,230)</BackgroundColor>
+     <Margin top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Margin>
+     <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Container>
+     <Style>
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.0cm" left="0.0mpt"></Padding>
+      <KeepTogether>true</KeepTogether>
+     </Style>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="13.0cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Oznámení o odstoupení od Smlouvy/Dodatku uzavřené/-ho spotřebitelem mimo provozovnu nebo na dálku (distančně):</Text>
+      </Span>
+      <Span>
+       <Text>
+Pokud si přejete odstoupit od Smlouvy/Dodatku uzavřené/-ho mimo provozovnu innogy nebo prostředky komunikace na dálku bez současné fyzické
+přítomnosti stran (distančně) a nevyužijete on-line tlačítko pro odstoupení u Smluv/Dodatků sjednaných přes on-line rozhraní, můžete využít tento formulář. Vyplňte jej úplně, pravdivě a čitelně hůlkovým písmem a odešlete nám jej na
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>doručovací adresu:</Text>
+      </Span>
+      <Span>
+       <Text> innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava - Moravská Ostrava, e-mail: info@innogy.cz
+Obchodník: innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, IČO: 49903209, zápis v OR: MěS v Praze, sp. zn.: C 220583</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Jméno a příjmení Zákazníka:	Datum narození:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Adresa Zákazníka:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Adresa odběrného místa:	EAN kód:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Text>Datum podpisu Smlouvy/Dodatku*), které/-ho se odstoupení týká:	Datum zahájení dodávky:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Tabs>
+        <Tab position="11.72cm" tabType="left" underlineStyle="default"></Tab>
+       </Tabs>
+      </Style>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Oznamuji, že tímto odstupuji od výše uvedené Smlouvy/Dodatku ke Smlouvě*) o sdružených službách dodávky elektřiny.
+(1) Účinnost odstoupení od Smlouvy nastane ke dni jeho doručení do innogy.
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle></FontStyle>
+       </Style>
+       <Text>Pokud požadujete, aby účinnost nastala později, uveďte pozdější datum (den, měsíc, rok):</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>
+(2) Účinnost odstoupení od Dodatku nastane ke dni jeho doručení do innogy</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle></FontStyle>
+       </Style>
+       <Text> a nadále budete pokračovat v původním smluvním vztahu u innogy</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>
+</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontStyle></FontStyle>
+       </Style>
+       <Text>(obnovení stavu před uzavřením Dodatku, od něhož odstupujete).
+V případě, že skutečně hodláte využít tento formulář pro ukončení Smlouvy/Dodatku, připojte zde datum, místo a Váš podpis.
+*) zvolte variantu dle situace, kterou chcete řešit, a nehodící se škrtněte</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Container>
+   <Container id="BODY3">
+    <Style parentName="DynamicContentFormText"></Style>
+    <Par>
+     <Style parentName="OdstavecMinimalizm">
+      <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>7.8pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Reklamace:</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.8pt</FontSize>
+      </Style>
+      <Text>
+Zákazník má v souladu s vyhláškou č. 540/2005 Sb. a v obecných občanskoprávních lhůtách právo reklamovat: nedodržení standardu dodávky (např.
+chyby vyúčtování, měření), nedodržení standardu přepravy a distribuce (např. kvalita napětí, připojení Zákazníka, obnova dodávky elektřiny po
+přerušení), nedodržení standardu pro vyřízení reklamace. Reklamaci je možno uplatnit u innogy písemně, e-mailem, telefonicky na zákaznické lince
+innogy nebo osobně na zákaznickém centru. Obecná občanskoprávní lhůta pro vyřízení reklamace činí 30 dní, výše uvedená vyhláška však v řadě
+případů stanoví lhůtu odlišnou (často např. 15 dnů i méně), proto je Zákazník upozorněn na nutnost seznámení se s tímto předpisem.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="OdstavecMinimalizm">
+      <Padding top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+     </Style>
+     <Span>
+      <Style>
+       <FontSize>7.8pt</FontSize>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Mimosoudní řešení stížností a sporů spotřebitelů a PFO</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>7.8pt</FontSize>
+      </Style>
+      <Text> (více na webu eru.gov.cz):
+Energetický regulační úřad, Masarykovo nám. 5, 586 01 Jihlava, který jako příslušný orgán státního dozoru je oprávněn vyřizovat stížnosti a podněty a
+rozhodovat spory o splnění povinnosti ze Smlouvy a o určení, zda právní vztah mezi Zákazníkem a innogy nebo distributorem elektřiny vznikl, trvá nebo
+zanikl, a kdy se tak stalo.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Style parentName="OdstavecMinimalizm">
+      <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>Tento dokument není sám o sobě nabídkou na uzavření Smlouvy/Dodatku.</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevo1</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Page</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>center</Align>
+     <Margin top="0.4cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Style>
+      <Padding top="0.0mpt" right="0.2cm" bottom="0.0mpt" left="0.0cm"></Padding>
+      <FontSize>6.0pt</FontSize>
+     </Style>
+     <Text>Strana </Text>
+     <PageNumber></PageNumber>
+     <Text>/2</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravo1</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2_bez_NEW_LC.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

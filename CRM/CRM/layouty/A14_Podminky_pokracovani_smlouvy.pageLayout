@@ -1,0 +1,46 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="Content">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="5.4cm" anchorSide="same"></Top>
+  <Right distance="28259.0mpt" anchorSide="same"></Right>
+  <Bottom distance="70867.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="HeaderLogo">
+  <Left distance="16.0cm" anchorSide="same"></Left>
+  <Top distance="28346.0mpt" anchorSide="same"></Top>
+  <Right distance="28347.0mpt" anchorSide="same"></Right>
+  <Bottom distance="700158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Title">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="1.6cm" anchorSide="same"></Top>
+  <Right distance="153072.0mpt" anchorSide="same"></Right>
+  <Bottom distance="762520.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Header">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="3.0cm" anchorSide="same"></Top>
+  <Right distance="153072.0mpt" anchorSide="same"></Right>
+  <Bottom distance="700158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="FooterLogo">
+  <Left distance="16.7cm" anchorSide="same"></Left>
+  <Top distance="27.6cm" anchorSide="same"></Top>
+  <Right distance="2.0cm" anchorSide="same"></Right>
+  <Bottom distance="28346.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Footer">
+  <Left distance="56692.0mpt" anchorSide="same"></Left>
+  <Top distance="782361.0mpt" anchorSide="same"></Top>
+  <Right distance="128126.0mpt" anchorSide="same"></Right>
+  <Bottom distance="28347.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="56691.0mpt" anchorSide="same"></Left>
+  <Top distance="11338.0mpt" anchorSide="same"></Top>
+  <Right distance="153073.0mpt" anchorSide="same"></Right>
+  <Bottom distance="802205.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

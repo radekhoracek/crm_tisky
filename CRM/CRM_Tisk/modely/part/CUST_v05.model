@@ -1,0 +1,577 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>68000.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>58589.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>78651.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>84650.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>59355.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>68730.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Form">
+   <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+   <SpaceAfter resolution="combine">0.1cm</SpaceAfter>
+  </Style>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Titul, jméno, příjmení:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTNAME">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Trvale bytem:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField>
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Ulice:   </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTSTREET">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Text>Číslo pop./orient.:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTSTRNUMBER">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+        <FontFamily>Arial</FontFamily>
+       </Style>
+       <Text>Obec:   </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTCITY">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Text>PSČ:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTPOSTALCODE">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Telefon č 1:*)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTTEL1"></InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Text>Telefon č 2:*)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTTEL2">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>right</Align>
+      </Style>
+      <Span>
+       <Text>E-mail:*) </Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan type="string"><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.CUSTEMAIL"></InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Zastoupen:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[3]]></ColSpan>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CUSTPROXY"></InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[3]]></ColSpan>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_PROXY1">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>statut. orgán</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_PROXY3">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>plná moc</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_PROXY2">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>ze zákona</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Číslo místa spotřeby:*)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.PREMNUMBER">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan type="string"><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Adresa místa spotřeby:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan type="string"><![CDATA[5]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.PREMADDRESS3">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>EIC kód:*)  </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.PREMEIC">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+         <Width>4.2cm</Width>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>EAN:*)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <InlineField dataNode="$form.parameters.PREMEAN">
+        <Style>
+         <ReadOnly>true</ReadOnly>
+        </Style>
+       </InlineField>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Style>
+    <Padding top="0.1cm" right="0.0mpt" bottom="0.1cm" left="0.0mpt"></Padding>
+   </Style>
+   <Cell>
+    <ColSpan><![CDATA[1]]></ColSpan>
+    <Container>
+     <Par>
+      <Span>
+       <Text>pro komoditu:</Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.5pt</FontSize>
+        <FontFamily>Calibri</FontFamily>
+       </Style>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Style parentName="InputArea">
+      <Margin top="0.0mpt" right="0.6cm" bottom="0.0mpt" left="0.0cm"></Margin>
+     </Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_COM_P">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>zemní plyn</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <ColSpan><![CDATA[2]]></ColSpan>
+    <Container>
+     <Style parentName="InputArea">
+      <Margin top="0.0mpt" right="0.6cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+     </Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_COM_E">
+        <Style parentName="CheckboxMediumCentered"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>elektřina</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Align>justified</Align>
+      </Style>
+      <Span>
+       <Text>(prosím zaškrtněte)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

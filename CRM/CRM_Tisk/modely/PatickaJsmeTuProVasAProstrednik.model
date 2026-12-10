@@ -1,0 +1,50 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style>
+   <VerticalPosition>center</VerticalPosition>
+  </Style>
+  <Par>
+   <Style parentName="Paticka"></Style>
+   <Span>
+    <Text>Jsme tu pro Vás: </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>800 11 33 55</Text>
+   </Span>
+   <Span>
+    <Text> • </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>www.innogy.cz</Text>
+   </Span>
+   <Span>
+    <Text> • hustá síť poboček</Text>
+   </Span>
+  </Par>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$form.parameters.MIDDLEMAN.notEmpty()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Zpracováno zprostředkovatelem </Text>
+     <Data>$form.parameters.MIDDLEMAN</Data>
+     <Text>, jednajícím pro innogy Energie, s.r.o. Více na www.innogy.cz</Text>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </Container>
+</ContainerPart>

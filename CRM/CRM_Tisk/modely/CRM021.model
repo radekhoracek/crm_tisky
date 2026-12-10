@@ -1,0 +1,18 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <DocumentPartRef uri="\\CRM_Tisk\modely\CRM021_04.model">
+  <Extensions>
+   <ContainerExtension id="Obsah">
+    <Container>
+     <ContainerPartRef>
+      <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+     </ContainerPartRef>
+    </Container>
+    <ContainerPartRef uri="modely\PodpisIngDavidKonvalina.model"></ContainerPartRef>
+   </ContainerExtension>
+  </Extensions>
+  <Param name="form" type="datanoderef">$form</Param>
+ </DocumentPartRef>
+</DocumentPart>

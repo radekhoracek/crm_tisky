@@ -1,0 +1,293 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <DataNodeDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Output text-prefix="" text-suffix=""></Output>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRMXXX_texty.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>PODMÍNKY DOPLŇKOVÉ SLUŽBY</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text>INVESTOR</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>vydané držitelem licence pro obchod s plynem a elektřinou:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, Strašnice, IČ: 49903209, DIČ: CZ49903209,</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>zápis v obchodním rejstříku: MěS v Praze, sp. zn: C 220583 (v dokumentu jako „innogy“)</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Numbering id="1">
+    <Style parentName="OdrážkyPomlčka">
+     <Levels>
+      <Level number="1" firstLineIndent="-0.5cm" indent="0.5cm">
+       <Text pattern="Čl. %1."></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       <FontStyle>bold</FontStyle>
+      </Level>
+      <Level number="2" firstLineIndent="-0.55cm" indent="0.55cm">
+       <Text pattern="%1.%2"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+       <FontSize>9.0pt</FontSize>
+      </Level>
+      <Level number="3" firstLineIndent="-0.3cm" indent="0.9cm">
+       <Text pattern="–"></Text>
+       <Tab position="0.0cm" tabType="left" underlineStyle="default"></Tab>
+      </Level>
+     </Levels>
+    </Style>
+   </Numbering>
+   <Container>
+    <Style>
+     <ColumnsDefinition>
+      <ColumnDefinition gap="0.1cm">
+       <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+      </ColumnDefinition>
+      <ColumnDefinition gap="0.0cm">
+       <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+      </ColumnDefinition>
+     </ColumnsDefinition>
+    </Style>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Úvodní ustanovení</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Tyto Podmínky doplňkové služby Investor (dále jen „Podmínky“) podrobněji upravují smluvní vztahy vznikající na základě zák. č. 458/2000 Sb., energetický zákon, ve znění pozdějších předpisů, při dodávce plynu a/nebo elektřiny (dále též „Komodita“) mezi innogy a zákazníkem, který s innogy sjednal doplňkovou službu Investor (dále jen „Zákazník“).</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Podmínky jsou nedílnou součástí Smlouvy o sdružených službách dodávky Komodity, uzavřené mezi innogy a Zákazníkem (dále jen „Smlouva“), a to po dobu poskytování doplňkové služby Investor. Ustanovení Podmínek mají přednost před ustanoveními Obchodních podmínek sdružených služeb dodávky Komodity, platných pro Smlouvu Zákazníka (dále jen „OP“), pokud by byly s nimi v rozporu.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Doplňková služba Investor není finanční službou a lze ji sjednat pouze v souběhu s aktivní smlouvou o sdružených službách dodávky Komodity, nikoli samostatně.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Účel a předmět doplňkové služby Investor</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Účelem doplňkové služby Investor je poskytnutí individuální slevy na odběr Komodity.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Podmínkou pro poskytnutí slevy je řádné a včasné uhrazení “Předplatného“. Předplatným se rozumí zálohová částka, stanovená innogy, odpovídající předpokládané celkové ceně za dodávku Komodity za řádné (zpravidla roční) zúčtovací období (včetně ceny za distribuci i ceny ostatních regulovaných služeb, daní a poplatků), ponížená o hodnotu slevy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Pokud si Zákazník sjedná službu Investor s datem účinnosti v průběhu zúčtovacího období, je výše Předplatného ponížena o již uhrazené zálohy na dané zúčtovací období a sleva je poskytnuta poměrně k počtu dní, na které bylo uhrazeno Předplatné. Pro účely stanovení podílu spotřeby na jednotlivé dny se uvažuje s rovnoměrným průběhem spotřeby.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Pokud Zákazník v průběhu poskytování služby Investor sjedná změnu produktu, je pro účely stanovení podílu spotřeby pro jednotlivé produkty uvažováno s průběhem spotřeby dle typových diagramů dodávky.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Výše poskytované slevy v rámci sjednané doplňkové služby Investor je stanovena Ceníkem služeb příslušné produktové řady, účinným k datu stanovení výše Předplatného na budoucí období. Výše slevy je Zákazníkovi oznámena spolu se stanovením výše Předplatného a je platná vždy pro celé řádné zúčtovací období.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Podmínky služby innogy Investor</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Předplatné lze uhradit výhradně ve formě složení peněžité částky na účet innogy, určený k platbám dle Smlouvy a oznámený Zákazníkovi, v zákonné měně ČR, ve výši a k datu splatnosti, uvedeném na oznámení o stanovení výše Předplatného.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Uhrazení Předplatného nenahrazuje povinnost Zákazníka hradit platby v souladu se Smlouvou (vyjma záloh na období, na které bylo uhrazeno Předplatné).</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V případě, že se výše Předplatného, stanovená na základě údajů poskytnutých Zákazníkem, v průběhu zúčtovacího období ukáže jako podhodnocená o více než 20 %, je innogy oprávněna požadovat doplacení Předplatného na výši odpovídající reálnému průběhu spotřeby, a to postupem dle čl. 2.2. a ve lhůtě ne kratší než 10 dní.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Služba se sjednává na dobu neurčitou a lze ji kdykoliv vypovědět s tím, že poskytování doplňkové služby Investor bude ukončeno k datu nejbližšího řádného vyúčtování, následujícího po doručení výpovědi innogy.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Zákazník může ve spojení s výpovědí Služby též požádat innogy o uvolnění Předplatného již v průběhu zúčtovacího období, ale v takovém případě jeho nárok na slevu z ceny za odběr Komodity v daném zúčtovacím období zaniká, a to zpětně, k datu nejbližšího předcházejícího řádného vyúčtování. V souvislosti s vrácením Předplatného v průběhu zúčtovacího období je innogy oprávněna započíst oproti Předplatnému standardní výši záloh, stanovenou v souladu s OP. Zbylou částku Předplatného vrátí innogy Zákazníkovi bez zbytečného odkladu.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V případě, že Zákazník v rozporu se Smlouvou (resp. OP) jednostranně ukončí Smlouvu se sjednanou doplňkovou službou nebo dojde k jejímu ukončení ze strany innogy v důsledku Zákazníkem realizované změny dodavatele, která bude v rozporu se Smlouvou (resp. OP), bude mít takové jednání analogické následky jako podle čl. 3.5. těchto Podmínek vč. postupu innogy v takové situaci.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V případě neuhrazení Předplatného do data splatnosti, může innogy jednostranně ukončit poskytování doplňkové služby Investor. V takovém případě Zákazník obdrží informaci o ukončení poskytování doplňkové služby a rozpis záloh na budoucí období.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Čerpání doplňkových služeb Zákazníkem není podmínkou pro naplnění předmětu Smlouvy o sdružených službách dodávky Komodity, proto se při změně výše poskytované slevy právo Zákazníka na odstoupení od Smlouvy neuplatní. Právo Zákazníka vypovědět poskytování doplňkové služby dle čl. 3.4. není tímto ustanovením nijak dotčeno.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="1"></NumberingRef>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text> Nakládání s Předplatným</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Uhrazené Předplatné je zaúčtováno na Smlouvu Zákazníka, ke které byla doplňková služba sjednána.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>Po skončení zúčtovacího období, na které bylo Předplatné uhrazeno, je zaplacené Předplatné zúčtováno oproti celkové ceně za dodávku Komodity v daném zúčtovacím období, a to v rámci vyúčtování (faktury). Součástí faktury je rovněž vyčíslení poskytnuté slevy a stanovení nové výše Předplatného pro následující zúčtovací období. Předpis Předplatného k úhradě Zákazníkem na další období je ponížen o případný přeplatek na Předplatném v aktuálním období. V případě, že se jedná o mimořádné vyúčtování k ukončení Smlouvy, není již další Předplatné stanoveno.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V případě, že v průběhu řádného zúčtovacího období bude Zákazníkovi poskytnuto mimořádné vyúčtování, bude případný zůstatek Předplatného nevyužitý na úhradu mimořádného vyúčtování i nadále zaúčtován na Smlouvu Zákazníka a vyúčtován až po skončení řádného zúčtovacího období.</Text>
+     </Span>
+    </Par>
+    <Par>
+     <NumberingRef numberingId="1" level="2"></NumberingRef>
+     <Span>
+      <Text>V průběhu zúčtovacího období není innogy oprávněna jednostranně započíst oproti Předplatnému případné pohledávky za Zákazníkem, ledaže vznikly v souvislosti se Smlouvou, k níž byla doplňková služba sjednána. Tyto Podmínky jsou platné a účinné od 1. 12. 2014 pro Smlouvy/dodatky ke Smlouvě, u nichž byla na základě požadavku Zákazníka sjednána doplňková služba Investor.</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVasAProstrednik.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

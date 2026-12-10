@@ -1,0 +1,81 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="nb_obr_55x37">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA["https://www.cdn-ml.net/f/WXoB/pikto-nb-small_55x37.png"]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="piggy_obr_55x45">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA["https://www.cdn-ml.net/f/WXoB/pikto-piggy-small_55x45.png"]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+  <ParamDef name="hearth_obr_45x45">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA["https://www.cdn-ml.net/f/WXoB/pikto-hearth-small_45x45.png"]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container id="PS">
+  <Table>
+   <Columns></Columns>
+   <Style parentName="TableInfoBlock"></Style>
+   <Row id="">
+    <Cell>
+     <Style>
+      <Padding top="0.2cm" right="0.3cm" bottom="0.0cm" left="0.3cm"></Padding>
+     </Style>
+     <Container>
+      <Image id="imgPortal" uri="mtx:grafika/piktogramy/pikto-nb.png"></Image>
+     </Container>
+    </Cell>
+   </Row>
+   <Row id="textOdkazy">
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.3cm" bottom="0.2cm" left="0.3cm"></Padding>
+     </Style>
+     <Container>
+      <Par id="portalTextFialova">
+       <Style parentName="ParTitlePicto"></Style>
+       <Span>
+        <Style>
+         <TextColor>cmyk(40000,100000,0,45000)</TextColor>
+        </Style>
+        <Text>Portál a aplikace innosvět</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Style>
+         <Hyphenation>false</Hyphenation>
+        </Style>
+        <Text>innosvět je váš online pomocník ve světě energií a funguje podobně jako internetové bankovnictví. S innosvětem budete mít vše kolem energií vždy pod kontrolou. Najdete zde aktuální přehled o zálohách i fakturách, veškeré dokumenty i odhad budoucího přeplatku či nedoplatku. Více na </Text>
+       </Span>
+       <Span>
+        <Hyperlink><![CDATA["https://www.innogy.cz/innosvet/"]]></Hyperlink>
+        <Style parentName="SpanHighlightOrange"></Style>
+        <Text>innosvet.cz</Text>
+       </Span>
+       <Span>
+        <Text>.</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

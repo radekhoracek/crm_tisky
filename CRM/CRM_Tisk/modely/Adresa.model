@@ -1,0 +1,98 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <DataNodeDef name="adresa" ref="\\CRM_Tisk\data\adresa.datamodel">
+   <Description></Description>
+   <Script><![CDATA[$current.add($current.lines, $form.parameters.CORNAME);
+$current.add($current.lines, $form.parameters.CORADDRESS1);
+$current.add($current.lines, $form.parameters.CORADDRESS2);]]></Script>
+  </DataNodeDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Barcode</RegionRef>
+  </Style>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Dorucenka</RegionRef>
+  </Style>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$form.header.returned_post.valueOf()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Style>
+     <Align>right</Align>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text>*</Text>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>DataMatrix</RegionRef>
+  </Style>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$form.parameters.barcode.notEmpty() && $form.header.returned_post.valueOf()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Image type="de.kwsoft.mtext.tonic.barcode">
+    <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<Size>3</Size>
+<TilesizeX>1</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>ECC200</Code>
+</Barcode>]]></InlineImageData>
+    <InlineImageParams>
+     <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+    </InlineImageParams>
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </ContainerPart>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>DocIdBarcode</RegionRef>
+  </Style>
+  <ContainerPart description="Odebráno na základě BUG 11399">
+   <VisibleIf><![CDATA[false]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <Span>
+     <Text></Text>
+     <Data>$form.parameters.DOC_ID_BARCODE</Data>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </StaticContainer>
+ <StaticContainer>
+  <Style parentName="AdresaPrijemce">
+   <ParStyle name="velky">
+    <LineSpacing type="at_least" value="0.0cm"></LineSpacing>
+   </ParStyle>
+   <RegionRef>AdresaPrijemce</RegionRef>
+  </Style>
+  <ContainerPart>
+   <ForEach alias="line"><![CDATA[$adresa.lines]]></ForEach>
+   <DataDefinition></DataDefinition>
+   <Par>
+    <DynamicStyles>
+     <DynamicStyleRef name="velky"><![CDATA[$adresa.dlouha.valueOf()]]></DynamicStyleRef>
+    </DynamicStyles>
+    <Span>
+     <Data>$line</Data>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </StaticContainer>
+</SectionPart>

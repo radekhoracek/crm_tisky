@@ -1,0 +1,28 @@
+<TestCases xmlns="urn:kwsoft:mtext:tonic:dom">
+ <TestCase name="Mail1x" includeInRegressionTool="false" isDefault="false">
+  <Root base="CRM">
+   <RootPartInstance partIndex="0">
+    <Data>
+     <DataNode name="common">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="general_header">
+       <Value><![CDATA[string:]]></Value>
+       <DataNode name="ccm_id" valueChanged="manually">
+        <Value><![CDATA[string:0000000CRMSEND_M000160fe2a0c1cbd473fb4h5]]></Value>
+       </DataNode>
+      </DataNode>
+     </DataNode>
+     <DataNode name="Metadata">
+      <Value><![CDATA[string:]]></Value>
+      <DataNode name="ValidationState" valueChanged="manually">
+       <Value><![CDATA[string:OK]]></Value>
+      </DataNode>
+     </DataNode>
+    </Data>
+   </RootPartInstance>
+  </Root>
+  <DataSourceProperties>
+   <Property value="\\testy\CRM\email\LEX_OZ2_konecFixObdobi_M3.xml" name="DATA.FILE_NAME"></Property>
+  </DataSourceProperties>
+ </TestCase>
+</TestCases>

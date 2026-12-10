@@ -1,0 +1,87 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <SectionPartRef uri="modely\MasterPage.model">
+  <Param name="form">$form</Param>
+ </SectionPartRef>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Nadpis</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+   </Style>
+   <Span>
+    <Style>
+     <Language language="cs" country="CZ" variant=""></Language>
+     <FontSize>10.7pt</FontSize>
+     <FontFamily>Arial</FontFamily>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Data>$form.parameters.HEADER1</Data>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <Language language="cs" country="CZ" variant=""></Language>
+     <FontSize>10.0pt</FontSize>
+     <FontFamily>Arial</FontFamily>
+     <FontStyle></FontStyle>
+    </Style>
+    <Data>$form.parameters.HEADER2</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Prijmece</RegionRef>
+  </Style>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Paticka_logo</RegionRef>
+  </Style>
+  <Image uri="mtx:grafika/logo_mvm.svg"></Image>
+ </StaticContainer>
+ <StaticContainer>
+  <Style parentName="StaticContainerAddress">
+   <RegionRef>AdresaPrijemce</RegionRef>
+  </Style>
+  <Par>
+   <Span>
+    <Data>$form.parameters.CORNAME</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Data>$form.parameters.CORADDRESS1</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Data>$form.parameters.CORADDRESS2</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Data>$form.parameters.CORDATECOUR</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Data>$form.parameters.CUSTTELCOUR</Data>
+    <Text></Text>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

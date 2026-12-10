@@ -1,0 +1,774 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="Preference">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section id="Dokument">
+  <Style>
+   <PageLayouts parentRef="layouty\CRM084_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <ParStyle>
+     <SpaceAfter resolution="combine">0.2cm</SpaceAfter>
+    </ParStyle>
+    <RegionRef>Adresa</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORNAME</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS1</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS2</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.DATE</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+     <Margin top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.WHERE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <Container>
+   <Style>
+    <ParStyle>
+     <SpanStyle>
+      <FontSize>8.0pt</FontSize>
+     </SpanStyle>
+     <SpaceAfter resolution="combine">0.28cm</SpaceAfter>
+    </ParStyle>
+   </Style>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CUSTTITLELETCOM</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>velice nás těší, že Vaším dodavatelem energií můžeme být právě my, innogy.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Abychom Vás mohli vždy spolehlivě a včas informovat o všem důležitém, dovolujeme si Vás požádat o kontrolu, aktualizaci, popřípadě doplnění údajů uvedených v tabulce níže.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Vyplněný a podepsaný list vložte do přiložené odpovědní obálky a pošlete zpět k nám i v případě, že námi uvedené údaje souhlasí.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Pro Vaše odběrné místo/místa zemního plynu/elektrické energie, evidujeme následující:</Text>
+    </Span>
+   </Par>
+   <Table>
+    <Headers>
+     <Header>
+      <Row>
+       <Style>
+        <BackgroundColor>rgb(209,209,209)</BackgroundColor>
+       </Style>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Informace evidované u innogy</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Style parentName="HighlightedCellTop"></Style>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>Změnu / chybějící údaj ZAPIŠTE ZDE
+(čitelně a hůlkovým písmem)</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Header>
+    </Headers>
+    <Columns>
+     <Column>
+      <Style>
+       <ColumnWidth>4.0cm</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+     <Column>
+      <Style>
+       <ColumnWidth>auto</ColumnWidth>
+      </Style>
+     </Column>
+    </Columns>
+    <Style>
+     <RowStyle>
+      <CellStyle>
+       <ContainerStyle>
+        <ParStyle>
+         <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+        </ParStyle>
+       </ContainerStyle>
+       <Padding top="0.2cm" right="0.15cm" bottom="0.2cm" left="0.15cm"></Padding>
+      </CellStyle>
+      <CellStyle name="HighlightedCellMid">
+       <Border>
+        <Left width="0.04cm" color="rgb(0,0,0)" style="solid"></Left>
+        <Top width="500.0mpt" color="rgb(0,0,0)" style="solid"></Top>
+        <Right width="0.04cm" color="rgb(0,0,0)" style="solid"></Right>
+        <Bottom width="0.02cm" color="rgb(0,0,0)" style="solid"></Bottom>
+       </Border>
+      </CellStyle>
+      <CellStyle name="HighlightedCellTop">
+       <Border>
+        <Left width="0.04cm" color="rgb(0,0,0)" style="solid"></Left>
+        <Top width="0.04cm" color="rgb(0,0,0)" style="solid"></Top>
+        <Right width="0.04cm" color="rgb(0,0,0)" style="solid"></Right>
+        <Bottom width="500.0mpt" color="rgb(0,0,0)" style="solid"></Bottom>
+       </Border>
+      </CellStyle>
+      <CellStyle name="HighlightedCellBot">
+       <Border>
+        <Left width="0.04cm" color="rgb(0,0,0)" style="solid"></Left>
+        <Top width="500.0mpt" color="rgb(0,0,0)" style="solid"></Top>
+        <Right width="0.04cm" color="rgb(0,0,0)" style="solid"></Right>
+        <Bottom width="0.04cm" color="rgb(0,0,0)" style="solid"></Bottom>
+       </Border>
+      </CellStyle>
+     </RowStyle>
+     <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+    </Style>
+    <Row id="Titul, jméno, příjmení">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Titul, jméno, příjmení/firma</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTNAME.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTNAME</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="Datum narození">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Datum narození</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTBIRTHDATE.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTBIRTHDATE</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="IČ">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>IČ (pouze pokud máte)</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTIC.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTIC</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="Adresa trvalého bydliště">
+     <Cell>
+      <Style>
+       <Padding top="0.05cm" right="0.15cm" bottom="0.05cm" left="0.15cm"></Padding>
+      </Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Adresa trvalého bydliště/sídla společnosti</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTADDRESS.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTADDRESS</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="E-mail">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>E-mail</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTPRIOEMAIL.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTPRIOEMAIL</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="Mobilní telefon">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Mobilní telefon</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTMOBTEL.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTMOBTEL</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellMid"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+    <Row id="Pevná linka">
+     <Cell>
+      <Container>
+       <Par>
+        <Span>
+         <Text>Pevná linka</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Container>
+       <Par>
+        <ParPart>
+         <VisibleIf><![CDATA[$form.parameters.CUSTPEVTEL.notEmpty()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Data>$form.parameters.CUSTPEVTEL</Data>
+         </Span>
+        </ParPart>
+        <ParPart>
+         <VisibleIf><![CDATA[else]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Span>
+          <Text>-</Text>
+         </Span>
+        </ParPart>
+       </Par>
+      </Container>
+     </Cell>
+     <Cell>
+      <Style parentName="HighlightedCellBot"></Style>
+      <Container>
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Cell>
+    </Row>
+   </Table>
+   <Par>
+    <Style>
+     <Tabs>
+      <Tab position="6.0cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="7.0cm" tabType="left" underlineStyle="default"></Tab>
+     </Tabs>
+    </Style>
+    <Span>
+     <Text>Preferuji komunikaci e-mailem	ANO	</Text>
+     <InlineField dataNode="$Preference">
+      <Style>
+       <FieldBorderColor>rgb(0,0,0)</FieldBorderColor>
+       <Width>0.3cm</Width>
+      </Style>
+     </InlineField>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Zaškrtnutím kolonky ANO vyjadřujete souhlas se sjednáním formy komunikace e-mailem za podmínek uvedených v Obchodních podmínkách pro elektronickou komunikaci, které jsou uvedeny na přiloženém listě.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Máte-li ke dni podpisu tohoto formuláře již nastaven elektronický způsob komunikace do zákaznického portálu innosvět (www.innosvet.cz), pak Vám tento způsob zůstává zachován.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Čestně prohlašuji a svým podpisem stvrzuji, že výše uvedené údaje jsou pravdivé.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Tabs>
+      <Tab position="3.4cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="6.4cm" tabType="left" underlineStyle="dots"></Tab>
+      <Tab position="7.5cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="12.7cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="16.0cm" tabType="left" underlineStyle="dots"></Tab>
+     </Tabs>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Místo a datum podpisu:			Jméno a příjmení (hůlkovým písmem):		</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Tabs>
+      <Tab position="7.5cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="8.5cm" tabType="left" underlineStyle="default"></Tab>
+      <Tab position="16.0cm" tabType="left" underlineStyle="dots"></Tab>
+     </Tabs>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>	Podpis:		</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Děkujeme, že jste s námi.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>Vaše innogy</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>7.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <Par>
+     <Span>
+      <Text>Tímto opatřením zároveň plníme naši povinnost vyplývající z NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2016/679 ze dne 27. dubna 2016 o ochraně fyzických osob v souvislosti se zpracováním osobních údajů a o volném pohybu těchto údajů, a to zpracovávat osobní údaje přesné a v případě potřeby aktualizované (čl. 5 GDPR).
+Ubezpečujeme Vás, že s Vašimi osobními údaji nakládáme s řádnou péčí a v souladu s platnými právními předpisy.</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <Container id="Empty page">
+   <Style>
+    <BreakBefore>page</BreakBefore>
+   </Style>
+   <Par>
+    <Span>
+     <Text></Text>
+    </Span>
+   </Par>
+  </Container>
+ </Section>
+ <Section id="Obchodni podminky">
+  <Style>
+   <PageLayouts>
+    <DefaultPageLayout parentRef="layouty\CRM084_v14_podminky.pageLayout">
+     <PageSize name="A4"></PageSize>
+     <Landscape>false</Landscape>
+     <RendererMetadata></RendererMetadata>
+    </DefaultPageLayout>
+   </PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>14.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>OBCHODNÍ PODMÍNKY</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>pro elektronickou komunikaci</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>6.7pt</FontSize>
+     </Style>
+     <Text>vydané držitelem licence pro obchod s plynem a elektřinou:
+innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10 – Strašnice, IČ: 49903209, DIČ: CZ49903209,
+zápis v obchodním rejstříku: MěS v Praze, sp. zn.: C 220583 (dále jen „obchodník“)</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <ParStyle>
+     <SpanStyle>
+      <FontSize>6.7pt</FontSize>
+     </SpanStyle>
+    </ParStyle>
+    <ColumnsDefinition>
+     <ColumnDefinition>
+      <Rule width="0.2cm" color="rgb(0,0,0)" style="none"></Rule>
+     </ColumnDefinition>
+     <ColumnDefinition>
+      <Rule width="426.0mpt" color="rgb(0,0,0)" style="none"></Rule>
+     </ColumnDefinition>
+    </ColumnsDefinition>
+   </Style>
+   <Par>
+    <Style>
+     <BreakAfter>column</BreakAfter>
+    </Style>
+    <Span>
+     <Text>Čl. 1 Rozsah
+1.1
+Tyto obchodní podmínky pro elektronickou komunikaci (dále jen „OP“) podrobněji upravují vztahy mezi obchodníkem a zákazníkem kategorie domácnost/obyvatelstvo a kategorie malooodběr/podnikatel v případě sjednání elektronického způsobu komunikace. „Komunikací“ se pro účely těchto OP rozumí jednosměrná komunikace obchodníka směrem k zákazníkovi.
+1.2
+Tyto OP se vztahují na zákazníky, kteří si sjednali nebo aktivovali elektronický způsob komunikace (dále jen „ELKO“) jako doplňkovou službu k jejich smlouvě o sdružených službách dodávky plynu/elektřiny. Pro zákazníky, kteří zvolili jiný způsob doručování (například poštou), upravují způsob komunikace i nadále obchodní podmínky sdružených služeb dodávky plynu/elektřiny. Tím není dotčeno právo obchodníka využít nevýhradně též elektronickou formu komunikace na základě souhlasu zákazníka vyjádřeného v rámci smlouvy/obchodních podmínek.
+1.3
+Rozsah dokumentů, které je možno doručit elektronicky, určuje obchodník
+a závisí zejména na povaze dokumentu, jeho obsahu a prostředí/aplikace/
+e-mailu, do kterého má být doručováno. Tento rozsah může být v čase odlišný jak z důvodu vzniku/zániku druhů dokumentů obchodníkem používaných v obchodním styku, tak i z důvodu technických podmínek v době vzniku konkrétního dokumentu. Obchodník zákazníka vhodným způsobem informuje
+o kategoriích elektronicky zasílaných dokumentů, pokud již nejsou uvedeny v těchto OP. Obchodník si vyhrazuje v odůvodněných případech (například v případě nemožnosti doručit do e-mailové schránky, aplikace, nereagování zákazníka na zaslané dokumenty apod.) právo zaslání dokumentů i jinými distribučními kanály, než jsou se zákazníkem sjednány.
+1.4
+Sjednáním, nebo aktivováním ELKO zákazník vyjadřuje souhlas s těmito obchodními podmínkami.
+1.5
+V případě odlišné úpravy v těchto OP a platných obchodních podmínkách sdružených služeb dodávky elektřiny/plynu nebo obchodních podmínkách upravujících plnění poskytované podle jiné smlouvy, kterou uzavřel obchodník se zákazníkem, má přednost úprava v OP.
+1.6
+ELKO podle úpravy uvedené v těchto OP může probíhat pouze v souvislosti s plněním dle platné smlouvy o sdružených službách dodávky elektřiny/plynu nebo jiné platné smlouvy nebo v souvislosti s takovou dříve platnou smlouvou. Pro ELKO dle čl. 2 těchto OP je nezbytné, aby zákazník trvale plnil podmínky umožňující využívání portálu/aplikace innosvět, včetně akceptace obchodních podmínek, které využívání portálu/aplikace innosvět upravují. Pro ELKO dle 
+čl. 3 těchto OP je nezbytné, aby zákazník splnil podmínky dle čl. 3.1 těchto OP. Pro ELKO dle čl. 4 těchto OP je nezbytné, aby měl zákazník platnou 
+e-mailovou adresu, na kterou je doručování elektronické komunikace aktuálně sjednáno. Pro případ, že některá ze stran s odstupem zjistí chybu v doméně (část e-mailové adresy za znakem „@“) způsobenou překlepem nebo odlišností v psané formě, iniciuje/provede opravu.
+1.7
+ELKO bude obchodníkem zrušena a převedena do listinné podoby:
+a) v případě smrti zákazníka,
+b) pokud v průběhu plnění dle platné smlouvy nebo v souvislosti s takovou dříve platnou smlouvou dojde na straně zákazníka ke změně vylučující
+ELKO a pokud se o této změně obchodník dozví.
+1.8
+Ochrana osobních údajů při poskytování této služby se řídí dle příslušných obchodních podmínek smlouvy o sdružených službách dodávky elektřiny/plynu nebo obchodních podmínek upravujících plnění poskytované podle jiné smlouvy, kterou uzavřel obchodník se zákazníkem a ke které se doručované dokumenty vážou. 
+Čl. 2 ELKO do portálu/aplikace innosvět
+2.1
+Zákazník je oprávněn požádat obchodníka o aktivaci ELKO do portálu/aplikace innosvět nebo změnu formy doručování v portálu/aplikaci innosvět přímo aktivovat. 
+2.2
+Aktivace či deaktivace ELKO se týká vždy všech odběrných míst zákazníka. 
+2.3
+Pokud zákazník změní formu doručování dle čl. 2.1, dochází ke změně způsobu doručování vybraných dokumentů dle čl. 1.3 těchto OP, zejména pak smluv, dodatků a vyúčtování (včetně nového rozpisu záloh), prostřednictvím tohoto portálu. 
+2.4
+Účinnost změny nastává nejpozději druhý pracovní den po nastavení této změny a je oznámena prostřednictvím e-mailu, SMS, push zprávy nebo jiným vhodným způsobem.
+</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Text>2.5
+Zákazník je oprávněn požádat obchodníka o deaktivaci ELKO prostřednictvím portálu/aplikace innosvět. Deaktivací ELKO prostřednictvím portálu/aplikace innosvět dochází ke změně způsobu doručování na doručování v listinné podobě, pokud současně nedošlo ke sjednání nebo aktivaci jiného způsobu elektronického doručování.
+2.6
+Pokud zákazník deaktivuje ELKO, má se za to, že změna způsobu doručování byla učiněna s účinností nejpozději od druhého pracovního dne po zadání požadavku. 
+Čl. 3 ELKO do e-mailu
+3.1
+Zákazník je oprávněn požádat obchodníka o aktivaci ELKO do e-mailu zákazníka.
+3.2
+Aktivace či deaktivace se týká všech odběrných míst zákazníka.
+3.3
+Využívání ELKO není na straně obchodníka zpoplatněno.
+3.4
+Aktivaci či deaktivaci ELKO je možno provést prostřednictvím kontaktních míst obchodníka, přičemž pro aktivaci této formy komunikace se za takové místo považuje i portál/aplikace innosvět.
+3.5
+Pokud zákazník změní formu doručování dle čl. 4.1, dochází ke změně způsobu doručování vybraných dokumentů dle čl. 1.3 těchto OP, zejména pak smluv, dodatků a vyúčtování (včetně nového rozpisu záloh), prostřednictvím e-mailu zákazníka. 
+3.6
+Účinnost změny nastává nejpozději druhý den po nastavení této změny a je oznámena prostřednictvím e-mailu, SMS nebo jiným vhodným způsobem.
+3.7
+Zákazník je oprávněn požádat obchodník o deaktivaci ELKO. Deaktivací ELKO dochází ke změně způsobu doručování na doručování v listinné podobě, pokud současně nedošlo ke sjednání nebo aktivaci jiného způsobu ELKO.
+3.8
+Pokud je ELKO na žádost zákazníka deaktivována, má se za to, že změna způsobu doručování byla učiněna nejpozději s účinností od druhého pracovního dne po zadání požadavku.
+Čl. 4 Společná ustanovení
+4.1
+Obchodník nenese odpovědnost za jakoukoliv škodu případně vzniklou zákazníkovi v souvislosti s ELKO, zejména pak v souvislosti s:
+a) poruchou na zařízení zákazníka nebo třetí osoby v důsledku nemožnosti navázání spojení,
+b) špatnou kvalitou datového přenosu prostřednictvím veřejných komunikačních sítí,
+c) zveřejněním dat v průběhu přenosu prostřednictvím veřejných komunikačních sítí,
+d) zneužitím přístupových klíčů a hesel zákazníka ze strany třetích osob.
+4.2
+Obchodník si vyhrazuje právo omezit nebo přerušit ELKO na dobu nezbytně nutnou. V takovém případě je obchodník povinen/oprávněn doručovat dokumenty náhradním způsobem v listinné podobě na sjednanou doručovací adresu zákazníka.
+4.3
+Obchodník je oprávněn měnit nebo nahradit stávající OP, a to zejména z důvodu změny legislativy nebo technických podmínek. Oznámení o změně OP zveřejní nejméně jeden měsíc před okamžikem, kdy mají nové OP nabýt účinnosti, a to formou oznámení v portálu/aplikaci innosvět nebo zprávou prostřednictvím e-mailu nebo SMS zprávou a na webových stránkách obchodníka. Takové oznámení se pokládá za návrh změny OP a bude v něm určeno datum, od něhož má být změna účinná. V případě, že zákazník do doby nabytí účinnosti změny OP neukončí užívání ELKO, má se za to, že zákazník tyto změny akceptoval. Změny v OP nejsou považovány za změny smluvních podmínek sdružených služeb dodávky plynu/elektřiny nebo jiných smluv uzavřených mezi obchodníkem a zákazníkem.
+
+OP jsou platné a účinné od 20. 7. 2023.
+
+</Text>
+    </Span>
+   </Par>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

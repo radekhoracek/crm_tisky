@@ -1,0 +1,57 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM045_v52.pageLayouts"></PageLayouts>
+  </Style>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>9.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Signatures">
+    <Style>
+     <KeepWithPrevious>true</KeepWithPrevious>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\PodpisKonvalinaPechman_v2.model"></ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <Style>
+     <SpaceBefore resolution="combine">0.42cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef></ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="LetterNotes">
+     <SpaceBefore resolution="combine">0.42cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="modely\CRM045Zaklad.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

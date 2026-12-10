@@ -1,0 +1,1080 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="userInput">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="PREMADDRESS_E_PLUS_G">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script><![CDATA[if ($form) {
+	$form.parameters.PREMADDRESS3_E + $form.parameters.PREMADDRESS3_G
+}]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="CUSTPERSNAME2">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section id="ObchodniDokument">
+  <Style>
+   <PageLayouts parentRef="layouty\CRM038_v13.pageLayouts"></PageLayouts>
+  </Style>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Nadpis</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>12000.0mpt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>PLNÁ MOC</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="Klient">
+    <Par>
+     <Style parentName="SectionTitle">
+      <Tabs>
+       <Tab position="18.0cm" tabType="right" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Text>Já, níže podepsaný(-á)	</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>6.0pt</FontSize>
+       <FontStyle></FontStyle>
+      </Style>
+      <Text>(vyplňte v případě zmocnění fyzickou osobou)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>105585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Titul, jméno, příjmení:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPERSNAME"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$CUSTPERSNAME2"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>30500.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>66633.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Ulice:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPERSSTREET"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Číslo pop./orient:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.CUSTPERSSTRNUMBER"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>30500.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>249162.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>24162.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Obec:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPERSCITY"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>PSČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.CUSTPERSPOSTALCODE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>68085.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>68250.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>18750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>81575.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Datum narození:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTBIRTHDATE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>IČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPERSIC"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="PravnickaOsoba">
+    <Par>
+     <Style parentName="SectionTitle">
+      <Tabs>
+       <Tab position="18.0cm" tabType="right" underlineStyle="default"></Tab>
+      </Tabs>
+     </Style>
+     <Span>
+      <Text>Právnická osoba	</Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>6.0pt</FontSize>
+       <FontStyle></FontStyle>
+      </Style>
+      <Text>(vyplňte v případě zmocnění fyzickou osobou)</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>105585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Obchodní firma / název:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField description="" dataNode="$form.parameters.CUSTCOMPNAME"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTCOMPNAME2"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>51500.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>66633.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Sídlo - Ulice:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTCOMPSTREET"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Číslo pop./orient:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.CUSTCOMPSTRNUMBER"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>30500.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>249162.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>24162.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Obec:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTCOMPCITY"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>PSČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+          <InlineField dataNode="$form.parameters.CUSTCOMPPOSTALCODE"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>116835.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>165750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>24000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>81575.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>Zapsána v obchodním rejstříku:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField description="" dataNode="$form.parameters.CUSTCOMPREGISTER"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>IČ:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CUSTPERSIC"></InlineField>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="Obchodnik">
+    <Style>
+     <SpaceBefore resolution="combine">0.21cm</SpaceBefore>
+    </Style>
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>tímto uděluji(-e) plnou moc Obchodníkovi</Text>
+     </Span>
+    </Par>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text>innogy Energie, s.r.o., Limuzská 3135/12, 108 00 Praha 10, IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp. zn.: C 220583</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+    <Table>
+     <Columns>
+      <Column>
+       <Style>
+        <ColumnWidth>132585.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>99750.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>45000.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>108575.0mpt</ColumnWidth>
+       </Style>
+      </Column>
+      <Column>
+       <Style>
+        <ColumnWidth>auto</ColumnWidth>
+       </Style>
+      </Column>
+     </Columns>
+     <Style parentName="FormBigger"></Style>
+     <Row>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Style>
+           <FontStyle>bold</FontStyle>
+          </Style>
+          <Text>pro komoditu:</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_PROCUR_COM_P">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+          <Text> zemní plyn</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Span>
+          <Text></Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Style parentName="InputArea"></Style>
+        <Par>
+         <Span>
+          <InlineField dataNode="$form.parameters.CB_PROCUR_COM_E">
+           <Style parentName="Checkbox"></Style>
+          </InlineField>
+          <Text> elektřina</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+      <Cell>
+       <Container>
+        <Par>
+         <Style>
+          <Align>center</Align>
+         </Style>
+         <Span>
+          <Style>
+           <FontSize>6.0pt</FontSize>
+          </Style>
+          <Text>(prosím zaškrtněte)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <Container id="TextOdrazky">
+    <Style>
+     <ParStyle>
+      <LeftIndent>0.2cm</LeftIndent>
+      <FirstIndent>-0.2cm</FirstIndent>
+     </ParStyle>
+    </Style>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k provedení veškerých právních jednání (včetně písemných) souvisejících se změnou dodavatele, včetně ukončení stávajícího smluvního vztahu uzavřeného s dosavadním dodavatelem komodity/komodit (tzn. ukončení smlouvy o dodávkách nebo smlouvy o sdružených službách dodávky (dále jen „smlouvy“), a to zejména výpovědí, odstoupením či dohodou) pro níže uvedené odběrné místo/uvedená
+odběrná místa a následně též k vyžádání informace o datu ukončení dodávky od dosavadního dodavatele a k převzetí sdělení o tomto datu;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k provedení veškerých právních jednání (včetně písemných) souvisejících se změnou dodavatele, včetně ukončení smluvního vztahu uzavřeného se zprostředkovatelem, na jehož základě je oprávněn zprostředkovat uzavření smlouvy, a to zejména výpovědí, odstoupením či dohodou (pro níže uvedené odběrné místo/uvedená odběrná místa a následně též k vyžádání informace o datu ukončení dodávky od
+dosavadního dodavatele a k převzetí sdělení o tomto datu;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k odvolání plných mocí udělených jiným osobám přede dnem udělení této plné moci související s dodávkou komodity/komodit pro níže uvedené odběrné místo/uvedená odběrná místa;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k výpovědi smlouvy s dosavadním dodavatelem komodity/komodit v případě, že dosavadní dodavatel zvýšil/zvýší cenu nebo změnil/změní jiné smluvní podmínky (dále jen „změny“), do 10 dnů před účinností změny, pokud byly změny dosavadním dodavatelem oznámeny nejpozději 30. den přede dnem jejich účinnosti;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k odstoupení od smlouvy uzavřené mimo prostory obvyklé k podnikání držitele licence nebo distančním způsobem v zákonné lhůtě;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k podání výpovědi smlouvy uzavřené mimo prostory obvyklé k podnikání držitele licence nebo distančním způsobem podle §11b energetického zákona; nebo k podání výpovědi podle §11o energetického zákona</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k odstoupení od smlouvy s dosavadním dodavatelem komodity/komodit/zprostředkovatelem v případě, vstoupí-li dosavadní dodavatel/zprostředkovatel do insolvenčního řízení a/nebo je-li v úpadku, k nejbližšímu možnému termínu;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k vyžádání si obchodních a technických údajů od stávajícího dodavatele/provozovatele distribuční soustavy pro níže uvedené odběrné místo/uvedená odběrná místa;</Text>
+     </Span>
+     <Span>
+      <Text> </Text>
+      <InlineField dataNode="$userInput"></InlineField>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k jednání se stávajícím dodavatelem komodity/komodit pro níže uvedené odběrné místo/uvedená odběrná místa souvisejícím s pokračováním dodávky komodity/komodit do níže uvedeného odběrného místa/uvedených odběrných míst;</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>- k podání výpovědi Smlouvy o připojení, k podání žádosti o uzavření Smlouvy o připojení a k jednání o obsahu Smlouvy o připojení níže uvedeného odběrného místa/uvedených odběrných míst s příslušným provozovatelem distribuční soustavy, vč. jejího uzavření.
+</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="TextZpetvzeti">
+    <Par>
+     <Style>
+      <SpaceAfter resolution="combine">0.42cm</SpaceAfter>
+     </Style>
+     <Span>
+      <Style parentName="FormText"></Style>
+      <Text>Zpětvzetí výpovědi: Zákazník zároveň bere v plném rozsahu zpět výpovědi, příp. odstoupení od Smlouvy, pokud byly jím nebo jeho zmocněncem dříve podepsány či podány, s čímž innogy souhlasí. Zákazník potvrzuje innogy pokračování smluvního vztahu na základě poslední platné Smlouvy. Zákazník tímto odvolává dříve podepsané plné moci (mimo innogy) k úkonům spojeným se změnou dodavatele
+energií či zjištění informací o Smlouvě.</Text>
+     </Span>
+    </Par>
+   </Container>
+   <Container id="IdentifikaceOdbernehoMista">
+    <Par>
+     <Style parentName="SectionTitle"></Style>
+     <Span>
+      <Text>Identifikace odběrného místa / místa spotřeby </Text>
+     </Span>
+     <Span>
+      <Style>
+       <FontSize>9.0pt</FontSize>
+      </Style>
+      <Text>(například dle faktury)</Text>
+     </Span>
+    </Par>
+    <Container>
+     <Style>
+      <TableStyle parentName="Form">
+       <RowStyle>
+        <CellStyle>
+         <ContainerStyle>
+          <ParStyle>
+           <SpanStyle>
+            <InlineFieldStyle>
+             <Height>0.5cm</Height>
+            </InlineFieldStyle>
+           </SpanStyle>
+          </ParStyle>
+          <Height>0.5cm</Height>
+          <VerticalAlignment>center</VerticalAlignment>
+         </ContainerStyle>
+        </CellStyle>
+       </RowStyle>
+      </TableStyle>
+     </Style>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>63000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>230000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>90000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>EAN (elektřina):</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.PREMEAN">
+            <Style parentName="CombField">
+             <MaxLength>18</MaxLength>
+             <Comb>comb</Comb>
+            </Style>
+           </InlineField>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Číslo odběrného místa:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.PREMNUMBER_E"></InlineField>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>83000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>210000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>90000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>EIC kód (zemní plyn):</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.PREMEIC">
+            <Style parentName="CombField">
+             <MaxLength>16</MaxLength>
+             <Comb>comb</Comb>
+            </Style>
+           </InlineField>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Číslo odběrného místa:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <InlineField dataNode="$form.parameters.PREMNUMBER_G"></InlineField>
+           <Text></Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>122000.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Row>
+       <Cell>
+        <Container>
+         <Par>
+          <Span>
+           <Text>Obec, ulice, č. pop./orient., PSČ:</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+       <Cell>
+        <Container>
+         <Style parentName="InputArea"></Style>
+         <Par>
+          <Span>
+           <InlineField dataNode="$PREMADDRESS_E_PLUS_G"></InlineField>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </Container>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\FormularPodpisyZastoupen.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevo</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+     </Style>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravo</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

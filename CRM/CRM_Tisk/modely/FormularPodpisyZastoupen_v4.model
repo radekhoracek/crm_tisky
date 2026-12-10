@@ -1,0 +1,430 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="chkSO" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[result =
+     $form.parameters.CB_PROXY1 == 1 ||
+     $form.parameters.CB_PROXY1 == true ||
+     $form.parameters.CB_PROXY5_TERM == 1 ||
+     $form.parameters.CB_PROXY5_TERM == true;]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="chkPM" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[result =
+     $form.parameters.CB_PROXY3 == 1 ||
+     $form.parameters.CB_PROXY3 == true ||
+     $form.parameters.CB_PROXY2_TERM == 1 ||
+     $form.parameters.CB_PROXY2_TERM == true;]]></Script>
+   <Validation validation-type="any_value" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="chkZZ" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[result =
+     $form.parameters.CB_PROXY2 == 1 ||
+     $form.parameters.CB_PROXY2 == true ||
+     $form.parameters.CB_PROXY4_TERM == 1 ||
+     $form.parameters.CB_PROXY4_TERM == true;]]></Script>
+   <Validation validation-type="any_value" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="chkVisibility" data-type="boolean">
+   <Description></Description>
+   <Input true-value="true" false-value="false"></Input>
+   <Output true-value="X" false-value=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[result = $form.parameters.TEMPL_CODE == 'A10' ||
+             $form.parameters.TEMPL_CODE == 'A12';]]></Script>
+   <Validation validation-type="any_value" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Container id="Podpisy">
+  <Style>
+   <SpaceBefore resolution="combine">0.4cm</SpaceBefore>
+  </Style>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>7.57cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column></Column>
+   </Columns>
+   <Style>
+    <RowStyle>
+     <CellStyle>
+      <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+      <Border></Border>
+     </CellStyle>
+    </RowStyle>
+    <KeepTogether>true</KeepTogether>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Style>
+       <Height>3.37cm</Height>
+      </Style>
+      <Image uri="mtx:grafika/ee_dodatek_navrh_m1_rgb_v2.jpg">
+       <Style>
+        <WrapText>through</WrapText>
+        <Stretch>scale_to_fill</Stretch>
+       </Style>
+      </Image>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>127159.0mpt</ColumnWidth>
+         </Style>
+        </Column>
+        <Column>
+         <Style>
+          <ColumnWidth>auto</ColumnWidth>
+         </Style>
+        </Column>
+       </Columns>
+       <Style>
+        <RowStyle>
+         <CellStyle>
+          <ContainerStyle>
+           <ParStyle>
+            <SpanStyle>
+             <FontSize>8.0pt</FontSize>
+            </SpanStyle>
+           </ParStyle>
+          </ContainerStyle>
+          <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.05cm"></Padding>
+          <Border></Border>
+         </CellStyle>
+        </RowStyle>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1.0cm"></Margin>
+        <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+        <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+       </Style>
+       <Row>
+        <Cell>
+         <Style>
+          <Padding top="0.2cm" right="0.0cm" bottom="0.0cm" left="0.05cm"></Padding>
+         </Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Datum podpisu Zákazníka:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par></Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style>
+          <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+          <VerticalAlignment>center</VerticalAlignment>
+         </Style>
+         <Container>
+          <Style>
+           <Height>auto</Height>
+          </Style>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.DATE_CUST">
+             <Style>
+              <Height>0.4cm</Height>
+             </Style>
+            </InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Image uri="mtx:grafika/datum_sipka.png">
+           <Style>
+            <HorizontalPosition>last</HorizontalPosition>
+            <Width>1.9cm</Width>
+            <Height>0.4cm</Height>
+            <Stretch>keep_aspect_ratio</Stretch>
+           </Style>
+          </Image>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <ColSpan><![CDATA[2]]></ColSpan>
+         <Container>
+          <Style>
+           <Height>0.9cm</Height>
+          </Style>
+          <Par>
+           <Span>
+            <Text></Text>
+            <InlineSignature>
+             <Style>
+              <Border>
+               <Left width="0.48cm" color="rgb(0,0,0)" style="none"></Left>
+              </Border>
+              <FieldBorderColor>rgb(255,255,255)</FieldBorderColor>
+              <Height>0.9cm</Height>
+             </Style>
+            </InlineSignature>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Style>
+         <Padding top="0.15cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+        </Style>
+        <Cell>
+         <ColSpan><![CDATA[2]]></ColSpan>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+           <Span>
+            <Text>Podpis/e-podpis/elektronická akceptace</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style>
+       <Height>3.36cm</Height>
+      </Style>
+      <Image uri="mtx:grafika/ee_dodatek_navrh_m1_rgb_v2_1x1px.jpg">
+       <Style>
+        <WrapText>through</WrapText>
+        <FillContainerWidth>true</FillContainerWidth>
+        <FillContainerHeight>true</FillContainerHeight>
+        <Stretch>scale_to_fill</Stretch>
+       </Style>
+      </Image>
+      <Table>
+       <Columns>
+        <Column>
+         <Style>
+          <ColumnWidth>1.6cm</ColumnWidth>
+         </Style>
+        </Column>
+        <Column></Column>
+       </Columns>
+       <Style>
+        <RowStyle>
+         <CellStyle>
+          <ContainerStyle>
+           <ParStyle>
+            <SpanStyle>
+             <FontSize>8.0pt</FontSize>
+            </SpanStyle>
+           </ParStyle>
+          </ContainerStyle>
+          <Border></Border>
+         </CellStyle>
+        </RowStyle>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.6cm"></Margin>
+        <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+        <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+       </Style>
+       <Row>
+        <Cell>
+         <Style>
+          <Padding top="0.2cm" right="0.0cm" bottom="0.0cm" left="0.05cm"></Padding>
+         </Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Style>
+          <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.05cm"></Padding>
+          <VerticalAlignment>center</VerticalAlignment>
+         </Style>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Zastoupen:</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style>
+          <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.0cm"></Padding>
+         </Style>
+         <Container>
+          <Par>
+           <Span>
+            <InlineField dataNode="$form.parameters.CUSTPROXY">
+             <Style>
+              <Height>0.4cm</Height>
+             </Style>
+            </InlineField>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <RowPart>
+         <VisibleIf><![CDATA[$chkVisibility.valueOf()]]></VisibleIf>
+         <DataDefinition></DataDefinition>
+         <Cell>
+          <Style>
+           <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.0cm"></Padding>
+          </Style>
+          <Container>
+           <Style parentName="InputArea">
+            <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.1cm"></Padding>
+           </Style>
+           <Par>
+            <Span>
+             <InlineField dataNode="$chkSO">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+             <Text> statut. orgán</Text>
+            </Span>
+            <Span>
+             <Style>
+              <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1.1cm"></Margin>
+             </Style>
+             <InlineField dataNode="$form.parameters.CB_PROXY3">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+             <Text> plná moc</Text>
+            </Span>
+            <Span>
+             <Style>
+              <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1.1cm"></Margin>
+             </Style>
+             <InlineField dataNode="$form.parameters.CB_PROXY2">
+              <Style parentName="Checkbox"></Style>
+             </InlineField>
+             <Text> ze zákona</Text>
+            </Span>
+           </Par>
+          </Container>
+         </Cell>
+        </RowPart>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Style>
+          <Padding top="0.05cm" right="0.1cm" bottom="0.05cm" left="0.0cm"></Padding>
+         </Style>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Table>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

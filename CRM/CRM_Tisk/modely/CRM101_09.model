@@ -1,0 +1,799 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM101_v07.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>AddressBarcode</RegionRef>
+   </Style>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <ParStyle>
+     <LineSpacing type="at_least" value="0.5cm"></LineSpacing>
+    </ParStyle>
+    <RegionRef>AdresaPrijemce</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORCOMPANYCOUR</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORNAME</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS1COUR</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORADDRESS2COUR</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CORDATECOUR</Data>
+    </Span>
+   </Par>
+   <Par>
+    <Span>
+     <Data>$form.parameters.CUSTTELCOUR</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+     <Margin top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.WHERE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.DATE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container id="Obsah">
+   <Style>
+    <ParStyle>
+     <SpanStyle>
+      <FontSize>8.0pt</FontSize>
+     </SpanStyle>
+    </ParStyle>
+    <ContainerStyle name="SpaceAfter">
+     <SpaceAfter resolution="combine">0.25cm</SpaceAfter>
+    </ContainerStyle>
+    <ContainerStyle name="Dovetek">
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>6.0pt</FontSize>
+      </SpanStyle>
+      <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+     </ParStyle>
+    </ContainerStyle>
+   </Style>
+   <Container id="Osloveni">
+    <Par>
+     <Span>
+      <Text>Věc: Výhodná nabídka </Text>
+      <Data>$form.parameters.COMMODITY_DESCRIPTION_III</Data>
+      <Text>,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Data>$form.parameters.CUSTTITLELET</Data>
+      <Text>,</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text></Text>
+     </Span>
+    </Par>
+   </Container>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.parameters.PKG_NAME.valueOf() == "PKG_LASTCALL_NWOW" || $form.parameters.PKG_NAME.valueOf() == "PKG_PROAKTIV_RET" || $form.parameters.PKG_NAME.valueOf() == "PKG_KAMPANE"]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Podekovani_1">
+     <Style parentName="SpaceAfter"></Style>
+     <Par>
+      <Span>
+       <Text>děkujeme Vám za projevenou důvěru a Vaše rozhodnutí setrvat u innogy. Na základě naší telefonické dohody Vám v příloze tedy zasíláme:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[	$form.parameters.PKG_NAME.valueOf() == "PKG_UNIVERZAL" || $form.parameters.PKG_NAME.valueOf() == "PKG_ZACHRANNY_BALICEK"]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Podekovani_2">
+     <Style parentName="SpaceAfter"></Style>
+     <Par>
+      <Span>
+       <Text>děkujeme Vám za Váš zájem o změnu produktu. Na základě naší telefonické dohody Vám v příloze tedy zasíláme:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[$form.parameters.PRODUCT_CHANGE.valueOf().toString().toUpperCase() == "Y"]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Zmena_produktu">
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.OKP_MARK_PART3.valueOf() == "A"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dokumenty_aukce">
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>smlouvu (příp. Dodatek) na produkt </Text>
+         <Data>$form.parameters.COMMODITY_DESCRIPTION_IX</Data>
+         <Text> </Text>
+         <Data>$form.parameters.UTILITY_PRODUCT</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>plnou moc</Text>
+        </Span>
+        <Span>
+         <Text> pro výpověď přihlášky do aukce</Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[else]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dokumenty">
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>smlouvu (příp. Dodatek) na produkt </Text>
+         <Data>$form.parameters.UTILITY_PRODUCT</Data>
+        </Span>
+       </Par>
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>plnou moc</Text>
+        </Span>
+        <Span>
+         <Text> pro výpověď smlouvy u nově zvoleného dodavatele </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.BONUS_INCLU.valueOf().toUpperCase() == "Y"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Bonus">
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>- potvrzení o přiznání individuálního bonusu</Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle></FontStyle>
+         </Style>
+         <Text> ve výši </Text>
+         <Data>$form.parameters.BONUS_QUANT</Data>
+         <Text> Kč </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <Container id="Mezera">
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.REWARD_NEXT_TZD_NAME.notEmpty()]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Odmeny_darky">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Text>Poukázky v hodnotě </Text>
+         <Data>$form.parameters.REWARD_NEXT_TZD_TOTAL</Data>
+         <Text> Kč do sítě obchodu </Text>
+         <Data>$form.parameters.REWARD_NEXT_TZD_EMIT</Data>
+         <Text> Vám zašleme na základě vrácení dokumentů.***  </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.OKP_MARK_PART3.valueOf() == "A"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Zadost_aukce">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Prosím, podepište přiloženou Smlouvu příp. Dodatek</Text>
+        </Span>
+        <Span>
+         <Text> (druhý výtisk si uschovejte) </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>a plnou moc</Text>
+        </Span>
+        <Span>
+         <Text>. Dokumenty použijeme pro výpověď příhlášky do aukce a zpětvzetí výpovědi u innogy. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Všechny uvedené dokumenty vložte do</Text>
+        </Span>
+        <Span>
+         <Text> připojené odpovědní </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>obálky a zašlete zpět k nám</Text>
+        </Span>
+        <Span>
+         <Text> (poštovné hradíme samozřejmě za Vás). Vše ostatní bezplatně a bez jakýchkoli starostí zajistíme my. </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[else]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Zadost">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Prosím, podepište přiloženou Smlouvu příp. Dodatek</Text>
+        </Span>
+        <Span>
+         <Text> (druhý výtisk si uschovejte) </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>a plnou moc</Text>
+        </Span>
+        <Span>
+         <Text>. Dokumenty použijeme pro výpověď smlouvy u nově zvoleného dodavatele a zpětvzetí výpovědi u innogy. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Všechny uvedené dokumenty vložte do</Text>
+        </Span>
+        <Span>
+         <Text> připojené odpovědní </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>obálky a zašlete zpět k nám</Text>
+        </Span>
+        <Span>
+         <Text> (poštovné hradíme samozřejmě za Vás). Vše ostatní bezplatně a bez jakýchkoli starostí zajistíme my. </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <Container id="Zaver">
+      <Par>
+       <Span>
+        <Text>Jestliže zásilka obsahuje i Souhlas se zpracováním osobních údajů, rádi bychom Vás požádali o podpis a zaslání jednoho dokumentu. Tím umožníte efektivnější vzájemnou komunikaci, nadstandardní zákaznický servis a nabídku produktu na míru.</Text>
+       </Span>
+       <Span>
+        <Text>**</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text>Pro více informací o nabídce volejte kdykoliv na </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>bezplatnou linku 800 858 585</Text>
+       </Span>
+       <Span>
+        <Text>, rádi Vám vše podrobně vysvětlíme.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text>S úctou</Text>
+       </Span>
+      </Par>
+     </Container>
+     <Container id="Podpis">
+      <Style parentName="SpaceAfter">
+       <KeepWithPrevious>true</KeepWithPrevious>
+      </Style>
+      <ContainerPartRef uri="modely\PodpisKonvalinaPechman.model"></ContainerPartRef>
+     </Container>
+     <Container id="Pozor">
+      <Style>
+       <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+      </Style>
+      <Par>
+       <Span>
+        <Text>POZOR: podepsané dokumenty nám prosím zašlete prostřednictvím přiložené odpovědní obálky do </Text>
+        <Data>$form.parameters.OFFERVALIDTO</Data>
+        <Text>.*</Text>
+       </Span>
+      </Par>
+     </Container>
+     <Container id="Prilohy">
+      <Style parentName="SpaceAfter">
+       <KeepTogether>true</KeepTogether>
+      </Style>
+      <Par>
+       <Span>
+        <Text>Přílohy:</Text>
+       </Span>
+      </Par>
+      <Container id="Attachment1">
+       <Par>
+        <Span>
+         <Text>2 x: Smlouva (příp. Dodatek), Souhlas se zpracováním osobních údajů (je-li přiložen)</Text>
+        </Span>
+       </Par>
+      </Container>
+      <Container id="Attachment2">
+       <Par>
+        <Span>
+         <Text>1 x: Plná moc, Informace pro zákazníka, Ceník, Ceník služeb</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Container>
+     <Container id="Dovetky">
+      <Style parentName="Dovetek"></Style>
+      <Par>
+       <Span>
+        <Text>* Uvedená lhůta má charakter lhůty, během níž je ze strany obchodníka garantováno sjednání nabízeného produktu za uvedených cenových podmínek. Na Smlouvy / Dodatky doručené po uvedené lhůtě se vztahují pravidla uvedená v textu smluvních podmínek Smlouvy / Dodatku.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text>** Udělení souhlasu je dobrovolné a lze jej kdykoli odvolat. Poskytování služeb ve standardním rozsahu není vázáno na udělení souhlasu.</Text>
+       </Span>
+      </Par>
+     </Container>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.REWARD_GIFT.valueOf().toString().toUpperCase() == "Y"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dovetky_poukazky">
+       <Style parentName="Dovetek"></Style>
+       <Par>
+        <Span>
+         <Text>*** Nárok na poukázky vznikne zákazníkovi, u nějž innogy neeviduje jakoukoli pohledávku po lhůtě splatnosti a který si v rámci této nabídky sjedná výše uvedený produkt. Nárok na poskytnutí poukázek zákazníkovi zaniká v případě, že nedojde k zahájení dodávky na základě nabídky výše uvedeného produktu.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+    </Container>
+   </ContainerPart>
+   <ContainerPart>
+    <VisibleIf><![CDATA[else]]></VisibleIf>
+    <DataDefinition></DataDefinition>
+    <Container id="Beze_zmeny_produktu">
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.OKP_MARK_PART3.valueOf() == "A"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dokumenty_aukce">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>plnou moc</Text>
+        </Span>
+        <Span>
+         <Text> pro výpověď přihlášky do aukce</Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[else]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dokumenty">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Text>- </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>plnou moc</Text>
+        </Span>
+        <Span>
+         <Text> pro výpověď smlouvy u nově zvoleného dodavatele </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.REWARD_NEXT_TZD_NAME.notEmpty()]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Odmeny_darky">
+       <Par>
+        <Span>
+         <Text>Poukázky v hodnotě </Text>
+         <Data>$form.parameters.REWARD_NEXT_TZD_TOTAL</Data>
+         <Text> Kč do sítě obchodu </Text>
+         <Data>$form.parameters.REWARD_NEXT_TZD_EMIT</Data>
+         <Text> Vám zašleme na základě vrácení dokumentů.**  </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.OKP_MARK_PART3.valueOf() == "A"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Zadost_aukce">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Prosím, podepište přiloženou plnou moc</Text>
+        </Span>
+        <Span>
+         <Text>, dokument použijeme pro výpověď příhlášky do aukce a zpětvzetí výpovědi u innogy. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Uvedený dokument vložte do</Text>
+        </Span>
+        <Span>
+         <Text> připojené odpovědní </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>obálky a zašlete zpět k nám</Text>
+        </Span>
+        <Span>
+         <Text> (poštovné hradíme samozřejmě za Vás). Vše ostatní bezplatně a bez jakýchkoli starostí zajistíme my. </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <ContainerPart>
+      <VisibleIf><![CDATA[else]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Zadost">
+       <Style parentName="SpaceAfter"></Style>
+       <Par>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Prosím, podepište přiloženou plnou moc</Text>
+        </Span>
+        <Span>
+         <Text>, dokument použijeme pro výpověď smlouvy u nově zvoleného dodavatele a zpětvzetí výpovědi u innogy. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Uvedený dokument vložte do</Text>
+        </Span>
+        <Span>
+         <Text> připojené odpovědní </Text>
+        </Span>
+        <Span>
+         <Style>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>obálky a zašlete zpět k nám</Text>
+        </Span>
+        <Span>
+         <Text> (poštovné hradíme samozřejmě za Vás). Vše ostatní bezplatně a bez jakýchkoli starostí zajistíme my. </Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+     <Container id="Zaver">
+      <Par>
+       <Span>
+        <Text>Jestliže zásilka obsahuje i Souhlas se zpracováním osobních údajů, rádi bychom Vás požádali o podpis a zaslání jednoho dokumentu. Tím umožníte efektivnější vzájemnou komunikaci, nadstandardní zákaznický servis a nabídku produktu na míru.*</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text>Pro více informací o nabídce volejte kdykoliv na </Text>
+       </Span>
+       <Span>
+        <Style>
+         <FontStyle>bold</FontStyle>
+        </Style>
+        <Text>bezplatnou linku 800 858 585</Text>
+       </Span>
+       <Span>
+        <Text>, rádi Vám vše podrobně vysvětlíme.</Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+      <Par>
+       <Span>
+        <Text>S úctou  </Text>
+       </Span>
+      </Par>
+     </Container>
+     <Container id="Podpis">
+      <Style parentName="SpaceAfter">
+       <KeepWithPrevious>true</KeepWithPrevious>
+      </Style>
+      <ContainerPartRef uri="modely\PodpisKonvalinaPechman.model"></ContainerPartRef>
+     </Container>
+     <Container id="Pozor">
+      <Style>
+       <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+       <SpaceAfter resolution="combine">0.3cm</SpaceAfter>
+      </Style>
+      <Par>
+       <Span>
+        <Text>POZOR: podepsané dokumenty nám prosím zašlete prostřednictvím přiložené odpovědní obálky do </Text>
+        <Data>$form.parameters.OFFERVALIDTO</Data>
+        <Text>.</Text>
+       </Span>
+      </Par>
+     </Container>
+     <Container id="Prilohy">
+      <Style parentName="SpaceAfter">
+       <KeepTogether>true</KeepTogether>
+      </Style>
+      <Par>
+       <Span>
+        <Text>Přílohy:</Text>
+       </Span>
+      </Par>
+      <ContainerPart>
+       <VisibleIf><![CDATA[$form.parameters.SUBJECT_TYPE.valueOf().toString().toUpperCase() == "Y"]]></VisibleIf>
+       <DataDefinition></DataDefinition>
+       <Container id="Attachment1">
+        <Par>
+         <Span>
+          <Text>2 x: Souhlas se zpracování osobních údajů (je-li přiložen)</Text>
+         </Span>
+        </Par>
+       </Container>
+      </ContainerPart>
+      <Container id="Attachment2">
+       <Par>
+        <Span>
+         <Text>1 x: Plná moc</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Container>
+     <Container id="Dovetky">
+      <Style parentName="Dovetek"></Style>
+      <Par>
+       <Span>
+        <Text>* Udělení souhlasu je dobrovolné a lze jej kdykoli odvolat. Poskytování služeb ve standardním rozsahu není vázáno na udělení souhlasu.</Text>
+       </Span>
+      </Par>
+     </Container>
+     <ContainerPart>
+      <VisibleIf><![CDATA[$form.parameters.REWARD_GIFT.valueOf().toString().toUpperCase() == "Y"]]></VisibleIf>
+      <DataDefinition></DataDefinition>
+      <Container id="Dovetky_poukazky">
+       <Style parentName="Dovetek"></Style>
+       <Par>
+        <Span>
+         <Text>** Nárok na poukázky vznikne zákazníkovi, u nějž innogy neeviduje jakoukoli pohledávku po lhůtě splatnosti a který si v rámci této nabídky sjedná výše uvedený produkt. Nárok na poskytnutí poukázek zákazníkovi zaniká v případě, že nedojde k zahájení dodávky na základě nabídky výše uvedeného produktu.</Text>
+        </Span>
+       </Par>
+      </Container>
+     </ContainerPart>
+    </Container>
+   </ContainerPart>
+   <Container id="Poznamka">
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>6.0pt</FontSize>
+      </Style>
+      <Text>Pozn.: Tento dopis má informativní povahu a není sám o sobě návrhem na uzavření smlouvy/dodatku.</Text>
+     </Span>
+    </Par>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka">
+     <VerticalPosition>center</VerticalPosition>
+    </Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaLogo</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>KodSablony</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>5.0pt</FontSize>
+     </Style>
+     <Text>innogy formulář</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>FormId</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>5.0pt</FontSize>
+     </Style>
+     <Data>$form.header.form_id</Data>
+     <Text>_</Text>
+     <Data>$form.header.verze_alc</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+  <SectionPartRef uri="modely\ZprostredkovatelStaticCont.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

@@ -1,0 +1,81 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Par>
+  <Style>
+   <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+  </Style>
+  <Span>
+   <Text>děkujeme, že můžeme být Vaším dodavatelem energií právě my. Vaše dřívější rozhodnutí zafixovat si smlouvu Vám zaručilo klid a jistotu pevně sjednané ceny, ať už se na energetickém trhu dělo cokoliv.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>Nyní se blíží termín prodloužení Vaší smlouvy, a tak Vám s předstihem </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>posíláme souhrn všech důležitých informací pro další období. </Text>
+  </Span>
+  <Span>
+   <Text>Stejně tak v příloze najdete nový ceník, který Vám začne platit od </Text>
+   <Data>$form.parameters.CONTRACT_START</Data>
+   <Text>.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Nemusíte nic dělat, Vaše smlouva platí, prodloužení nastane automaticky.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>O kontrolu nastavení Vašich záloh se postaráme. Zálohy prosím hraďte nadále tak jako dosud. Pokud bude třeba zálohu upravit, zašleme Vám včas nový plán záloh.</Text>
+  </Span>
+ </Par>
+ <Note id="NoteF6FAFE03-BB33-45C3-B16B-D258DD80C39A" type="footnote">
+  <Style>
+   <NoteStyle>
+    <NumberingFormat>asterisks</NumberingFormat>
+   </NoteStyle>
+  </Style>
+ </Note>
+ <Par>
+  <Span>
+   <Text>V souvislosti se změnou energetického zákona Vám s odkladem ke dni </Text>
+   <Data>$form.parameters.CONTSTART_MINUS30</Data>
+   <Text> oznamujeme, že Vám upravujeme s účinností od </Text>
+   <Data>$form.parameters.CONTRACT_START</Data>
+   <Text> smluvní podmínky v části určení ceny v prolongaci a to tak, že </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>nově budete znát cenu pro prolongaci smlouvy dříve, konkrétně 2 měsíce*</Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>superscript</FontStyle>
+   </Style>
+   <Text></Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text> před koncem fixace namísto původního jednoho měsíce.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>Vážíme si Vaší věrnosti a ujišťujeme Vás, že pro Vaši spokojenost děláme maximum.</Text>
+  </Span>
+ </Par>
+</ContainerPart>

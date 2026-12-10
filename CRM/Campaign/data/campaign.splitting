@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<splitting>
+   <document-boundary-rule>/Campaign/Customer</document-boundary-rule>
+   <header-rules>
+      <header-rule>/Campaign/MetadataCampaign</header-rule>
+   </header-rules>
+   <Namespaces>
+      <Namespace prefix="ns">http://www.w3.org/1999/xhtml</Namespace>
+   </Namespaces>
+   <Filters/>
+</splitting>

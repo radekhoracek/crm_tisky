@@ -1,0 +1,22 @@
+<OutputSettings xmlns="urn:kwsoft:mtext:tonic:dom" staple="false">
+ <Parameters></Parameters>
+ <DataDefinition></DataDefinition>
+ <RendererMetadata></RendererMetadata>
+ <UserData></UserData>
+ <Target instanceIdExpression="1" medium="EMAIL_ATT_PERSONALIZED" computeAllData="true">
+  <VisibleIf><![CDATA[$Metadata.oms.email.valueOf()]]></VisibleIf>
+  <Replacements></Replacements>
+  <Parameter>
+   <Name type="string"><![CDATA['PROCESS']]></Name>
+   <Expression><![CDATA[$Metadata.oms.parameters.PROCESS]]></Expression>
+  </Parameter>
+  <Parameter>
+   <Name type="string"><![CDATA['SOURCE']]></Name>
+   <Expression><![CDATA[$Metadata.oms.parameters.SOURCE]]></Expression>
+  </Parameter>
+  <Parameter>
+   <Name type="string"><![CDATA['EMAIL_ATTACHMENT_NAME']]></Name>
+   <Expression><![CDATA[$personalizedAttachment.attNameFull]]></Expression>
+  </Parameter>
+ </Target>
+</OutputSettings>

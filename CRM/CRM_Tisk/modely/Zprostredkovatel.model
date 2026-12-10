@@ -1,0 +1,21 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <ContainerPart>
+  <VisibleIf><![CDATA[$form.parameters.MIDD_INVISIBLE.valueOf() == false]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <Container>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Text>Zpracováno zprostředkovatelem </Text>
+     <Data>$form.parameters.MIDDLEMAN</Data>
+     <Text>, jednajícím pro innogy Energie, s.r.o. Více na www.innogy.cz</Text>
+    </Span>
+   </Par>
+  </Container>
+ </ContainerPart>
+</ContainerPart>

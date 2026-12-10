@@ -1,0 +1,42 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\DocIdent.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <RegionOrder>
+  <RegionRef>IdentOkpMark</RegionRef>
+  <RegionRef>NewLc</RegionRef>
+  <RegionRef>TemplDesc</RegionRef>
+  <RegionRef>KodRwe</RegionRef>
+  <RegionRef>Page</RegionRef>
+  <RegionRef>DocIdent</RegionRef>
+ </RegionOrder>
+ <Region name="IdentOkpMark">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="24377.0mpt" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="NewLc">
+  <Left distance="17.02cm" anchorSide="same"></Left>
+  <Top distance="0.51cm" anchorSide="same"></Top>
+  <Right distance="40536.0mpt" anchorSide="same"></Right>
+  <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="TemplDesc">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="822614.0mpt" anchorSide="same"></Top>
+  <Right distance="320657.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10772.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="KodRwe">
+  <Left distance="386701.0mpt" anchorSide="same"></Left>
+  <Top distance="822613.0mpt" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10773.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Page">
+  <Left distance="267363.0mpt" anchorSide="same"></Left>
+  <Top distance="816376.0mpt" anchorSide="same"></Top>
+  <Right distance="208574.0mpt" anchorSide="same"></Right>
+  <Bottom distance="3403.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

@@ -1,0 +1,8 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Image uri="mtx:grafika/loga/mvm-logo.svg">
+  <Style>
+   <FillContainerWidth>true</FillContainerWidth>
+  </Style>
+ </Image>
+</ContainerPart>

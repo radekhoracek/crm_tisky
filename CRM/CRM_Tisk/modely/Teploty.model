@@ -1,0 +1,244 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="months" ref="\\CRM\data\months.datamodel" provided="true">
+   <Description></Description>
+  </ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <DocumentPart>
+  <VisibleIf><![CDATA[$months.MONTH1.day.instanceCount() > 0 && $months.MONTH1.day.instance(0).notEmpty()]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <Section id="TabulkaTeplot">
+   <Style>
+    <PageLayouts>
+     <DefaultPageLayout parentRef="layouty\CRM_temperatures.pageLayout">
+      <PageSize name="A4"></PageSize>
+      <Landscape>false</Landscape>
+      <RendererMetadata></RendererMetadata>
+     </DefaultPageLayout>
+    </PageLayouts>
+   </Style>
+   <SectionPartRef uri="modely\Barcode.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </SectionPartRef>
+   <SectionPartRef uri="modely\Logo.model"></SectionPartRef>
+   <StaticContainer>
+    <Style>
+     <RegionRef>NadpisFormular</RegionRef>
+    </Style>
+    <Par>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text>PŘEHLED MEZNÍCH TEPLOT PRO KRAJ ODBĚRNÉHO MÍSTA ZÁKAZNÍKA</Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Style>
+       <FontStyle>bold</FontStyle>
+      </Style>
+      <Text></Text>
+     </Span>
+    </Par>
+    <Par>
+     <Span>
+      <Text>KRAJ: </Text>
+      <Data>$form.parameters.AREA</Data>
+     </Span>
+    </Par>
+    <Par>
+     <Style>
+      <SpaceBefore resolution="combine">0.21cm</SpaceBefore>
+     </Style>
+     <Span>
+      <Text>Mezní teploty pro produkt </Text>
+      <Data>$form.parameters.PRODGROUP</Data>
+      <Text> pro daný kraj nabývají následujících hodnot:</Text>
+     </Span>
+    </Par>
+   </StaticContainer>
+   <Container>
+    <Style>
+     <BreakBefore>page</BreakBefore>
+    </Style>
+    <Table>
+     <Headers>
+      <Header>
+       <Row>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Prosinec</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Leden</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Únor</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text></Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+        <Cell>
+         <Container>
+          <Par>
+           <Span>
+            <Text>Březen</Text>
+           </Span>
+          </Par>
+         </Container>
+        </Cell>
+       </Row>
+      </Header>
+     </Headers>
+     <Columns>
+      <Column></Column>
+      <Column>
+       <Style parentName="Spacer"></Style>
+      </Column>
+      <Column></Column>
+      <Column>
+       <Style parentName="Spacer"></Style>
+      </Column>
+      <Column></Column>
+      <Column>
+       <Style parentName="Spacer"></Style>
+      </Column>
+      <Column></Column>
+     </Columns>
+     <Style>
+      <RowStyle>
+       <CellStyle>
+        <ContainerStyle>
+         <ParStyle>
+          <SpanStyle>
+           <FontSize>8.0pt</FontSize>
+          </SpanStyle>
+         </ParStyle>
+        </ContainerStyle>
+        <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+        <Border></Border>
+       </CellStyle>
+      </RowStyle>
+      <ColumnStyle name="Spacer">
+       <BackgroundColor>none</BackgroundColor>
+       <ColumnWidth>5.0mm</ColumnWidth>
+      </ColumnStyle>
+      <ColumnStyle>
+       <BackgroundColor>rgb(212,212,212)</BackgroundColor>
+       <ColumnWidth>auto</ColumnWidth>
+      </ColumnStyle>
+      <TableHeaderStyle>
+       <RowStyle>
+        <CellStyle>
+         <ContainerStyle>
+          <ParStyle>
+           <SpanStyle>
+            <FontStyle>bold</FontStyle>
+           </SpanStyle>
+          </ParStyle>
+         </ContainerStyle>
+         <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+        </CellStyle>
+       </RowStyle>
+      </TableHeaderStyle>
+      <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+      <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+     </Style>
+     <Row>
+      <Cell>
+       <Container>
+        <ContainerPartRef uri="modely\TabulkaTeplot.model">
+         <Param name="month">$months.MONTH1</Param>
+        </ContainerPartRef>
+       </Container>
+      </Cell>
+      <Cell></Cell>
+      <Cell>
+       <Container>
+        <ContainerPartRef uri="modely\TabulkaTeplot.model">
+         <Param name="month">$months.MONTH2</Param>
+        </ContainerPartRef>
+       </Container>
+      </Cell>
+      <Cell></Cell>
+      <Cell>
+       <Container>
+        <ContainerPartRef uri="modely\TabulkaTeplot.model">
+         <Param name="month">$months.MONTH3</Param>
+        </ContainerPartRef>
+       </Container>
+      </Cell>
+      <Cell></Cell>
+      <Cell>
+       <Container>
+        <ContainerPartRef uri="modely\TabulkaTeplot.model">
+         <Param name="month">$months.MONTH4</Param>
+        </ContainerPartRef>
+       </Container>
+      </Cell>
+     </Row>
+    </Table>
+   </Container>
+   <StaticContainer>
+    <Style>
+     <RegionRef>PatickaVlevoFormular</RegionRef>
+    </Style>
+    <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+   </StaticContainer>
+   <StaticContainer>
+    <Style>
+     <RegionRef>PatickaVpravoFormular</RegionRef>
+    </Style>
+    <ContainerPartRef uri="modely\PatickaInnogyPoweredByMvn.model"></ContainerPartRef>
+   </StaticContainer>
+   <SectionPartRef uri="modely\IdentifikaceFormulare.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </SectionPartRef>
+  </Section>
+ </DocumentPart>
+</DocumentPart>

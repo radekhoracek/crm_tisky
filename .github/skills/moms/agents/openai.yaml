@@ -1,0 +1,4 @@
+interface:
+  display_name: "M/OMS Configuration"
+  short_description: "Review M/OMS stacks, output wiring, API resources, and AFP keys"
+  default_prompt: "Use $moms to review this Serie M M/OMS workspace configuration for stack, output settings, parameter, channel, Form.io, resource/control-job, and AFP key risks."

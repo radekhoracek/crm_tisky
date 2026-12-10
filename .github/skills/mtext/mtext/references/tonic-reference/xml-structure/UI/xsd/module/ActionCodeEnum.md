@@ -1,0 +1,323 @@
+# ActionCodeEnum
+
+targetNamespace `urn:kwsoft:mtext:tonic:ui`, elementFormDefault `qualified`
+
+<a id="simpleType-ActionCodeEnumType"></a>
+
+## ActionCodeEnumType (simpleType)
+
+- **Restricts** · base `xs:string`
+    - **Allowed value** `ActionCode:NONE` — Special action code to do nothing
+    - **Allowed value** `ActionCode:UNDO`
+    - **Allowed value** `ActionCode:REDO`
+    - **Allowed value** `ActionCode:COPY`
+    - **Allowed value** `ActionCode:CUT`
+    - **Allowed value** `ActionCode:PASTE`
+    - **Allowed value** `ActionCode:GO_TO_DOCUMENT_START`
+    - **Allowed value** `ActionCode:GO_TO_DOCUMENT_END`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_WORD`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_PARAGRAPH`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_CELL`
+    - **Allowed value** `ActionCode:GO_TO_PREV_CELL`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_EDITABLE`
+    - **Allowed value** `ActionCode:GO_TO_FIRST_EDITABLE`
+    - **Allowed value** `ActionCode:GO_TO_PAGE`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_MODEL`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_REGION`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_SECTION`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_DIFFERENCE`
+    - **Allowed value** `ActionCode:GO_TO_NEXT_BOOKMARK`
+    - **Allowed value** `ActionCode:SCROLL_TO_VIEW`
+    - **Allowed value** `ActionCode:SCROLL_TO_POSITION`
+    - **Allowed value** `ActionCode:SCROLL_TO_ELEMENTS`
+    - **Allowed value** `ActionCode:SELECT_ENTIRE_DOCUMENT`
+    - **Allowed value** `ActionCode:SELECT_REST_OF_DOCUMENT`
+    - **Allowed value** `ActionCode:SELECT_BEGIN_OF_DOCUMENT`
+    - **Allowed value** `ActionCode:SELECT_NEXT_CHAR`
+    - **Allowed value** `ActionCode:SELECT_REST_OF_LINE`
+    - **Allowed value** `ActionCode:SELECT_BEGIN_OF_LINE`
+    - **Allowed value** `ActionCode:SELECT_NEXT_LINE`
+    - **Allowed value** `ActionCode:SELECT_NEXT_PARAGRAPH`
+    - **Allowed value** `ActionCode:SELECT_NEXT_WORD`
+    - **Allowed value** `ActionCode:SELECT_NEXT_PAGE`
+    - **Allowed value** `ActionCode:DELETE_NEXT_WORD`
+    - **Allowed value** `ActionCode:ZOOM`
+    - **Allowed value** `ActionCode:ZOOM_IN`
+    - **Allowed value** `ActionCode:ZOOM_OUT`
+    - **Allowed value** `ActionCode:SHOW_FIND_REPLACE_DIALOG`
+    - **Allowed value** `ActionCode:CHANGE_PAR_ALIGN` — Apply an alignment to selected paragraph(s)
+    - **Allowed value** `ActionCode:CHANGE_PAR_LEFT_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_RIGHT_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_FIRST_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_INCREASE_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_DECREASE_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_SPACE_BEFORE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_SPACE_AFTER`
+    - **Allowed value** `ActionCode:CHANGE_PAR_LINE_SPACING`
+    - **Allowed value** `ActionCode:CHANGE_PAR_LINE_SPACING_VALUE`
+    - **Allowed value** `ActionCode:CHANGE_BREAK_BEFORE`
+    - **Allowed value** `ActionCode:CHANGE_BREAK_AFTER`
+    - **Allowed value** `ActionCode:CHANGE_KEEP_TOGETHER`
+    - **Allowed value** `ActionCode:CHANGE_KEEP_WITH_NEXT`
+    - **Allowed value** `ActionCode:CHANGE_KEEP_WITH_PREVIOUS`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TABS`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TAB_POSITION`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TAB_TYPE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TAB_STYLE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TAB_ADD`
+    - **Allowed value** `ActionCode:CHANGE_PAR_TAB_REMOVE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_STYLE` — Assign a style to selected paragraph(s)
+    - **Allowed value** `ActionCode:CHANGE_SPAN_STYLE`
+    - **Allowed value** `ActionCode:CHANGE_TEXT_STYLE`
+    - **Allowed value** `ActionCode:INSERT_HYPERLINK`
+    - **Allowed value** `ActionCode:CHANGE_NUMBERING_STYLE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_NUMBER`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_SYMBOL`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_IMAGE_URI`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_SYMBOL_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_FIRST_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_TEXT_INDENT`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_INCLUDE_PREVIOUS`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_FONT_FAMILY`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_FONT_SIZE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_FONT_STYLE`
+    - **Allowed value** `ActionCode:CHANGE_PAR_NUMBERING_LEVEL_TEXT_COLOR`
+    - **Allowed value** `ActionCode:START_NEW_NUMBERING`
+    - **Allowed value** `ActionCode:CHANGE_NUMBERING_INDENTS`
+    - **Allowed value** `ActionCode:CHANGE_CELL_BACKGROUND_COLOR`
+    - **Allowed value** `ActionCode:CHANGE_BACKGROUND_IMAGE`
+    - **Allowed value** `ActionCode:CHANGE_COLUMNS`
+    - **Allowed value** `ActionCode:CHANGE_COLUMN_COUNT`
+    - **Allowed value** `ActionCode:CHANGE_COLUMN_NUMBER`
+    - **Allowed value** `ActionCode:CHANGE_COLUMN_WIDTH`
+    - **Allowed value** `ActionCode:CHANGE_COLUMN_GAP`
+    - **Allowed value** `ActionCode:CHANGE_FONT_FAMILY`
+    - **Allowed value** `ActionCode:CHANGE_FONT_STYLE`
+    - **Allowed value** `ActionCode:CHANGE_FONT_SIZE`
+    - **Allowed value** `ActionCode:INCREASE_FONT_SIZE`
+    - **Allowed value** `ActionCode:DECREASE_FONT_SIZE`
+    - **Allowed value** `ActionCode:CHANGE_TEXT_BACKGROUND_COLOR`
+    - **Allowed value** `ActionCode:CHANGE_TEXT_COLOR`
+    - **Allowed value** `ActionCode:CHANGE_LANGUAGE`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_ALTERNATE_TEXT`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_STRETCH`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_FILL_WIDTH`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_FILL_HEIGHT`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_WIDTH`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_HEIGHT`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_HORIZONTAL_ALIGN`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_VERTICAL_ALIGN`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_WRAP`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_SHIFTX`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_SHIFTY`
+    - **Allowed value** `ActionCode:CHANGE_IMAGE_PADDING`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_ORIGINAL_PAGE_SIZES`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_STRETCH`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_FILL_WIDTH`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_FILL_HEIGHT`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_WIDTH`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_HEIGHT`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_HORIZONTAL_ALIGN`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_VERTICAL_ALIGN`
+    - **Allowed value** `ActionCode:CHANGE_ATTACHMENT_PAGE_RANGE`
+    - **Allowed value** `ActionCode:ATTACHMENT_PAGE_SELECTION`
+    - **Allowed value** `ActionCode:DOCUMENT_SELECTION` — A document from documentCollection is selected.
+    - **Allowed value** `ActionCode:DOCUMENT_EXPORT` — Current document is exported to output destination.
+    - **Allowed value** `ActionCode:DOCUMENT_PRINT`
+    - **Allowed value** `ActionCode:EXPORT_PDF`
+    - **Allowed value** `ActionCode:PRINT_OMS`
+    - **Allowed value** `ActionCode:TEST_DOCUMENT`
+    - **Allowed value** `ActionCode:DOCUMENT_PUT_ATTACHMENT`
+    - **Allowed value** `ActionCode:DOCUMENT_GET_ATTACHMENT_INFO`
+    - **Allowed value** `ActionCode:DOCUMENT_EXECUTE_DATA_PROVISIONING`
+    - **Allowed value** `ActionCode:DOCUMENT_EXECUTE_CUSTOM_ACTION`
+    - **Allowed value** `ActionCode:DOCUMENT_EMBED_OBJECT`
+    - **Allowed value** `ActionCode:DOCUMENT_SAVE` — Save current document
+    - **Allowed value** `ActionCode:DOCUMENT_SAVE_AS`
+    - **Allowed value** `ActionCode:DOCUMENT_SAVE_AS_NAME`
+    - **Allowed value** `ActionCode:DOCUMENT_CLOSE` — Close document action coming from editor UI.
+    - **Allowed value** `ActionCode:DOCUMENT_OPEN`
+    - **Allowed value** `ActionCode:EXECUTE_SCRIPT` — Execute a JavaScript.
+    - **Allowed value** `ActionCode:EXECUTE_ACTION_LINK` — execute ActionLink defined in UIContribution
+    - **Allowed value** `ActionCode:SHOW_TEMPLATE_TREE` — Dialog for template tree load.
+    - **Allowed value** `ActionCode:DIALOG_BTN_CREATE_DOCUMENT_FROM_DATABINDING`
+    - **Allowed value** `ActionCode:DOCUMENT_FILTER`
+    - **Allowed value** `ActionCode:SHOW_DOCUMENT_TREE` — Dialog for documents load.
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_DOCUMENT`
+    - **Allowed value** `ActionCode:DIALOG_BTN_DELETE_DOCUMENT`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_FOLDER`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_POSTBOX`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_GROUP_POSTBOX`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_SEARCH`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_TEMPLATES`
+    - **Allowed value** `ActionCode:DIALOG_BTN_OPEN_FAVOURITES`
+    - **Allowed value** `ActionCode:DIALOG_BTN_TREE_NODE_SEARCH` — Dynamic queries panel buttons.
+    - **Allowed value** `ActionCode:DIALOG_BTN_TREE_NODE_CLEAR_ALL`
+    - **Allowed value** `ActionCode:DIALOG_BTN_LOGIN` — Login dialog actions.
+    - **Allowed value** `ActionCode:DIALOG_BTN_SAVE_AS` — Save As dialog actions.
+    - **Allowed value** `ActionCode:DIALOG_BTN_INSERT_SYMBOL`
+    - **Allowed value** `ActionCode:DIALOG_BTN_INSERT_DATA`
+    - **Allowed value** `ActionCode:USER_MENU`
+    - **Allowed value** `ActionCode:LOGOUT` — (User's) logout request.
+    - **Allowed value** `ActionCode:PARTIAL_UPDATE` — Allows to switch between enabled/disabled partial update.
+    - **Allowed value** `ActionCode:SWITCH_VIEW_RECYCLING` — Allows to switch between enabled/disabled view recycling.
+    - **Allowed value** `ActionCode:EVENT_PERFORMANCE_LOGGING` — Allows to switch between enabled/disabled events performance logging.
+    - **Allowed value** `ActionCode:FORCED_RESOURCES_RELOAD` — Allows to reload resources on request.
+    - **Allowed value** `ActionCode:SHOW_SPECIAL_CHARACTERS`
+    - **Allowed value** `ActionCode:INSERT_OBJECT` — Toolbar menu for inserting some object (text model, image, attachment, etc.).
+    - **Allowed value** `ActionCode:INSERT_PAGE_BREAK`
+    - **Allowed value** `ActionCode:INSERT_SECTION_BREAK`
+    - **Allowed value** `ActionCode:INSERT_COLUMN_BREAK`
+    - **Allowed value** `ActionCode:INSERT_ATTACHMENT`
+    - **Allowed value** `ActionCode:INSERT_IMAGE`
+    - **Allowed value** `ActionCode:INSERT_SYMBOL`
+    - **Allowed value** `ActionCode:INSERT_DATA`
+    - **Allowed value** `ActionCode:INSERT_MODEL`
+    - **Allowed value** `ActionCode:INSERT_MODEL_MENU`
+    - **Allowed value** `ActionCode:INSERT_DOCUMENT_PART` — Action for inserting DocumentParts from Navigator.
+    - **Allowed value** `ActionCode:INSERT_EMPTY_PARAGRAPH`
+    - **Allowed value** `ActionCode:SPLIT_PARAGRAPH`
+    - **Allowed value** `ActionCode:MODEL_SEARCH_MODE`
+    - **Allowed value** `ActionCode:REMOVE_PREVIEW`
+    - **Allowed value** `ActionCode:FILE_UPLOAD`
+    - **Allowed value** `ActionCode:INSERT_TABLE` — Insert a table at caret position.
+    - **Allowed value** `ActionCode:INSERT_TABLE_SHOW_DIALOG`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_STYLE` — Assign a style to the table at caret position. Removes all styles already applied to the table content elements before for all child styles that are defined on the table style to make sure that only the table style defaults are being used.
+    - **Allowed value** `ActionCode:CHANGE_TABLE_HEADER`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_FOOTER`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_ADD_HEADER`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_ADD_FOOTER`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_ADD_HEADER_ROW`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_ADD_FOOTER_ROW`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_HEADER_OCCURRENCE`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_FOOTER_OCCURRENCE`
+    - **Allowed value** `ActionCode:CHANGE_TABLE_REMOVE_HF`
+    - **Allowed value** `ActionCode:INSERT_CHARACTER` — Insert a single character. Used for shortcuts like Ctrl+TAB (insert tab), Shift+Space (insert non-breaking space), Shift+Enter (insert line break).
+    - **Allowed value** `ActionCode:INSERT_TEXT` — Insert text using keyboard.
+    - **Allowed value** `ActionCode:DELETE` — Delete text, image, etc.
+    - **Allowed value** `ActionCode:DELETE_SELECTION`
+    - **Allowed value** `ActionCode:NULL` — Null action does nothing. Used for toolbar separators and such
+    - **Allowed value** `ActionCode:DOCUMENT_NAME`
+    - **Allowed value** `ActionCode:PROJECT_NAME`
+    - **Allowed value** `ActionCode:DOCUMENT_DESCRIPTION`
+    - **Allowed value** `ActionCode:DOCUMENT_CREATED_BY`
+    - **Allowed value** `ActionCode:DOCUMENT_CREATED_AT`
+    - **Allowed value** `ActionCode:DOCUMENT_CHANGED_BY`
+    - **Allowed value** `ActionCode:DOCUMENT_CHANGED_AT`
+    - **Allowed value** `ActionCode:DOCUMENT_PROCESSED_BY`
+    - **Allowed value** `ActionCode:DOCUMENT_PROCESSED_SINCE`
+    - **Allowed value** `ActionCode:DOCUMENT_PRINTED_BY`
+    - **Allowed value** `ActionCode:DOCUMENT_PRINTED_AT`
+    - **Allowed value** `ActionCode:DOCUMENT_METADATA`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSIONING`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSION_AUTHOR`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSION_DATE`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSION_COMPARE`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSION_SHOW`
+    - **Allowed value** `ActionCode:DOCUMENT_VERSION_LOAD`
+    - **Allowed value** `ActionCode:RESOURCE_NAME`
+    - **Allowed value** `ActionCode:RESOURCE_STATE`
+    - **Allowed value** `ActionCode:RESOURCE_CREATED_BY`
+    - **Allowed value** `ActionCode:RESOURCE_CREATED_AT`
+    - **Allowed value** `ActionCode:RESOURCE_LOCKED_BY`
+    - **Allowed value** `ActionCode:RESOURCE_LOCKED_AT`
+    - **Allowed value** `ActionCode:FILTER_SEARCHED` — Allows to filter out errors in input area
+    - **Allowed value** `ActionCode:CLEAR_SEARCH_FIELD`
+    - **Allowed value** `ActionCode:FILTER_ERRORS`
+    - **Allowed value** `ActionCode:COLLAPSE_INPUT_AREA`
+    - **Allowed value** `ActionCode:EXPAND_INPUT_AREA`
+    - **Allowed value** `ActionCode:EXECUTE_DATA_PROVISIONING` — Run the pending data provisioning(s)
+    - **Allowed value** `ActionCode:REFRESH_ATTACHMENT_FORM_DATA` — Update the page images of attachments which use the "autofill PDF form" feature to show current data from the document.
+    - **Allowed value** `ActionCode:CHANGE_ACCESSIBILITY_ROLE` — Accessibility
+    - **Allowed value** `ActionCode:CHANGE_BOOKMARK`
+    - **Allowed value** `ActionCode:CHANGE_PART_VISIBLE_IF` — Part properties
+    - **Allowed value** `ActionCode:CHANGE_PART_FOREACH`
+    - **Allowed value** `ActionCode:CHANGE_PART_RESOLVE_LOOP_ON_EDIT`
+    - **Allowed value** `ActionCode:CONTEXT_MENU`
+    - **Allowed value** `ActionCode:WORD_CORRECTIONS` — Provides list of available corrections for misspelled word.
+    - **Allowed value** `ActionCode:WORD_SPELL_CHECKING` — Allows to disable spell checking on misspelled word.
+    - **Allowed value** `ActionCode:MENU_TABLE_CELL`
+    - **Allowed value** `ActionCode:JOIN_CELLS`
+    - **Allowed value** `ActionCode:SPLIT_CELLS`
+    - **Allowed value** `ActionCode:MENU_TABLE_ROW`
+    - **Allowed value** `ActionCode:INSERT_ROW`
+    - **Allowed value** `ActionCode:REMOVE_ROW`
+    - **Allowed value** `ActionCode:MENU_TABLE_COLUMN`
+    - **Allowed value** `ActionCode:INSERT_COLUMN`
+    - **Allowed value** `ActionCode:REMOVE_COLUMN`
+    - **Allowed value** `ActionCode:RESIZE_ROW`
+    - **Allowed value** `ActionCode:RESIZE_COLUMN`
+    - **Allowed value** `ActionCode:MOVE_COLUMN_LEFT`
+    - **Allowed value** `ActionCode:MOVE_COLUMN_RIGHT`
+    - **Allowed value** `ActionCode:EDIT_DATA`
+    - **Allowed value** `ActionCode:HYPERLINK`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_SELECTION_PAR`
+    - **Allowed value** `ActionCode:CHANGE_PADDING`
+    - **Allowed value** `ActionCode:CHANGE_MARGIN`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_SELECTION_CELL`
+    - **Allowed value** `ActionCode:CHANGE_PADDING_CELL`
+    - **Allowed value** `ActionCode:CHANGE_MARGIN_CELL`
+    - **Allowed value** `ActionCode:RESET_BORDERS_AND_INDENTS`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_TEXT_TOP`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_TEXT_RIGHT`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_TEXT_BOTTOM`
+    - **Allowed value** `ActionCode:CHANGE_BORDER_TEXT_LEFT`
+    - **Allowed value** `ActionCode:TEST_FORMATTER_PERFORMANCE`
+    - **Allowed value** `ActionCode:TOGGLE_RESPONSIVE_PAGE_MODE` — Toggle between paged and responsive page formatter mode
+    - **Allowed value** `ActionCode:MODEL_SELECTION`
+    - **Allowed value** `ActionCode:MODEL_MOVE`
+    - **Allowed value** `ActionCode:MODEL_DELETE`
+    - **Allowed value** `ActionCode:FOCUS_TOP_APP_BAR` — Shortcuts for keyboard focus of page elements.
+    - **Allowed value** `ActionCode:FOCUS_EDITOR`
+    - **Allowed value** `ActionCode:FOCUS_PROPERTY_AREA`
+    - **Allowed value** `ActionCode:FOCUS_LEFT_CONTAINER`
+    - **Allowed value** `ActionCode:FOCUS_GUIDE`
+    - **Allowed value** `ActionCode:FOCUS_NAVIGATOR`
+    - **Allowed value** `ActionCode:FOCUS_DATA`
+    - **Allowed value** `ActionCode:FOCUS_ANNOTATIONS`
+    - **Allowed value** `ActionCode:FOCUS_DIALOG`
+    - **Allowed value** `ActionCode:FOCUS_PARAGRAPH_STYLE`
+    - **Allowed value** `ActionCode:FOCUS_INSERT_MODEL_CONTAINER`
+    - **Allowed value** `ActionCode:VERSION`
+    - **Allowed value** `ActionCode:EXIST_DOCUMENT`
+    - **Allowed value** `ActionCode:SHOW_ACCESSIBILITY_DIALOG`
+    - **Allowed value** `ActionCode:TOGGLE_SCREEN_READER_SUPPORT`
+    - **Allowed value** `ActionCode:TOGGLE_SCREEN_READER_BROWSE_MODE`
+    - **Allowed value** `ActionCode:TOGGLE_BRAILLE_SUPPORT`
+    - **Allowed value** `ActionCode:TOGGLE_TEXT_FORMATTING_READING`
+    - **Allowed value** `ActionCode:SPEAK_CURSOR_FORMATTING`
+    - **Allowed value** `ActionCode:SPEAK_PARAGRAPH_FORMATTING`
+    - **Allowed value** `ActionCode:SHOW_SHORTCUTS_DIALOG`
+    - **Allowed value** `ActionCode:SHOW_SPELLCHECK_DIALOG`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_HEADING` — Shortcuts for browse mode.
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_PARAGRAPH`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_CHAR`
+    - **Allowed value** `ActionCode:BM_SAY_CHAR`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_WORD`
+    - **Allowed value** `ActionCode:BM_SAY_WORD`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_LINE`
+    - **Allowed value** `ActionCode:BM_SAY_LINE`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H1`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H2`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H3`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H4`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H5`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_H6`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_TABLE`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_MISSPELLED_WORD`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_SECTION`
+    - **Allowed value** `ActionCode:BM_SAY_NEXT_TYPOGRAPHIC_CHANGE`
+    - **Allowed value** `ActionCode:BM_SAY_TOP_OF_PAGE`
+    - **Allowed value** `ActionCode:BM_SAY_TO_CURSOR`
+    - **Allowed value** `ActionCode:BM_SAY_FROM_CURSOR`
+    - **Allowed value** `ActionCode:BM_SYNC_CARETS`
+    - **Allowed value** `ActionCode:INSERT_FAVOURITE_MENU`
+    - **Allowed value** `ActionCode:ORGANIZE_FAVOURITE_MENU`
+    - **Allowed value** `ActionCode:STORE_FAVOURITE`
+    - **Allowed value** `ActionCode:STOP_DATA_EDIT`
+    - **Allowed value** `ActionCode:INSERT_FAVOURITE`
+    - **Allowed value** `ActionCode:REMOVE_FAVOURITE_PREVIEW`
+    - **Allowed value** `ActionCode:SHOW_REQUEST_DICTIONARY_INCLUSION_DIALOG`
+    - **Allowed value** `ActionCode:SHOW_ADJUST_DICTIONARY_INCLUSION_REQUEST_DIALOG`
+    - **Allowed value** `ActionCode:SHOW_REVOKE_DICTIONARY_INCLUSION_REQUEST_DIALOG`
+    - **Allowed value** `ActionCode:SHOW_DICTIONARY_INCLUSION_REQUEST_INFO_DIALOG`

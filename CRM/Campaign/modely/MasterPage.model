@@ -1,0 +1,65 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <SectionPart>
+  <VisibleIf><![CDATA[$form.parameters.DOC_ID_BARCODE.notEmpty()]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Barcode</RegionRef>
+   </Style>
+   <Image type="de.kwsoft.mtext.tonic.barcode">
+    <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>2</TilesizeX>
+<TilesizeY>20</TilesizeY>
+<Code>CODE39</Code>
+</Barcode>]]></InlineImageData>
+    <InlineImageParams>
+     <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+    </InlineImageParams>
+   </Image>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+     </Style>
+     <Data>$form.parameters.DOC_ID_BARCODE</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+ </SectionPart>
+ <StaticContainer>
+  <Style>
+   <RegionRef>Logo</RegionRef>
+  </Style>
+  <Image uri="mtx://Campaign/grafika/logo_innogy.svg">
+   <Style>
+    <FillContainerWidth>true</FillContainerWidth>
+    <FillContainerHeight>true</FillContainerHeight>
+   </Style>
+  </Image>
+ </StaticContainer>
+ <StaticContainer>
+  <Style>
+   <RegionRef>MistoDatum</RegionRef>
+  </Style>
+  <Par>
+   <Style>
+    <Align>left</Align>
+   </Style>
+   <Span>
+    <Data>$form.parameters.WHERE</Data>
+    <Text> dne </Text>
+    <Data>$form.parameters.CONTRACTDATE</Data>
+   </Span>
+  </Par>
+ </StaticContainer>
+</SectionPart>

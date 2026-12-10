@@ -1,0 +1,17 @@
+<sendMessage>
+	<messageType>SMS</messageType>
+	<CCM_ID>${CCM_ID}</CCM_ID>
+	<secret></secret>
+	<phone>728462636</phone>
+	<plannedDate></plannedDate>
+	<source>${SOURCE}</source>
+	<process>process</process>
+	<templateName>CRM/sablony/SMS/novyDokument</templateName>
+	<statusReport>0</statusReport>
+	<messageData>
+		<root>
+			<text></text>
+			<mail>baborova@kadel.cz</mail>
+		</root>
+	</messageData>
+</sendMessage>

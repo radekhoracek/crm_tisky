@@ -1,0 +1,10 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="email" ref="\\CRM\data\LEX_OZ2_konecFixObdobi_universal.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="header">
+  <Image id="imgHeader">
+   <DataUri ifNotExist="use_alternative" alternativeUri="\\CRM\grafika\fixObdobi_LexOZ2_720w.jpg"><![CDATA[$email.headerObr_url]]></DataUri>
+  </Image>
+ </Container>
+</SectionPart>

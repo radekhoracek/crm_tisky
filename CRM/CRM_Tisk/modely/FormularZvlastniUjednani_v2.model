@@ -1,0 +1,42 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="Zvlastni_ujednani">
+  <Par>
+   <Style parentName="SectionTitle"></Style>
+   <Span>
+    <Text>Zvláštní ujednání </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>7.0pt</FontSize>
+     <FontStyle></FontStyle>
+    </Style>
+    <Text>(Zákazník dále sjednává a prohlašuje, že se seznámil s podmínkami služby / služeb)</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns></Columns>
+   <Style parentName="Form"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.COMPLGOODSI">
+         <Style>
+          <Multiline>true</Multiline>
+          <Height>1.0cm</Height>
+         </Style>
+        </InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

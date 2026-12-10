@@ -1,0 +1,16 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\Logo.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="PatickaVlevoFormular">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="221953.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravoFormular">
+  <Left distance="13.18cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

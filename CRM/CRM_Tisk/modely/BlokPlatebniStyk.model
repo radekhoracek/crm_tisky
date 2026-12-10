@@ -1,0 +1,492 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Par>
+  <Style parentName="OdstavecNadpisCrmobs"></Style>
+  <Span>
+   <Text>Nastavení platebního styku</Text>
+  </Span>
+ </Par>
+ <ContainerPart>
+  <VisibleIf><![CDATA[$form.parameters.PRODCODE.valueOf() == "E_DYNAMIK"]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>65696.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>2.2cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>6.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>83250.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>72750.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Výše zálohy (Kč):</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.BBP_START_AMOUNT"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.71cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField description="" dataNode="$form.parameters.CB_BBP_COLL">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>přímé inkaso</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore">
+         <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+        </Style>
+        <Text>   </Text>
+        <InlineField dataNode="$form.parameters.CB_BBP_PAYM_ORD">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>příkaz k úhradě</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <ColSpan><![CDATA[3]]></ColSpan>
+     <Container>
+      <Par>
+       <Span>
+        <Text></Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </ContainerPart>
+ <ContainerPart>
+  <VisibleIf><![CDATA[else]]></VisibleIf>
+  <DataDefinition></DataDefinition>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>2.3cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>64237.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>56169.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>83250.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>75750.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text>Výše zálohy (Kč):</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.BBP_START_AMOUNT"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.0cm" bottom="0.1cm" left="0.65cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CB_BBP_SIPO">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>SIPO</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.0cm" bottom="0.1cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <Text>Spojovací číslo SIPO:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.0cm" bottom="0.1cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.SIPO"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Style>
+      <Padding top="0.1cm" right="0.05cm" bottom="0.1cm" left="0.0cm"></Padding>
+     </Style>
+     <Container>
+      <Style parentName="InputArea">
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.49cm"></Padding>
+      </Style>
+      <Par>
+       <Span>
+        <Text>  </Text>
+        <InlineField description="" dataNode="$form.parameters.CB_BBP_COLL">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>přímé inkaso</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore">
+         <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+        </Style>
+        <InlineField dataNode="$form.parameters.CB_BBP_PAYM_ORD">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>příkaz k úhradě</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </ContainerPart>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>60196.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>130585.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>47200.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormCrmobs"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea">
+      <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.12cm"></Padding>
+     </Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_BBP_PER_M">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>měsíčně</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore"></Style>
+       <InlineField dataNode="$form.parameters.CB_BBP_PER_Q">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>čtvrtletně</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Číslo účtu:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.BANKACCOUNT_FIRST">
+        <Style>
+         <Width>2.0cm</Width>
+        </Style>
+       </InlineField>
+       <Text> - </Text>
+       <InlineField dataNode="$form.parameters.BANKACCOUNT_SECOND">
+        <Style>
+         <Align>right</Align>
+         <Width>4.5cm</Width>
+        </Style>
+       </InlineField>
+       <Text> / </Text>
+       <InlineField dataNode="$form.parameters.OUTACCBANK">
+        <Style>
+         <Width>2.18cm</Width>
+        </Style>
+       </InlineField>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>73500.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>200250.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>89500.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="FormCrmobs"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text>Vyrovnání přeplatku:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_INV_DEP">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>převod do záloh</Text>
+      </Span>
+      <Span>
+       <Style>
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </Style>
+       <InlineField dataNode="$form.parameters.CB_INV_ACCOUNT">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>převod na účet</Text>
+      </Span>
+      <Span>
+       <Style>
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </Style>
+       <InlineField dataNode="$form.parameters.CB_INV_B">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>složenka B</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Style>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.03cm"></Padding>
+      </Style>
+      <Span>
+       <Text>    Vyrovnání nedoplatku:</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <Style>
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </Style>
+       <InlineField dataNode="$form.parameters.CB_INV_COLL">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>přímé inkaso</Text>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxSpaceBefore">
+        <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+       </Style>
+       <InlineField dataNode="$form.parameters.CB_INV_A">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>příkaz k úhradě</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+ <Table>
+  <Columns></Columns>
+  <Style parentName="FormCrmobs"></Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Style parentName="InputArea"></Style>
+     <Par>
+      <Span>
+       <InlineField dataNode="$form.parameters.CB_FPAY">
+        <Style parentName="CheckboxCrmobs"></Style>
+       </InlineField>
+      </Span>
+      <Span>
+       <Style parentName="CheckboxLabel"></Style>
+       <Text>Požaduji nastavit jako číslo účtu pro platební styk s Obchodníkem číslo účtu, ze kterého provedu první úhradu zálohy, nebo faktury.</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

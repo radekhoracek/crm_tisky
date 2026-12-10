@@ -1,0 +1,24 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Par>
+   <Style>
+    <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+    <SpaceAfter resolution="combine">0.21cm</SpaceAfter>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle>superscript</FontStyle>
+    </Style>
+    <Text>*)</Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>7.0pt</FontSize>
+    </Style>
+    <Text> nepovinný údaj</Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

@@ -1,0 +1,99 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="lineAdresa">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container>
+  <Par>
+   <Style parentName="OdstavecNadpisCrmobs"></Style>
+   <Span>
+    <Text>OBCHODNÍK: </Text>
+   </Span>
+   <Span>
+    <Text></Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+     <FontStyle></FontStyle>
+    </Style>
+    <Data>$form.parameters.SALES_PART_I</Data>
+   </Span>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text> </Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>289250.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs">
+    <RowStyle>
+     <CellStyle>
+      <Border>
+       <Left width="426.0mpt" color="rgb(0,0,0)" style="none"></Left>
+       <Top width="426.0mpt" color="rgb(0,0,0)" style="none"></Top>
+       <Right width="426.0mpt" color="rgb(0,0,0)" style="none"></Right>
+       <Bottom width="426.0mpt" color="rgb(0,0,0)" style="none"></Bottom>
+      </Border>
+     </CellStyle>
+    </RowStyle>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Data>$form.parameters.SALES_PART_II</Data>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Data>$form.parameters.SALES_POM</Data>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$lineAdresa.notEmpty()]]></VisibleIf>
+   <DataDefinition></DataDefinition>
+   <Container>
+    <Par>
+     <Span>
+      <Style>
+       <FontSize>7.0pt</FontSize>
+      </Style>
+      <Text></Text>
+      <Data>$lineAdresa</Data>
+     </Span>
+    </Par>
+   </Container>
+  </ContainerPart>
+ </Container>
+</ContainerPart>

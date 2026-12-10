@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Mapping alwaysAddRootElement="true">
+   <DataModel root-path="">\\CRM\data\base64Attachments.datamodel</DataModel>
+   <Rules>
+      <Rule copySubtree="false"
+            name="/base64Attachments"
+            xpath="/sendMessage/messageData/root/generated_xml_attachment_list"/>
+      <Rule copySubtree="false"
+            name="/base64Attachments/binary_data"
+            xpath="binary_data"/>
+   </Rules>
+   <Params/>
+   <Namespaces/>
+</Mapping>

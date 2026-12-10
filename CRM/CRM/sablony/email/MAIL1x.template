@@ -1,0 +1,122 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\CRM\sablony\email\MAIL1x.template">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\COMMON_MHUB.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="email" ref="\\CRM\data\CRM.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\email.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script></Script>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="\\innogy\modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <Section>
+      <Container id="title">
+       <Par>
+        <Style parentName="Title"></Style>
+        <Span>
+         <Data>$email.subj</Data>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+      <Container id="content1">
+       <Par>
+        <Style>
+         <SpaceAfter resolution="combine">0.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>11.0pt</FontSize>
+         </Style>
+         <Data>$email.osloveni</Data>
+         <Text>,</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>11.0pt</FontSize>
+         </Style>
+         <Text>
+do zákaznického portálu a mobilní aplikace innosvět jsme odeslali nový dokument.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">2.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>11.0pt</FontSize>
+         </Style>
+         <Text>
+Prosíme, věnujte mu svou pozornost.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">0.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">0.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>11.0pt</FontSize>
+         </Style>
+         <Text>
+Děkujeme, že jste s námi.</Text>
+        </Span>
+       </Par>
+       <Par>
+        <Style>
+         <SpaceBefore resolution="combine">3.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>10.5pt</FontSize>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span id="signature">
+         <Style>
+          <FontSize>14.0pt</FontSize>
+          <FontStyle>bold</FontStyle>
+          <TextColor>rgb(100,180,45)</TextColor>
+         </Style>
+         <Text>
+Vaše innogy</Text>
+        </Span>
+       </Par>
+      </Container>
+      <Container id="footer">
+       <Par>
+        <Span>
+         <Text></Text>
+        </Span>
+       </Par>
+      </Container>
+     </Section>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common">$common</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

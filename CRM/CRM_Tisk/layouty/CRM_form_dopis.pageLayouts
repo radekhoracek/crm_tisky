@@ -1,0 +1,35 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\CRM_form_dopis.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+ </First>
+ <DefaultPageLayout parentRef="layouty\Identifikace.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="1.5cm" anchorSide="same"></Top>
+   <Right distance="56694.0mpt" anchorSide="same"></Right>
+   <Bottom distance="56694.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zprostredkovatel">
+   <Left distance="56976.0mpt" anchorSide="same"></Left>
+   <Top distance="812409.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="16441.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaLogo">
+   <Left distance="14.7cm" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="56589.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="178583.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

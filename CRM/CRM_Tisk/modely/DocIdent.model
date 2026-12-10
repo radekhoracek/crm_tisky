@@ -1,0 +1,58 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <StaticContainer>
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>7.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+   <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+   <VerticalOverflow>truncate</VerticalOverflow>
+   <RegionRef>DocIdent</RegionRef>
+  </Style>
+  <ContainerPart>
+   <VisibleIf><![CDATA[$system.Destination != "export-regression-test-pdf" && ($system.environment.environment == "test" || $system.environment.environment == "hana" || $system.environment.environment == "dev")]]></VisibleIf>
+   <DataDefinition>
+    <DataNodeDef name="envIdent">
+     <Description></Description>
+     <Input text-prefix="" text-suffix=""></Input>
+     <Output text-prefix="" text-suffix=""></Output>
+     <Subtype></Subtype>
+     <Script><![CDATA[String($system.environment.environment).toUpperCase()]]></Script>
+     <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+      <Values></Values>
+     </Validation>
+    </DataNodeDef>
+    <DataNodeDef name="nowDate" data-type="datetime">
+     <Description></Description>
+     <Input date-format="dd. MM. yyyy HH:mm:ss" date-style="2" use-current-locale="false" date-type="both"></Input>
+     <Output date-format="dd. MM. yyyy HH:mm:ss" date-style="0" use-current-locale="false" date-type="both"></Output>
+     <Subtype></Subtype>
+     <Script><![CDATA[new Date();]]></Script>
+     <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+      <Values></Values>
+     </Validation>
+    </DataNodeDef>
+   </DataDefinition>
+   <Par>
+    <Span>
+     <Data>$envIdent</Data>
+     <Text> KADEL</Text>
+     <Text> | form_id: </Text>
+     <Data>$form.header.form_id</Data>
+     <Text> | verze_alc: </Text>
+     <Data>$form.header.verze_alc</Data>
+     <Text> | date: </Text>
+     <Data>$nowDate</Data>
+     <Text> | ccm_id: </Text>
+     <Data>$form.COMMON.general_header.ccm_id</Data>
+    </Span>
+   </Par>
+  </ContainerPart>
+ </StaticContainer>
+</SectionPart>

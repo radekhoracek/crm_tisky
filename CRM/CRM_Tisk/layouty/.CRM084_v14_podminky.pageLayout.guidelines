@@ -1,0 +1,16 @@
+<Guidelines>
+ <Guidelines>
+  <Guideline position="70866" type="horizontal">
+   <AttachedIds>
+    <AttachedId>0</AttachedId>
+    <AttachedId>3</AttachedId>
+   </AttachedIds>
+  </Guideline>
+  <Guideline position="538583" type="horizontal">
+   <AttachedIds>
+    <AttachedId>2</AttachedId>
+   </AttachedIds>
+  </Guideline>
+  <Guideline position="740250" type="vertical"></Guideline>
+ </Guidelines>
+</Guidelines>

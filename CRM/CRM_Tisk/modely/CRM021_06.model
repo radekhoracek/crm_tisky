@@ -1,0 +1,147 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM045_v52.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>AddressBarcode</RegionRef>
+   </Style>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>DocIdBarcode</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="modely\Adresa.model">
+   <Param name="form">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Misto</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Align>right</Align>
+     <Margin top="0.0mpt" right="0.3cm" bottom="0.0mpt" left="0.0mpt"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.WHERE</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Datum</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.1cm"></Margin>
+    </Style>
+    <Span>
+     <Data>$form.parameters.DATE</Data>
+     <Text></Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <ContainerPartRef uri="\\CRM_Tisk\modely\PodpisKinclFunkce.model"></ContainerPartRef>
+   <Container id="BODY1">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>9.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style>
+     <ParStyle>
+      <SpanStyle>
+       <FontSize>8.0pt</FontSize>
+      </SpanStyle>
+     </ParStyle>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Paticka</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaJsmeTuProVas.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaLogo</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>KodSablony</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>5.0pt</FontSize>
+     </Style>
+     <Text>innogy formulář</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>FormId</RegionRef>
+   </Style>
+   <Par>
+    <Span>
+     <Style>
+      <FontSize>5.0pt</FontSize>
+     </Style>
+     <Data>$form.header.form_id</Data>
+     <Text>_</Text>
+     <Data>$form.header.verze_alc</Data>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

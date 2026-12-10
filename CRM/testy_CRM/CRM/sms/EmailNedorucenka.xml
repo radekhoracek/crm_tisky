@@ -1,0 +1,19 @@
+<sendMessage>
+	<messageType>SMS</messageType>
+	<CCM_ID>0123456789</CCM_ID>
+	<secret></secret>
+	<phone>728462636</phone>
+	<plannedDate></plannedDate>
+	<source>source</source>
+	<process>process</process>
+	<templateName></templateName>
+	<messageData>
+		<root>
+			<text></text>
+			<mail>baborova@kadel.cz</mail>
+			<cust_service_nr>800 11 33 55</cust_service_nr>
+			<cust_service_n2>800 36 36 36</cust_service_n2>
+			<datum_odeslani_dokumentu>19.03.2025</datum_odeslani_dokumentu>
+		</root>
+	</messageData>
+</sendMessage>

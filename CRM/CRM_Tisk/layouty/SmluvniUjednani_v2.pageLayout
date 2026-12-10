@@ -1,0 +1,56 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\DocIdent.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <RegionOrder>
+  <RegionRef>Hlavicka</RegionRef>
+  <RegionRef>Barcode</RegionRef>
+  <RegionRef>Body</RegionRef>
+  <RegionRef>Page</RegionRef>
+  <RegionRef>PatickaVlevoFormular</RegionRef>
+  <RegionRef>PatickaVpravoFormular</RegionRef>
+  <RegionRef>Logo</RegionRef>
+  <RegionRef>DocIdent</RegionRef>
+ </RegionOrder>
+ <Region name="Hlavicka">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="45070.0mpt" anchorSide="same"></Top>
+  <Right distance="117922.0mpt" anchorSide="same"></Right>
+  <Bottom distance="756001.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="13888.0mpt" anchorSide="same"></Top>
+  <Right distance="169512.0mpt" anchorSide="same"></Right>
+  <Bottom distance="797104.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Body">
+  <Left distance="56976.0mpt" anchorSide="same"></Left>
+  <Top distance="123307.0mpt" anchorSide="same"></Top>
+  <Right distance="40253.0mpt" anchorSide="same"></Right>
+  <Bottom distance="39968.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Page">
+  <Left distance="255118.0mpt" anchorSide="same"></Left>
+  <Top distance="813543.0mpt" anchorSide="same"></Top>
+  <Right distance="226772.0mpt" anchorSide="same"></Right>
+  <Bottom distance="10774.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVlevoFormular">
+  <Left distance="2.01cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="221953.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="PatickaVpravoFormular">
+  <Left distance="13.18cm" anchorSide="same"></Left>
+  <Top distance="28.36cm" anchorSide="same"></Top>
+  <Right distance="39969.0mpt" anchorSide="same"></Right>
+  <Bottom distance="19276.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Logo">
+  <Left distance="17.0cm" anchorSide="same"></Left>
+  <Top distance="1.2cm" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

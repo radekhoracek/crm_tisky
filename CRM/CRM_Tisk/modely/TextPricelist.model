@@ -1,0 +1,11 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style parentName="DynamicContentTwoCols"></Style>
+  <ContainerPartRef>
+   <DataContent><![CDATA[$form.parameters.texty.PRICELISTTEXT_REFORMAT]]></DataContent>
+  </ContainerPartRef>
+ </Container>
+</SectionPart>

@@ -1,0 +1,73 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <ContainerStyle>
+    <ParStyle>
+     <SpanStyle>
+      <FontFamily>Arial</FontFamily>
+     </SpanStyle>
+    </ParStyle>
+   </ContainerStyle>
+   <PageLayouts parentRef="layouty\CRM045_v101.pageLayouts"></PageLayouts>
+  </Style>
+  <Container>
+   <Style>
+    <ParStyle>
+     <SpanStyle>
+      <FontSize>9.0pt</FontSize>
+      <FontFamily>Arial</FontFamily>
+     </SpanStyle>
+    </ParStyle>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <Container id="BODY">
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="Signatures">
+    <Style>
+     <SpaceBefore resolution="combine">0.3cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef uri="\\CRM_Tisk\modely\PodpisKinclPechman.model"></ContainerPartRef>
+   </Container>
+   <Container id="BODY1">
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY1]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+   <Container id="BODY2">
+    <Style parentName="LetterNotes">
+     <SpaceBefore resolution="combine">0.42cm</SpaceBefore>
+    </Style>
+    <ContainerPartRef>
+     <DataContent><![CDATA[$form.parameters.texty.BODY2]]></DataContent>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <SectionPartRef uri="\\CRM_Tisk\modely\CRM045ZakladBW.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Zprostredkovatel</RegionRef>
+   </Style>
+  </StaticContainer>
+  <SectionPartRef uri="\\CRM_Tisk\modely\IdentifikaceFormulare_v2_bez_NEW_LC.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\StaticContainer\ZakaznikSimple.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\StaticContainer\PatickaObchodnikBySalesPart.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+</DocumentPart>

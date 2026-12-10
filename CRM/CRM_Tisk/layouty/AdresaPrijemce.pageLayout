@@ -1,0 +1,28 @@
+<PageLayout xmlns="urn:kwsoft:mtext:tonic:dom" parentRef="layouty\Logo.pageLayout">
+ <PageSize name="A4"></PageSize>
+ <RendererMetadata></RendererMetadata>
+ <Region name="AdresaPrijemce">
+  <Left distance="11.1cm" anchorSide="same"></Left>
+  <Top distance="5.81cm" anchorSide="same"></Top>
+  <Right distance="56693.0mpt" anchorSide="same"></Right>
+  <Bottom distance="615119.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Dorucenka">
+  <Left distance="465448.0mpt" anchorSide="same"></Left>
+  <Top distance="133794.0mpt" anchorSide="same"></Top>
+  <Right distance="108001.0mpt" anchorSide="same"></Right>
+  <Bottom distance="690238.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="DataMatrix">
+  <Left distance="510519.0mpt" anchorSide="same"></Left>
+  <Top distance="133794.0mpt" anchorSide="same"></Top>
+  <Right distance="56694.0mpt" anchorSide="same"></Right>
+  <Bottom distance="685985.0mpt" anchorSide="same"></Bottom>
+ </Region>
+ <Region name="Barcode">
+  <Left distance="314644.0mpt" anchorSide="same"></Left>
+  <Top distance="133795.0mpt" anchorSide="same"></Top>
+  <Right distance="150521.0mpt" anchorSide="same"></Right>
+  <Bottom distance="677197.0mpt" anchorSide="same"></Bottom>
+ </Region>
+</PageLayout>

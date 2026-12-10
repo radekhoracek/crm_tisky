@@ -1,0 +1,278 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\iSales\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>14901.0mpt</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>auto</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style parentName="Bez ohraniceni">
+   <BackgroundColor>rgb(224,224,224)</BackgroundColor>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0cm"></Margin>
+   <Padding top="0.1cm" right="0.1cm" bottom="0.1cm" left="0.1cm"></Padding>
+  </Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp4b0" fieldId="grp4b0" valueIndex="0" groupId="grp4" dataNode="$form.parameters.CB_MOVE">
+       </InlineRadioButton>
+       <Text> </Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>ODSTĚHOVAL SE/NA UVEDENÉ ADRESE SE NEZDRŽUJE. A současně nemám možnost doložit dokumenty k ukončení dodávkové smlouvy Původního zákazníka a beru na vědomí, že nebyla-li tato řádně ukončena, může být Původnímu zákazníkovi stávajícím dodavatelem případně nárokována i sankce (či náhrada škody) za porušení sjednané doby jejího trvání.</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+       <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+        <FontStyle>bold</FontStyle>
+       </Style>
+       <Text>Dále prosím zatrhněte jednu z následujících možností:</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+        <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp5b0" fieldId="grp5b0" valueIndex="0" groupId="grp5" dataNode="$form.parameters.CB_MOVE_I">
+       </InlineRadioButton>
+       <Text>   </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>Původní zákazník mi není znám</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp5b1" fieldId="grp5b1" valueIndex="1" groupId="grp5" dataNode="$form.parameters.CB_MOVE_II">
+       </InlineRadioButton>
+       <Text>   </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>Původní zákazník mi je znám, ale nejsem s ním v kontaktu/není možné jej zastihnout</Text>
+      </Span>
+     </Par>
+     <Par>
+      <Style>
+       <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+      </Style>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp5b2" fieldId="grp5b2" valueIndex="2" groupId="grp5" dataNode="$form.parameters.CB_MOVE_III">
+       </InlineRadioButton>
+       <Text>   </Text>
+      </Span>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>Původní zákazník mi je znám a prohlašuji, že ze vzájemného jednání vyplynulo, že ukončení své dodávkové smlouvy si Původní 
+         zákazník vyřeší/vyřešil sám</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp4b1" fieldId="grp4b1" valueIndex="1" groupId="grp4" dataNode="$form.parameters.CB_DIE">
+       </InlineRadioButton>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Table>
+      <Columns>
+       <Column>
+        <Style>
+         <ColumnWidth>30367.0mpt</ColumnWidth>
+        </Style>
+       </Column>
+       <Column>
+        <Style>
+         <ColumnWidth>auto</ColumnWidth>
+        </Style>
+       </Column>
+      </Columns>
+      <Style parentName="Bez ohraniceni">
+       <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="1000.0mpt"></Margin>
+      </Style>
+      <Row>
+       <Cell>
+        <ColSpan><![CDATA[2]]></ColSpan>
+        <Container>
+         <Par>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text>ZEMŘEL DNE:  </Text>
+           <Text>  </Text>
+           <InlineField id="PUVODNI_ZEMREL_DATUM_UMRTI" fieldId="PUVODNI_ZEMREL_DATUM_UMRTI" formId="PUVODNI_ZEMREL_DATUM_UMRTI" dataNode="$form.parameters.DIEDATE">
+            <Style parentName="FormField">
+             <Width>3.0cm</Width>
+            </Style>
+           </InlineField>
+           <Text>     </Text>
+          </Span>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+            <FontStyle>bold</FontStyle>
+           </Style>
+           <Text>Dále prosím zatrhněte jednu z následujících možností:</Text>
+          </Span>
+         </Par>
+         <Par>
+          <Style>
+           <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+          </Style>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <InlineRadioButton id="grp6b0" fieldId="grp6b0" valueIndex="0" groupId="grp6" dataNode="$form.parameters.CB_DIE_I">
+           </InlineRadioButton>
+           <Text>   ­</Text>
+          </Span>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text>případný přeplatek/nedoplatek bude vypořádán dle Rozhodnutí o dědickém řízení, případně dle dohody dědiců uvedených 
+        v Rozhodnutí o dědictví</Text>
+          </Span>
+         </Par>
+         <Par>
+          <Style>
+           <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+          </Style>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <InlineRadioButton id="grp6b1" fieldId="grp6b1" valueIndex="1" groupId="grp6" dataNode="$form.parameters.CB_DIE_II">
+           </InlineRadioButton>
+           <Text>   </Text>
+          </Span>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text>jsem dědicem po Původním zákazníkovi, odpovídám za dluhy a zároveň jsem oprávněn k vyplacení přeplatku po Původním zákazníkovi</Text>
+          </Span>
+         </Par>
+         <Par>
+          <Style>
+           <Margin top="0.05cm" right="0.0mpt" bottom="0.05cm" left="0.0mpt"></Margin>
+          </Style>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <InlineRadioButton id="grp6b2" fieldId="grp6b2" valueIndex="2" groupId="grp6" dataNode="$form.parameters.CB_DIE_III">
+           </InlineRadioButton>
+           <Text>    </Text>
+          </Span>
+          <Span>
+           <Style>
+            <FontSize>8.0pt</FontSize>
+           </Style>
+           <Text>nemám k Původnímu zákazníkovi žádný vztah</Text>
+          </Span>
+         </Par>
+        </Container>
+       </Cell>
+      </Row>
+     </Table>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <InlineRadioButton id="grp4b2" fieldId="grp4b2" description="" valueIndex="2" groupId="grp4" dataNode="$form.parameters.CB_HEALTHY_DIS">
+       </InlineRadioButton>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>ZDRAVOTNÍ NEZPŮSOBILOST – zavazuji se uhradit veškeré závazky Původního zákazníka vůči Obchodníkovi z uvedeného smluvního vztahu 
+(případný přeplatek bude vyplacen Původnímu zákazníkovi, případně dle Rozhodnutí o opatrovnictví)</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

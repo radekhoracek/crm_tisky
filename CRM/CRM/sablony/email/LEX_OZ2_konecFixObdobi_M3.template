@@ -1,0 +1,319 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\CRM\sablony\email\MAIL1x.template">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\COMMON_MHUB.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="email" ref="\\CRM\data\LEX_OZ2_konecFixObdobi_universal.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\email.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="attachments" ref="\\CRM\data\base64Attachments.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\base64Attachments.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="\\innogy\modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <Section>
+      <SectionPartRef uri="modely\Header.model">
+       <Param name="email">$email</Param>
+      </SectionPartRef>
+      <Container id="podHlavickou">
+       <Par id="sedyPruh">
+        <Style>
+         <LineSpacing type="proportional" value="200%"></LineSpacing>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>9000.0mpt</FontSize>
+          <TextColor>rgb(0,0,0)</TextColor>
+         </Style>
+         <Text>Tento e-mail byl rozeslán automaticky. Prosíme neodpovídejte na něj, odpověď nebude zpracována.</Text>
+        </Span>
+       </Par>
+       <Container id="h1Oznameni">
+        <Par>
+         <Style>
+          <Align>justified</Align>
+         </Style>
+         <Span>
+          <Style>
+           <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+           <FontSize>16500.0mpt</FontSize>
+           <FontStyle>bold</FontStyle>
+           <TextColor>rgb(0,135,90)</TextColor>
+          </Style>
+          <Text>Informace ke smlouvě s innogy </Text>
+         </Span>
+         <Span>
+          <Style>
+           <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+           <FontSize>16500.0mpt</FontSize>
+           <FontStyle>bold</FontStyle>
+           <TextColor>rgb(0,135,90)</TextColor>
+          </Style>
+          <Text>na odběrném místě s </Text>
+          <Data>$email.finalEXT_UI</Data>
+         </Span>
+        </Par>
+       </Container>
+      </Container>
+      <Container id="content">
+       <Par id="osloveni">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">0.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>11.0pt</FontSize>
+         </Style>
+         <Data>$email.finalOsloveni</Data>
+        </Span>
+       </Par>
+       <Par id="content1">
+        <Style parentName="emailStandard">
+         <SpaceBefore resolution="combine">0.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>vážíme si toho, že můžeme být Vaším dodavatelem energií právě my. Chceme Vám dát vědět, že se blíží termín prodloužení Vaší smlouvy a s předstihem Vám </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>posíláme souhrn všech důležitých informací pro další období</Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>.</Text>
+        </Span>
+       </Par>
+       <Par id="contentAuto1">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Nemusíte nic dělat, Vaše smlouva platí dál, </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle></FontStyle>
+         </Style>
+         <Text>pokud s námi neřešíte nebo jste v nedávné době neřešili nějaký požadavek na úpravu smlouvy,</Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text> prodloužení nastane automaticky.</Text>
+        </Span>
+       </Par>
+       <Par id="contentAuto2">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>Pokud s námi již řešíte změnu nebo ukončení smlouvy, vše pokračuje podle naší dohody. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Toto oznámení</Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text> na ni nemá vliv a </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>nemusí</Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text> ji </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>zohledňovat</Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>. Zasíláme Vám jej, protože účinnost změny může nastat až po případném prodloužení stávající smlouvy a také proto, že situace se může ještě změnit na základě Vašeho dalšího rozhodnutí.</Text>
+        </Span>
+       </Par>
+       <Par id="content2">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>Zálohy prosím hraďte i nadále tak, jak jste zvyklí.</Text>
+        </Span>
+       </Par>
+       <Par id="content3">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Data>$email.finalComodita</Data>
+         <Text> pro Vás již máme </Text>
+         <Data>$email.finalNakup</Data>
+         <Text>. Vaše smlouva nadále zůstává na cenových podmínkách produktu </Text>
+         <Data>$email.finalComText</Data>
+         <Text> Standard. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontStyle>bold</FontStyle>
+         </Style>
+         <Text>V souvislosti s automatickým prodloužením Vaší smlouvy se výše ceny nemění. </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>Jen pro připomenutí Vám zasíláme ceník platný ke dni </Text>
+         <Data>$email.contract_start</Data>
+         <Text>.</Text>
+        </Span>
+       </Par>
+       <Par id="content4">
+        <Style parentName="emailStandard">
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+         </Style>
+         <Text>Ujišťujeme Vás, že pro Vaši spokojenost děláme maximum.</Text>
+        </Span>
+       </Par>
+       <Par id="vaseInnogy">
+        <Style>
+         <SpaceBefore resolution="combine">3.0pt</SpaceBefore>
+         <SpaceAfter resolution="combine">1.0pt</SpaceAfter>
+        </Style>
+        <Span>
+         <Style>
+          <FontSize>10.5pt</FontSize>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span id="">
+         <Style>
+          <FontSize>14.0pt</FontSize>
+          <FontStyle>bold</FontStyle>
+          <TextColor>rgb(0,0,0)</TextColor>
+         </Style>
+         <Text>
+Vaše innogy</Text>
+        </Span>
+       </Par>
+       <Par id="nedilnaSoucast">
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10.5pt</FontSize>
+          <TextColor>rgb(60,55,50)</TextColor>
+         </Style>
+         <Text>Nedílnou součástí tohoto e-mailu jsou přílohy:
+  </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10.5pt</FontSize>
+          <TextColor>rgb(60,55,50)</TextColor>
+         </Style>
+         <Text>• Podmínky pokračování smlouvy
+  </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10.5pt</FontSize>
+          <TextColor>rgb(60,55,50)</TextColor>
+         </Style>
+         <Text>• Ceník</Text>
+        </Span>
+       </Par>
+       <ContainerPartRef uri="modely\mPsInfo.model"></ContainerPartRef>
+      </Container>
+      <Container id="title"></Container>
+     </Section>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common">$common</Param>
+  </DocumentPartRef>
+  <DocumentPartRef uri="modely\Attachments.model">
+   <Param name="attachments">$attachments</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

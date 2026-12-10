@@ -1,0 +1,103 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Table>
+  <Columns>
+   <Column>
+    <Style>
+     <ColumnWidth>4.5cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>0.2cm</ColumnWidth>
+    </Style>
+   </Column>
+   <Column>
+    <Style>
+     <ColumnWidth>4.0cm</ColumnWidth>
+    </Style>
+   </Column>
+  </Columns>
+  <Style>
+   <RowStyle>
+    <CellStyle>
+     <ContainerStyle>
+      <ParStyle>
+       <SpanStyle>
+        <FontSize>7.0pt</FontSize>
+       </SpanStyle>
+      </ParStyle>
+     </ContainerStyle>
+     <Padding top="0.0cm" right="0.0cm" bottom="0.0cm" left="0.0cm"></Padding>
+     <Border></Border>
+    </CellStyle>
+   </RowStyle>
+   <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+   <KeepTogether>true</KeepTogether>
+  </Style>
+  <Row>
+   <Cell>
+    <Container>
+     <Image uri="mtx:grafika/podpisy/kincl/podpis_Kincl_black.png">
+      <Style>
+       <HorizontalPosition>center</HorizontalPosition>
+       <Height>1.0cm</Height>
+      </Style>
+     </Image>
+    </Container>
+   </Cell>
+   <Cell></Cell>
+   <Cell>
+    <Container>
+     <Image uri="mtx:grafika/podpisy/podpis_Trubka_Martin_black.jpg">
+      <Style>
+       <HorizontalPosition>center</HorizontalPosition>
+       <Height>1.2cm</Height>
+      </Style>
+     </Image>
+    </Container>
+   </Cell>
+  </Row>
+  <Row>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>Ing. Karel Kincl, </Text>
+      </Span>
+      <Span>
+       <Text>ředitel prodeje domácnostem a maloodběratelům</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Text></Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+   <Cell>
+    <Container>
+     <Par>
+      <Span>
+       <Style>
+        <FontSize>8.0pt</FontSize>
+       </Style>
+       <Text>Ing. Martin Trubka</Text>
+      </Span>
+      <Span>
+       <Text>, ředitel řízení produktového portfolia</Text>
+      </Span>
+     </Par>
+    </Container>
+   </Cell>
+  </Row>
+ </Table>
+</ContainerPart>

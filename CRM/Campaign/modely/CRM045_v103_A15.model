@@ -1,0 +1,57 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>děkujeme, že můžeme být Vaším dodavatelem energií právě my. Vaše dřívější rozhodnutí zafixovat si smlouvu Vám zaručilo klid a jistotu pevně sjednané ceny, ať už se na energetickém trhu dělo cokoliv.</Text>
+  </Span>
+  <Span>
+   <Text>   Nyní se blíží termín prodloužení Vaší smlouvy, a tak Vám s předstihem </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>posíláme souhrn všech důležitých informací pro další období. </Text>
+  </Span>
+  <Span>
+   <Text>Stejně tak v příloze najdete nový ceník, který Vám začne platit od </Text>
+   <Data>$form.parameters.CONTRACT_START</Data>
+   <Text>.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Nemusíte nic dělat, Vaše smlouva platí dál, pokud s námi neřešíte nebo jste v nedávné době neřešili nějaký požadavek na úpravu smlouvy, prodloužení nastane automaticky.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>Pokud s námi již řešíte změnu nebo ukončení smlouvy, vše pokračuje podle naší dohody. Toto oznámení na ni nemá vliv a nemusí ji zohledňovat. Zasíláme Vám jej, protože účinnost změny může nastat až po případném prodloužení stávající smlouvy a také proto, že situace se může ještě změnit na základě Vašeho dalšího rozhodnutí.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style parentName="ParSpaceAfter"></Style>
+  <Span>
+   <Text>O kontrolu nastavení Vašich záloh se postaráme. Zálohy prosím hraďte nadále tak jako dosud. </Text>
+  </Span>
+  <Span>
+   <Style>
+    <FontStyle>bold</FontStyle>
+   </Style>
+   <Text>Pokud bude třeba zálohu po prodloužení smlouvy upravit, zašleme Vám včas nový plán záloh.</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Span>
+   <Text>Vážíme si Vaší věrnosti a ujišťujeme Vás, že pro Vaši spokojenost děláme maximum.</Text>
+  </Span>
+ </Par>
+</ContainerPart>

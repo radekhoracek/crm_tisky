@@ -1,0 +1,23 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\ObchodniDokument.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Nadpis">
+   <Left distance="56693.0mpt" anchorSide="same"></Left>
+   <Top distance="42519.0mpt" anchorSide="same"></Top>
+   <Right distance="28346.0mpt" anchorSide="same"></Right>
+   <Bottom distance="765355.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Body">
+   <Left distance="56692.0mpt" anchorSide="same"></Left>
+   <Top distance="79370.0mpt" anchorSide="same"></Top>
+   <Right distance="28347.0mpt" anchorSide="same"></Right>
+   <Bottom distance="48473.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

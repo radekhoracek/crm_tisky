@@ -1,0 +1,83 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="\library\innogy\layouty\adresa_prijemce.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="241224.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62646.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="110551.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zprostredkovatel">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="812409.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="16441.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaLogo">
+   <Left distance="484724.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="234706.0mpt" anchorSide="same"></Left>
+   <Top distance="226769.0mpt" anchorSide="same"></Top>
+   <Right distance="182554.0mpt" anchorSide="same"></Right>
+   <Bottom distance="600664.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="412724.0mpt" anchorSide="same"></Left>
+   <Top distance="226769.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="600664.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Logo">
+   <Left distance="17.0cm" anchorSide="same"></Left>
+   <Top distance="1.2cm" anchorSide="same"></Top>
+   <Right distance="56694.0mpt" anchorSide="same"></Right>
+   <Bottom distance="722835.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="IdentOkpMark">
+   <Left distance="17.02cm" anchorSide="same"></Left>
+   <Top distance="24377.0mpt" anchorSide="same"></Top>
+   <Right distance="40536.0mpt" anchorSide="same"></Right>
+   <Bottom distance="808158.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="NewLc">
+   <Left distance="17.02cm" anchorSide="same"></Left>
+   <Top distance="0.51cm" anchorSide="same"></Top>
+   <Right distance="40536.0mpt" anchorSide="same"></Right>
+   <Bottom distance="818079.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zakaznik">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="155477.0mpt" anchorSide="same"></Top>
+   <Right distance="291969.0mpt" anchorSide="same"></Right>
+   <Bottom distance="640775.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="DocIdent">
+   <Left distance="28393.0mpt" anchorSide="same"></Left>
+   <Top distance="0.0cm" anchorSide="same"></Top>
+   <Right distance="28300.0mpt" anchorSide="same"></Right>
+   <Bottom distance="813543.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="2.5cm" anchorSide="same"></Left>
+   <Top distance="1.2cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="72851.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

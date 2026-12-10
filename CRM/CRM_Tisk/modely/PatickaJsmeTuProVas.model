@@ -1,0 +1,32 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Style>
+   <VerticalPosition>last</VerticalPosition>
+  </Style>
+  <Par>
+   <Style parentName="Paticka"></Style>
+   <Span>
+    <Text>Jsme tu pro Vás: </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>800 11 33 55</Text>
+   </Span>
+   <Span>
+    <Text> • </Text>
+   </Span>
+   <Span>
+    <Style>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>www.innogy.cz</Text>
+   </Span>
+   <Span>
+    <Text> • hustá síť poboček</Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

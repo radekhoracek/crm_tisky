@@ -1,0 +1,27 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+  <ParamDef name="style" provided="true">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </ParamDef>
+ </DataDefinition>
+ <Container id="Content">
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>8.0pt</FontSize>
+     <FontFamily>Arial</FontFamily>
+    </SpanStyle>
+   </ParStyle>
+   <Height>25.0mm</Height>
+  </Style>
+  <ContainerPartRef>
+   <DataContent><![CDATA[$form.parameters.texty.BODY_CLEAN]]></DataContent>
+  </ContainerPartRef>
+ </Container>
+</ContainerPart>

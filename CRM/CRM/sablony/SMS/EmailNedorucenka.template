@@ -1,0 +1,112 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\energis\sablony\sms\forward.template">
+ <DataDefinition>
+  <ParamDef name="common" ref="\\innogy\datamodely\COMMON.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\COMMON_MHUB.mapping">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script></Script>
+  </ParamDef>
+  <ParamDef name="sms" ref="\\CRM\data\CRM.datamodel" dataSourceName="DATA" dataMappingRef="\\innogy\datamodely\email.mapping">
+   <Description></Description>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Script></Script>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <DocumentPartRef uri="\\innogy\modely\Dokument.model">
+   <Extensions>
+    <DocumentExtension id="DocumentContent">
+     <Section>
+      <Style parentName="sms"></Style>
+      <Container>
+       <Par>
+        <Style parentName="Text"></Style>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text>Vazeny zakazniku, snazili jsme se Vam do schranky </Text>
+         <Data>$sms.mail</Data>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text> </Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text>dorucit e-mail. Bohuzel doruceni se nezdarilo. Prosime, kontaktujte nas na bezplatne lince </Text>
+         <Data>$sms.cust_service_nr</Data>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text></Text>
+        </Span>
+        <Span>
+         <Style>
+          <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+          <FontSize>10500.0mpt</FontSize>
+          <FontFamily>SANS</FontFamily>
+          <TextColor>rgb(51,51,51)</TextColor>
+         </Style>
+         <Text>. Dekujeme, vase innogy</Text>
+        </Span>
+       </Par>
+      </Container>
+     </Section>
+    </DocumentExtension>
+   </Extensions>
+   <Param name="common">$common</Param>
+  </DocumentPartRef>
+ </Document>
+</RootPart>

@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<form>
+<header>
+<form_id>CRM148</form_id>
+<verze_alc>01</verze_alc>
+<template>F0C</template>
+<template_source></template_source>
+<kod_priloze></kod_priloze>
+<pdf_box></pdf_box>
+<from_campaign>X</from_campaign>
+<returned_post></returned_post>
+</header>
+<parameters>
+<BANKACCOUNT></BANKACCOUNT>
+<BANKACCOUNT_FIRST></BANKACCOUNT_FIRST>
+<BANKACCOUNT_SECOND></BANKACCOUNT_SECOND>
+<BANKCCOUNTCODE></BANKCCOUNTCODE>
+<BANKCCOUNTCODE_SALES></BANKCCOUNTCODE_SALES>
+<BANKCODE></BANKCODE>
+<BANKCODE_SALES></BANKCODE_SALES>
+<BANKNUMBER_SALES></BANKNUMBER_SALES>
+<BANKNUM_CODE_SALES></BANKNUM_CODE_SALES>
+<barcode>331190000003043305</barcode>
+<BASED_ON_PROCUR></BASED_ON_PROCUR>
+<BASED_ON_PROCUR_ANNOUCMENT>(na základě plných mocí za obchodníka innogy Energie, s.r.o.)</BASED_ON_PROCUR_ANNOUCMENT>
+<BASED_ON_PROCUR_STRING></BASED_ON_PROCUR_STRING>
+<BBP_DUE_DATE></BBP_DUE_DATE>
+<BBP_METH_PAYMENT></BBP_METH_PAYMENT>
+<BBP_PER></BBP_PER>
+<BBP_START_AMOUNT></BBP_START_AMOUNT>
+<BBP_TYPE></BBP_TYPE>
+<BBP_VARS></BBP_VARS>
+<BBP_VARS_LABEL></BBP_VARS_LABEL>
+<BEZ_ZASTOUPENI_SUZ></BEZ_ZASTOUPENI_SUZ>
+<BODY><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+<b>PŘEDMĚT SMLOUVY</b> – Výrobce se zavazuje dodat innogy elektřinu vyrobenou ve fotovoltaické elektrárně/výrobně Výrobce v odběrném a předávacím místě Výrobce (dále jen „OM“), ve kterém je Výrobce připojen k příslušné distribuční soustavě na hladině nízkého napětí, která je součástí elektrizační soustavy České republiky (dále „ES“), nespotřebovanou v OM nebo v rámci sdílení elektřiny (dále jen „Přetok“). innogy se zavazuje odebrat a zaplatit Výrobci za dodanou elektřinu cenu stanovenou innogy a převzít odpovědnost za odchylku v OM v období účinnosti Smlouvy při splnění sjednaných podmínek. Výrobce je/bude po dobu účinnosti této Smlouvy zároveň zákazníkem innogy na základě účinné smlouvy o sdružených službách dodávky elektřiny (dále „Sdružená smlouva“) pro dané OM, tzn. na základě takové smlouvy již byla nebo bude zahájena dodávka nejpozději v den účinnosti této Smlouvy. Výjimku tvoří situace předvídaná Sdruženou smlouvou, kdy dojde k přiměřenému posunu jejího termínu zahájení dodávky. V takovém případě může účinnost této Smlouvy předcházet účinnosti Sdružené smlouvy, u níž je nepochybné, že nastane, aniž by Výrobce uzavřel jinou smlouvu s jiným obchodníkem, nebo setrval v odběru u stávajícího obchodníka. V případě nesplnění těchto podmínek vč. podmínky přiměřenosti posunu termínu zahájení dodávky Sdružené smlouvy, je innogy oprávněna od této Smlouvy písemně odstoupit.<br /><br /><b>DODÁVKA ELEKTŘINY</b> – Převzetí Přetoků probíhá v souladu s Ceníkem výkupu, který je ke Smlouvě přiložen a tvoří její nedílnou součást. Výrobce potvrzuje, že byl s Ceníkem výkupu v dostatečném předstihu před uzavřením Smlouvy seznámen, porozuměl mu, jeho ustanovení mu byla vysvětlena a bez výhrad jej akceptuje. Výrobce se zavazuje Přetok přenechat innogy a převést na ni vlastnické právo k němu tak, aby byl prost jakýchkoli nároků třetích osob, v množství, čase a za podmínek uvedených ve Smlouvě a dále v kvalitě podle příslušných právních předpisů. Tím není dotčeno právo Výrobce na sdílení elektřiny podle energetického zákona („EZ“). innogy se zavazuje převzít Přetok v množství a za podmínek sjednaných ve Smlouvě. Výrobce se zavazuje, že po dobu platnosti a účinnosti Smlouvy nebude Přetoky vyrobené v daném OM poskytovat ani prodávat vícero smluvním obchodníkům či jiným vykupujícím subjektům.<br /><br /><b>VÝROBNA A MNOŽSTVÍ PŘETOKŮ</b> – Smlouvu lze sjednat pro výrobnu s maximálním výkonem nepřesahujícím 100 kW. innogy odebere Přetoky v okamžiku, kdy vzniknou, a to ve výši skutečně dodané elektřiny do ES v OM Výrobce. K tomuto okamžiku dochází bez dalšího k přechodu vlastnického práva k takové elektřině na innogy bez ohledu na její množství.<br /></p>
+</body>]]>
+</BODY>
+<BODY1><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+V případě plánované změny dodá Výrobce bez zbytečného odkladu upravené množství vyrobené elektřiny a Přetoků na e-mailovou adresu info@innogy.cz. Na výzvu innogy se Výrobce zavazuje případně poskytnout i podrobnější informace o časovém průběhu předpokládané výroby v průběhu kalendářního roku po kalendářních měsících. Přetok se měří měřicími zařízeními územně příslušného provozovatele distribuční soustavy instalovanými v OM. Nelze-li přesně zjistit množství Přetoků, stanoví jej provozovatel distribuční soustavy v souladu s platnými právními předpisy.<br /><br /><b>CENOVÉ PODMÍNKY</b> – Cena za Přetok je stanovena v Ceníku výkupu uvedeného produktu, který je zveřejněn na webu innogy.cz jako platný a účinný pro příslušné období. Zúčtovací období počíná TZVP nebo 1. 11. předchozího kalendářního roku a končí 31. 10. daného kalendářního roku. innogy vyúčtuje za Výrobce Přetok ve standardním režimu bez zbytečného odkladu po skončení zúčtovacího období po obdržení všech potřebných vstupních údajů o výrobě a poskytnutí níže uvedené nezbytné součinnosti ze strany Výrobce. innogy je oprávněna započíst proti plnění z tohoto vyúčtování případné pohledávky po lhůtě splatnosti za dodávky a služby ze strany innogy poskytnuté v souvislosti s touto Smlouvou a jinými smlouvami uzavřenými s innogy. Lhůta splatnosti vyúčtování nebude delší než 21 dní ode dne jeho vystavení a bude uvedena na vyúčtování. Výrobce se zavazuje provést kontrolu množství evidovaných Přetoků za uplynulý kalendářní měsíc a celkem za zúčtovací období, včetně kontroly simulace faktury a potvrzení její správnost (dále jen „podklady“), a to do 7 dnů od doručení výzvy. Potvrzením správnosti předložené simulace nebo marným uplynutím uvedené lhůty se podklady považují ze strany Výrobce za odsouhlasené pro účely vystavení vyúčtování. Způsob úhrady vyúčtování je po dobu trvání Smlouvy sjednán jako bezhotovostní na shora uvedený bankovní účet Výrobce. Strany prohlašují, že mezi sebou mají zvláštní vztah podle jiné související Sdružené smlouvy do daného OM, která má vliv na cenu plnění podle této Smlouvy. Ceník výkupu může být ze strany innogy jednostranně a v nezbytném rozsahu změněn či doplněn z důvodu změny legislativy, podstatné změny okolností, změn v nákladech innogy, měnových/kurzových změn, změn technických, makroekonomických nebo tržních důvodů na energetickém trhu (a jde-li o spotřebitele, z těchto uvedených důvodů, které jsou objektivní a nemají původ ve vůli innogy). innogy písemně (s možností využití e-mailové aj. elektronické komunikace) oznámí Výrobci plánovanou změnu Ceníku výkupu či smluvních podmínek nejpozději 30. den před plánovanou účinností s tím, že Výrobce je oprávněn v případě nesouhlasu Smlouvu písemně vypovědět ve lhůtě do 10. dne před plánovanou účinností změny, a to s účinky ke dni předcházejícímu dni plánované účinnosti změny.<br /><br /><b>UZAVŘENÍ, TRVÁNÍ A ZMĚNY SMLOUVY</b> – Smlouva je uzavřena na dobu neurčitou.<br /></p>
+</body>]]>
+</BODY1>
+<BODY2><![CDATA[<body xmlns="http://www.w3.org/1999/xhtml">
+<p style="margin-top:0pt;margin-bottom:0pt">
+Smlouva je uzavřena na základě písemné podepsané nabídky doručené Výrobci ze strany innogy („Nabídka“), kterou lze pouze bez výhrad přijmout, nebo odmítnout, a nelze v ní činit jakékoli změny kromě vyplnění individuálních proměnných údajů na označených místech. Smlouva nabývá platnosti dnem doručení podepsané/akceptované Smlouvy do innogy a účinnosti dnem TZVP, přičemž innogy je oprávněna sdělením zaslaným Výrobci datum TZVP jednostranně a přiměřeně změnit, pokud k tomu vznikne důvod spočívající v délce procesu změny obchodníka/vykupujícího subjektu, v neposkytnutí součinnosti předchozího obchodníka/vykupujícího subjektu, resp. smluvní vázanosti Výrobce k němu, ve změně okamžiku zprovoznění měřidla, příp. jiný podstatný ospravedlnitelný důvod.<br /><br />Tato Smlouva, bylo-li podle ní plněno, bez dalšího zaniká k poslednímu dni následujícího kalendářního měsíce po ukončení Sdružené smlouvy s innogy do stejného OM, pokud se Strany v odůvodněných případech písemně nedohodnou jinak (na takovou dohodu nevzniká právní nárok a každý případ podléhá individuálnímu posouzení innogy). Smlouvu lze ukončit formou písemné výpovědi podanou kteroukoli ze Stran, a to i bez uvedení důvodu. Výpovědní doba je tři měsíce a počíná běžet prvním dnem měsíce následujícího po jejím doručení druhé Straně. Smlouvu lze též ukončit vzájemnou dohodou k určenému dni, a to písemně nebo prostřednictvím monitorovaného telefonního hovoru. innogy je dále oprávněna písemně odstoupit v případě, že Výrobce přestane být vlastníkem nebo nájemcem OM, neuzavře nebo ukončí smlouvu o připojení nebo smlouvu o distribuci s provozovatelem distribuční soustavy nebo pokud je OM připojeno k lokální distribuční soustavě. Ukončením Smlouvy dochází bez dalšího k ukončení služby převzetí odpovědnosti za odchylku včetně ukončení registrace innogy v systému OTE, což Výrobce bere na vědomí.<br /><br /><b>OSTATNÍ UJEDNÁNÍ</b> – Má-li Výrobce s innogy uzavřenou Dohodu o převzetí odpovědnosti za odchylku a převzetí přetoků, tato bez dalšího zaniká okamžikem účinnosti této Smlouvy. Je-li, anebo stane-li se kterékoli ustanovení této Smlouvy neplatným, neúčinným či nevymahatelným, pak tato skutečnost nezpůsobí neplatnost, neúčinnost nebo nevymahatelnost jiných ustanovení Smlouvy za předpokladu, že tato ustanovení jsou oddělitelná od ostatního obsahu Smlouvy. Strany se zavazují bez zbytečného odkladu ustanovení stižené takovou vadou nahradit ustanovením svým obsahem a účelem nejbližším. Do doby takového nahrazení platí odpovídající úprava obecně závazných právních předpisů. Výrobce prohlašuje, že je oprávněn závazek pro dané OM uzavřít a jím uvedené údaje jsou pravdivé a úplné. V případě nepravdivosti tohoto prohlášení je innogy oprávněna ve lhůtě 30 dnů od zjištění této skutečnosti od Smlouvy odstoupit.<br /><br />Tato Smlouva může být ze strany innogy jednostranně a v nezbytném rozsahu změněna či doplněna z důvodu legislativních změn a tzv. podstatné změny okolností podle občanského zákoníku. Změna může proběhnout jednostranně písemnou formou tzv. ultimáta, kdy se stane závaznou marným uplynutím lhůty k výpovědi Smlouvy Výrobcem. Připouští se též nepřímé doplnění či změna souvisejících práv a povinností ze strany innogy s dopadem na předmět této Smlouvy na základě mezi Stranami uzavřené Sdružené smlouvy vč. Obchodních podmínek, Ceníku služeb či případných podružných obchodních podmínek, a to postupem tam sjednaným, který je obdobný postupu shora uvedenému, včetně možnosti výpovědi této Smlouvy v případě nesouhlasu se změnou.<br /><br />Otázky neupravené touto Smlouvou speciálně se řídí smluvní úpravou obsaženou v Obchodních podmínkách sdružených služeb dodávky elektřiny č. 07/2023 (dále „OP“) a v Ceníku služeb k Výrobcově platné Sdružené smlouvě pro OM obdobně s tím, že Výrobce je v postavení Zákazníka, a pokud taková úprava v OP či Ceníku služeb chybí, pak právní úpravou občanského zákoníku a EZ. Informace o zpracování osobních údajů vyžadované platnými právními předpisy, včetně jejich rozsahu a účelů zpracování, přehledu práv a povinností Výrobce a innogy a aktualizovaného seznamu zpracovatelů osobních údajů, jsou zveřejněny na webu innogy.cz.<br /></p>
+</body>]]>
+</BODY2>
+<CANCDATE></CANCDATE>
+<CB_BBP_A></CB_BBP_A>
+<CB_BBP_COLL></CB_BBP_COLL>
+<CB_BBP_PAYM_ORD></CB_BBP_PAYM_ORD>
+<CB_BBP_PER_M></CB_BBP_PER_M>
+<CB_BBP_PER_Q></CB_BBP_PER_Q>
+<CB_BBP_SIPO></CB_BBP_SIPO>
+<CB_COM_E></CB_COM_E>
+<CB_COM_P></CB_COM_P>
+<CB_CUSTCAT_B></CB_CUSTCAT_B>
+<CB_CUSTCAT_H>1</CB_CUSTCAT_H>
+<CB_FPAY></CB_FPAY>
+<CB_INV_A></CB_INV_A>
+<CB_INV_ACCOUNT></CB_INV_ACCOUNT>
+<CB_INV_B></CB_INV_B>
+<CB_INV_COLL></CB_INV_COLL>
+<CB_INV_DEP></CB_INV_DEP>
+<CB_I_TZD></CB_I_TZD>
+<CB_NO_TERMINATE></CB_NO_TERMINATE>
+<CB_N_TZD></CB_N_TZD>
+<CB_PROXY1></CB_PROXY1>
+<CB_PROXY2></CB_PROXY2>
+<CB_PROXY2_TERM></CB_PROXY2_TERM>
+<CB_PROXY3></CB_PROXY3>
+<CB_PROXY4_TERM></CB_PROXY4_TERM>
+<CB_PROXY5_TERM></CB_PROXY5_TERM>
+<CB_REASON_C>1</CB_REASON_C>
+<CB_REASON_N></CB_REASON_N>
+<CB_REASON_T></CB_REASON_T>
+<CB_R_TZD></CB_R_TZD>
+<CB_SZK_EMAIL>1</CB_SZK_EMAIL>
+<CB_SZK_INNO></CB_SZK_INNO>
+<CB_SZK_POSTA></CB_SZK_POSTA>
+<CB_TERMINATE_C>1</CB_TERMINATE_C>
+<CB_TERMINATE_S></CB_TERMINATE_S>
+<CB_ZZREG_OVERFLOWS></CB_ZZREG_OVERFLOWS>
+<COMMODITY></COMMODITY>
+<COMMODITY_DESCRIPTION></COMMODITY_DESCRIPTION>
+<COMMODITY_DESCRIPTION_I></COMMODITY_DESCRIPTION_I>
+<COMMODITY_DESCRIPTION_II></COMMODITY_DESCRIPTION_II>
+<COMMODITY_DESCRIPTION_III></COMMODITY_DESCRIPTION_III>
+<COMMODITY_DESCRIPTION_IV></COMMODITY_DESCRIPTION_IV>
+<COMMODITY_DESCRIPTION_IX></COMMODITY_DESCRIPTION_IX>
+<COMMODITY_DESCRIPTION_V></COMMODITY_DESCRIPTION_V>
+<COMMODITY_DESCRIPTION_VI></COMMODITY_DESCRIPTION_VI>
+<COMMODITY_DESCRIPTION_VII></COMMODITY_DESCRIPTION_VII>
+<COMMODITY_DESCRIPTION_VIII></COMMODITY_DESCRIPTION_VIII>
+<COMMODITY_DESCRIPTION_X></COMMODITY_DESCRIPTION_X>
+<COMMODITY_DESCRIPTION_XI></COMMODITY_DESCRIPTION_XI>
+<COMMODITY_DESCRIPTION_XII></COMMODITY_DESCRIPTION_XII>
+<COMMODITY_DESCRIPTION_XIII></COMMODITY_DESCRIPTION_XIII>
+<COMMODITY_DESCRIPTION_XV></COMMODITY_DESCRIPTION_XV>
+<COMMODITY_DESCRIPTION_XVI></COMMODITY_DESCRIPTION_XVI>
+<COMMODITY_UNIT></COMMODITY_UNIT>
+<CONTRACTDATE></CONTRACTDATE>
+<CONTRACT_REQ_END></CONTRACT_REQ_END>
+<CONTRACT_REQ_METER></CONTRACT_REQ_METER>
+<CONTRACT_START>01.04.2026</CONTRACT_START>
+<CONTRACT_START_DAY></CONTRACT_START_DAY>
+<CONTRACT_START_IJOIN></CONTRACT_START_IJOIN>
+<CONTRACT_START_INDIK></CONTRACT_START_INDIK>
+<CONTRACT_START_MONTH></CONTRACT_START_MONTH>
+<CONTRACT_START_YEAR></CONTRACT_START_YEAR>
+<CONTRNUMBER></CONTRNUMBER>
+<CONTRVALIDFROM></CONTRVALIDFROM>
+<CONTRVALID_M_DAY></CONTRVALID_M_DAY>
+<CONTSTART_MINUS1></CONTSTART_MINUS1>
+<CONTSTART_MINUS30></CONTSTART_MINUS30>
+<CONTSTART_ZSJ></CONTSTART_ZSJ>
+<CSADDRESS></CSADDRESS>
+<CSSECTION>Úsek kontaktního centra</CSSECTION>
+<CUSTADDRESS>Karla Čapka 284, 250 75 Káraný</CUSTADDRESS>
+<CUSTADDRESS1>Karla Čapka 284</CUSTADDRESS1>
+<CUSTADDRESS2>250 75 Káraný</CUSTADDRESS2>
+<CUSTBDATEIC>29.06.1946</CUSTBDATEIC>
+<CUSTBIRTHDATE>29.06.1946</CUSTBIRTHDATE>
+<CUSTCATEGORY></CUSTCATEGORY>
+<CUSTCENTER>Zákaznické centrum skupiny RWE</CUSTCENTER>
+<CUSTCITY>Káraný</CUSTCITY>
+<CUSTCITYPART>Káraný</CUSTCITYPART>
+<CUSTCOMPCITY></CUSTCOMPCITY>
+<CUSTCOMPIC></CUSTCOMPIC>
+<CUSTCOMPNAME></CUSTCOMPNAME>
+<CUSTCOMPPOSTALCODE></CUSTCOMPPOSTALCODE>
+<CUSTCOMPSTREET></CUSTCOMPSTREET>
+<CUSTCOMPSTRNUMBER></CUSTCOMPSTRNUMBER>
+<CUSTCOUNTRY></CUSTCOUNTRY>
+<CUSTDIC></CUSTDIC>
+<CUSTEINVOICE></CUSTEINVOICE>
+<CUSTEMAIL>petra.dvorakova2@innogy.cz</CUSTEMAIL>
+<CUSTIC></CUSTIC>
+<CUSTLOG24></CUSTLOG24>
+<CUSTMOBTEL>+420735156114</CUSTMOBTEL>
+<CUSTNAME>Petr Douda</CUSTNAME>
+<CUSTNAME2></CUSTNAME2>
+<CUSTNUMB>9510280149</CUSTNUMB>
+<CUSTPERSCARDID></CUSTPERSCARDID>
+<CUSTPERSCITY>Káraný</CUSTPERSCITY>
+<CUSTPERSIC></CUSTPERSIC>
+<CUSTPERSNAME>Petr Douda</CUSTPERSNAME>
+<CUSTPERSPOSTALCODE>250 75</CUSTPERSPOSTALCODE>
+<CUSTPERSSTREET>Karla Čapka</CUSTPERSSTREET>
+<CUSTPERSSTRNUMBER>284</CUSTPERSSTRNUMBER>
+<CUSTPEVTEL>+420326995771</CUSTPEVTEL>
+<CUSTPOSTALCODE>250 75</CUSTPOSTALCODE>
+<CUSTPRIOEMAIL>petra.dvorakova2@innogy.cz</CUSTPRIOEMAIL>
+<CUSTPRIOTEL>+420735156114</CUSTPRIOTEL>
+<CUSTPROXY></CUSTPROXY>
+<CUSTRC></CUSTRC>
+<CUSTREGISTER></CUSTREGISTER>
+<CUSTSTAV24></CUSTSTAV24>
+<CUSTSTREET>Karla Čapka</CUSTSTREET>
+<CUSTSTRNUMBER>284</CUSTSTRNUMBER>
+<CUSTSTRNUMBER1>284</CUSTSTRNUMBER1>
+<CUSTSTRNUMBER2></CUSTSTRNUMBER2>
+<CUSTSZK>YP_EML</CUSTSZK>
+<CUSTTEL1>735 156 114</CUSTTEL1>
+<CUSTTEL2></CUSTTEL2>
+<CUSTTITLELET>Vážený pane Doudo</CUSTTITLELET>
+<CUSTTITLELETCOM>Vážený pane Doudo,</CUSTTITLELETCOM>
+<CUSTTYPE>H</CUSTTYPE>
+<DATE>10.03.2026</DATE>
+<DATE_CUST></DATE_CUST>
+<DATE_SAL>10.03.2026</DATE_SAL>
+<DIST_CHANNEL></DIST_CHANNEL>
+<DOC_ID_BARCODE>331190000003043305</DOC_ID_BARCODE>
+<DPI_CONTRACT_END></DPI_CONTRACT_END>
+<EYC></EYC>
+<EYCK></EYCK>
+<IBANCODE_SALES></IBANCODE_SALES>
+<INCACCBANK></INCACCBANK>
+<INCACCNO></INCACCNO>
+<INV_ACCOUNT_LABEL></INV_ACCOUNT_LABEL>
+<INV_A_LABEL></INV_A_LABEL>
+<INV_B_LABEL></INV_B_LABEL>
+<INV_COLL_LABEL></INV_COLL_LABEL>
+<INV_DEP_LABEL></INV_DEP_LABEL>
+<INV_OUTSTANDING></INV_OUTSTANDING>
+<INV_OVERPAYMENT></INV_OVERPAYMENT>
+<ITEM_TYPE>ZQ15</ITEM_TYPE>
+<KOD_RWE></KOD_RWE>
+<LICENCENO></LICENCENO>
+<LOGO></LOGO>
+<MEDIATOR></MEDIATOR>
+<METPROD></METPROD>
+<MIDDLEMAN>Conectart a.s.</MIDDLEMAN>
+<MIDD_INVISIBLE></MIDD_INVISIBLE>
+<OBOR></OBOR>
+<OFFERVALIDTO></OFFERVALIDTO>
+<OPPORTUNITY></OPPORTUNITY>
+<OPT_CP_REASON></OPT_CP_REASON>
+<OPT_FINCHANNEL></OPT_FINCHANNEL>
+<OPT_LABEL></OPT_LABEL>
+<OPT_NUMB></OPT_NUMB>
+<ORDER_CREATE></ORDER_CREATE>
+<ORDER_NUM></ORDER_NUM>
+<OUTACCBANK></OUTACCBANK>
+<OUTACCNO></OUTACCNO>
+<PODPIS></PODPIS>
+<PODPIS1></PODPIS1>
+<PODPIS2></PODPIS2>
+<PODPIS3></PODPIS3>
+<PODPIS4></PODPIS4>
+<PODPIS5></PODPIS5>
+<POSS_TERM_DATE></POSS_TERM_DATE>
+<PREMADDRESS>K. Čapka 284, 250 75 Káraný</PREMADDRESS>
+<PREMADDRESS1>K. Čapka 284</PREMADDRESS1>
+<PREMADDRESS2>250 75 Káraný</PREMADDRESS2>
+<PREMADDRESS3>Káraný, K. Čapka 284, 250 75</PREMADDRESS3>
+<PREMADDRESS3_E></PREMADDRESS3_E>
+<PREMADDRESS3_G></PREMADDRESS3_G>
+<PREMADR>K. Čapka 284, 250 75 Káraný</PREMADR>
+<PREMCITY>Káraný</PREMCITY>
+<PREMCITYPART>Káraný</PREMCITYPART>
+<PREMEAN>859182400611612390</PREMEAN>
+<PREMEIC>859182400611612390</PREMEIC>
+<PREMEIC_EGD></PREMEIC_EGD>
+<PREMEXT>859182400611612390</PREMEXT>
+<PREMFLAT></PREMFLAT>
+<PREMFLOOR>RD</PREMFLOOR>
+<PREMFLOOR_FLAT>RD</PREMFLOOR_FLAT>
+<PREMKU>Káraný</PREMKU>
+<PREMKUPC>217 / 3</PREMKUPC>
+<PREMKU_PC>parc.217 / 3</PREMKU_PC>
+<PREMLABEL></PREMLABEL>
+<PREMLOC_CB_B></PREMLOC_CB_B>
+<PREMLOC_CB_P></PREMLOC_CB_P>
+<PREMLOC_CB_R>1</PREMLOC_CB_R>
+<PREMNUMBER>9300078869</PREMNUMBER>
+<PREMNUMBER_E></PREMNUMBER_E>
+<PREMNUMBER_G></PREMNUMBER_G>
+<PREMPOSTALCODE>250 75</PREMPOSTALCODE>
+<PREMSPECIFY></PREMSPECIFY>
+<PREMSTREET>K. Čapka</PREMSTREET>
+<PREMSTRNUMBER>284</PREMSTRNUMBER>
+<PREMSTRNUMBER1>284</PREMSTRNUMBER1>
+<PREMSTRNUMBER2></PREMSTRNUMBER2>
+<PREMTEL></PREMTEL>
+<PREMVBSAR>0003</PREMVBSAR>
+<PREMVBSARTTXT>Rodinný dům</PREMVBSARTTXT>
+<PREVPRODGROUP></PREVPRODGROUP>
+<PREVSUPPL></PREVSUPPL>
+<PRICELIST></PRICELIST>
+<PRICELISTTEXT></PRICELISTTEXT>
+<PRICELISTVALIDFROM></PRICELISTVALIDFROM>
+<PRICELISTVALIDFROM_M></PRICELISTVALIDFROM_M>
+<PRICELISTVALIDITY></PRICELISTVALIDITY>
+<PRICELISTVALIDTO></PRICELISTVALIDTO>
+<PRILOHA1></PRILOHA1>
+<PRILOHA2></PRILOHA2>
+<PRINT_FROM_BP></PRINT_FROM_BP>
+<PRODCODE></PRODCODE>
+<PRODGROUP>innogy Výkup</PRODGROUP>
+<PROMO_CODE></PROMO_CODE>
+<REASON></REASON>
+<REGISTER1>Městský soud v Praze, sp.zn. C 220583</REGISTER1>
+<SALESACCOUNTNO>17231083/0300</SALESACCOUNTNO>
+<SALESADDRESS>Limuzská 3135/12, 100 00 Praha 10</SALESADDRESS>
+<SALESADDRESS1>Limuzská 3135/12</SALESADDRESS1>
+<SALESADDRESS2>100 00 Praha 10</SALESADDRESS2>
+<SALESADDRESSF>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SALESADDRESSF>
+<SALESALL>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, IČO: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALESALL>
+<SALESCITY>Praha 10</SALESCITY>
+<SALESCODE></SALESCODE>
+<SALESCODE_NAME></SALESCODE_NAME>
+<SALESDIC>CZ49903209</SALESDIC>
+<SALESIC>49903209</SALESIC>
+<SALESNAME>innogy Energie, s.r.o.</SALESNAME>
+<SALESPOSTALCODE>100 00</SALESPOSTALCODE>
+<SALESREGISTER>Městský soud v Praze, sp.zn. C 220583</SALESREGISTER>
+<SALESREGISTER1>Městský soud v Praze</SALESREGISTER1>
+<SALESREGISTER2>sp.zn. C 220583</SALESREGISTER2>
+<SALESROLE1>předseda představenstva</SALESROLE1>
+<SALESROLE2>člen představenstva</SALESROLE2>
+<SALESSIGN1></SALESSIGN1>
+<SALESSIGN2></SALESSIGN2>
+<SALESSTREET>Limuzská</SALESSTREET>
+<SALESSTRNUMBER>3135/12</SALESSTRNUMBER>
+<SALES_ID>ENE</SALES_ID>
+<SALES_PART_I>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SALES_PART_I>
+<SALES_PART_II>IČO: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALES_PART_II>
+<SALES_PART_III>innogy Energie, s.r.o., Plynární 2748/6, 702 00 Ostrava - Moravská Ostrava</SALES_PART_III>
+<SALES_POM>(v dokumentu jako „innogy”)</SALES_POM>
+<SIPO></SIPO>
+<SIPO_LABEL></SIPO_LABEL>
+<SUPPL1>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SUPPL1>
+<SUPPLDIC>CZ49903209</SUPPLDIC>
+<SUPPLIC>49903209</SUPPLIC>
+<TEMPL_CODE>F0C</TEMPL_CODE>
+<TEMPL_DESCRIPTION>FVE - Smlouva o výkupu FVE</TEMPL_DESCRIPTION>
+<TEMPL_PDF>CRM148</TEMPL_PDF>
+<TEMPL_VER>_01</TEMPL_VER>
+<TEXT_VAR></TEXT_VAR>
+<USERNAME>Bc. Jana Quisová, ředitel úseku Kontaktního centra</USERNAME>
+<USERPROFILE>ZUTIL_IC_001</USERPROFILE>
+<USE_PREM></USE_PREM>
+<VOP_VER></VOP_VER>
+<WHERE>Ostrava</WHERE>
+<WHERE_6P>Ostravě</WHERE_6P>
+<WHERE_CUST></WHERE_CUST>
+<WHERE_SAL>Praha</WHERE_SAL>
+<ZCONTPLN2></ZCONTPLN2>
+<ZEPREI_AB></ZEPREI_AB>
+<ZPRINTED></ZPRINTED>
+<ZPUS_UZAV>08</ZPUS_UZAV>
+<ZTVOP_NEXT></ZTVOP_NEXT>
+<ZZREG_AMOUNT_DELIVERED_EE>1,000</ZZREG_AMOUNT_DELIVERED_EE>
+<ZZREG_AMOUNT_PRODUCED_EE>1,000</ZZREG_AMOUNT_PRODUCED_EE>
+<ZZREG_POWER_OUTPUT>1,000</ZZREG_POWER_OUTPUT>
+<ZZREG_PRODUCTION_TYPE>Fotovoltaická</ZZREG_PRODUCTION_TYPE>
+<ZZVOP_VERZE_NEXT></ZZVOP_VERZE_NEXT>
+<ADD_BARCODE>00</ADD_BARCODE>
+</parameters>
+</form>

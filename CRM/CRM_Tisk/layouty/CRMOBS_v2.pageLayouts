@@ -1,0 +1,12 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DefaultPageLayout parentRef="layouty\CRMOBS_FirstPage.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="KodRwe">
+   <Left distance="377668.0mpt" anchorSide="same"></Left>
+   <Top distance="822613.0mpt" anchorSide="same"></Top>
+   <Right distance="39025.0mpt" anchorSide="same"></Right>
+   <Bottom distance="6237.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

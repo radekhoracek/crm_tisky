@@ -1,0 +1,65 @@
+<PageLayouts xmlns="urn:kwsoft:mtext:tonic:dom">
+ <First parentRef="layouty\Logo.pageLayout">
+  <PageSize name="A4"></PageSize>
+  <Landscape>false</Landscape>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="9.84cm" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62646.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Misto">
+   <Left distance="234707.0mpt" anchorSide="same"></Left>
+   <Top distance="263622.0mpt" anchorSide="same"></Top>
+   <Right distance="182553.0mpt" anchorSide="same"></Right>
+   <Bottom distance="563811.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Datum">
+   <Left distance="412725.0mpt" anchorSide="same"></Left>
+   <Top distance="263622.0mpt" anchorSide="same"></Top>
+   <Right distance="56692.0mpt" anchorSide="same"></Right>
+   <Bottom distance="563811.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="AdresaPrijemce">
+   <Left distance="314645.0mpt" anchorSide="same"></Left>
+   <Top distance="150234.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="606616.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="AddressBarcode">
+   <Left distance="314646.0mpt" anchorSide="same"></Left>
+   <Top distance="134078.0mpt" anchorSide="same"></Top>
+   <Right distance="56692.0mpt" anchorSide="same"></Right>
+   <Bottom distance="691654.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Paticka">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="110551.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="Zprostredkovatel">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="812409.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="16441.0mpt" anchorSide="same"></Bottom>
+  </Region>
+  <Region name="PatickaLogo">
+   <Left distance="484724.0mpt" anchorSide="same"></Left>
+   <Top distance="789448.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="29764.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </First>
+ <DefaultPageLayout>
+  <PageSize name="A4"></PageSize>
+  <RendererMetadata></RendererMetadata>
+  <Region name="Body">
+   <Left distance="70866.0mpt" anchorSide="same"></Left>
+   <Top distance="56692.0mpt" anchorSide="same"></Top>
+   <Right distance="56693.0mpt" anchorSide="same"></Right>
+   <Bottom distance="62363.0mpt" anchorSide="same"></Bottom>
+  </Region>
+ </DefaultPageLayout>
+</PageLayouts>

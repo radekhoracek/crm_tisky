@@ -1,0 +1,22 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Container>
+  <Style>
+   <VerticalPosition>last</VerticalPosition>
+  </Style>
+  <Par>
+   <Style parentName="Paticka">
+    <Align>right</Align>
+   </Style>
+   <Span>
+    <Style>
+     <FontStyle>bold</FontStyle>
+    </Style>
+    <Text>innogy</Text>
+   </Span>
+   <Span>
+    <Text> / Powered by MVM</Text>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

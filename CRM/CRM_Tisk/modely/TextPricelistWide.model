@@ -1,0 +1,17 @@
+<SectionPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style>
+   <ParStyle>
+    <SpanStyle>
+     <FontSize>7.0pt</FontSize>
+    </SpanStyle>
+   </ParStyle>
+  </Style>
+  <ContainerPartRef>
+   <DataContent><![CDATA[$form.parameters.texty.PRICELISTTEXT]]></DataContent>
+  </ContainerPartRef>
+ </Container>
+</SectionPart>

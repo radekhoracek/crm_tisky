@@ -1,0 +1,60 @@
+<RootPart xmlns="urn:kwsoft:mtext:tonic:dom" id="\library\Campaign\sablony\CRM_001.template">
+ <DataDefinition>
+  <ParamDef name="campaign" ref="\\CRM\data\campaign.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\campaign.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <ParamDef name="months" ref="\\CRM\data\months.datamodel" dataSourceName="DATA" dataMappingRef="\\CRM\data\campaingMonths.mapping" constantDataRef="">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+ </DataDefinition>
+ <ModificationRights>
+  <Allowed>
+   <ModificationRight role="_EVERYONE_" operations="INPUT"></ModificationRight>
+  </Allowed>
+  <Denied></Denied>
+ </ModificationRights>
+ <Document>
+  <OutputSettings staple="false">
+   <Parameters>
+    <Parameter>
+     <Name type="string"><![CDATA['PRINT_ATTACHMENT_1']]></Name>
+     <Expression><![CDATA[$campaign.Customer.MetadataCustomer.ATTACHMENT_NAME_1]]></Expression>
+    </Parameter>
+    <Parameter>
+     <Name type="string"><![CDATA['PRINT_ATTACHMENT_2']]></Name>
+     <Expression><![CDATA[$campaign.Customer.MetadataCustomer.ATTACHMENT_NAME_2]]></Expression>
+    </Parameter>
+   </Parameters>
+   <DataDefinition></DataDefinition>
+   <RendererMetadata></RendererMetadata>
+   <UserData></UserData>
+  </OutputSettings>
+  <DocumentPart>
+   <ForEach><![CDATA[$campaign.Customer]]></ForEach>
+   <DataDefinition></DataDefinition>
+   <DocumentPart>
+    <ForEach><![CDATA[$Customer.form]]></ForEach>
+    <DataDefinition></DataDefinition>
+    <DocumentPartRef uri="modely\Dokument.model">
+     <Extensions>
+      <DocumentExtension id="DocumentContent">
+       <DocumentPartRef>
+        <DataUri><![CDATA[$form.header.template_path]]></DataUri>
+        <Param name="form">$form</Param>
+       </DocumentPartRef>
+      </DocumentExtension>
+     </Extensions>
+     <Param name="common">$form.COMMON</Param>
+    </DocumentPartRef>
+   </DocumentPart>
+   <DocumentPartRef uri="modely\CrmAttachments.model">
+    <VisibleIf><![CDATA[$Customer.MetadataCustomer.ATTACHMENTS.ITEM.instanceCount() > 0]]></VisibleIf>
+    <Param name="Customer">$campaign.Customer</Param>
+   </DocumentPartRef>
+  </DocumentPart>
+ </Document>
+</RootPart>

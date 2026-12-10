@@ -1,0 +1,248 @@
+<DocumentPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+  </ParamDef>
+  <DataNodeDef name="osoba">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Script><![CDATA[$form.parameters.CUSTPERSNAME + "" + $form.parameters.CUSTCOMPNAME]]></Script>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+  <DataNodeDef name="odbernaMista">
+   <Description></Description>
+   <Input text-prefix="" text-suffix=""></Input>
+   <Output text-prefix="" text-suffix=""></Output>
+   <Subtype></Subtype>
+   <Validation validation-type="any_value" operator="any" allow-empty-value="true">
+    <Values></Values>
+   </Validation>
+  </DataNodeDef>
+ </DataDefinition>
+ <Section>
+  <Style>
+   <PageLayouts parentRef="layouty\CRM082_v14.pageLayouts"></PageLayouts>
+  </Style>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Logo</RegionRef>
+   </Style>
+   <Image uri="mtx://innogy/grafika/loga/innogy-logo-black.svg">
+    <Style>
+     <FillContainerWidth>true</FillContainerWidth>
+     <FillContainerHeight>true</FillContainerHeight>
+    </Style>
+   </Image>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>NadpisFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>12.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>DOHODA </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontSize>10.0pt</FontSize>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>O SJEDNÁNÍ DOPLŇKOVÉ SLUŽBY INVESTOR</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <Border>
+      <Bottom width="0.2cm" color="rgb(0,0,0)" style="none"></Bottom>
+     </Border>
+    </Style>
+    <Span>
+     <Style>
+      <FontSize>8.0pt</FontSize>
+      <FontStyle></FontStyle>
+     </Style>
+     <Text> </Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>Obchodnik</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\SALES_v02.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+  </StaticContainer>
+  <Container>
+   <Style>
+    <RegionRef>Body</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\part\CBCUSTCAT_v01.model">
+    <Param name="form" type="datanoderef">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+     <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Sjednané podmínky pro úhradu PŘEDPLATNÉHO za spotřebu elektřiny / plynu v místě spotřeby</Text>
+    </Span>
+   </Par>
+   <ContainerPartRef uri="modely\part\PREM_v02.model">
+    <Param name="form">$form</Param>
+   </ContainerPartRef>
+   <Par>
+    <Style>
+     <SpaceAfter resolution="combine">0.05cm</SpaceAfter>
+    </Style>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>Podmínky doplňkové služby INVESTOR:</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Poskytování doplňkové služby Investor se řídí Obchodními podmínkami a Podmínkami doplňkové služby Investor.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Po dobu čerpání doplňkové služby nehradí Zákazník innogy zálohové platby za dodávku komodity. V případě ukončení poskytování doplňkové služby při pokračujícím smluvním vztahu, stanoví innogy Zákazníkovi zálohové platby a oznámí mu je sjednaným způsobem.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Doplňková služba je sjednána na dobu neurčitou, lze ji kdykoliv vypovědět bez sankcí a dodatečných podmínek. V takovém případě je služba ukončena k datu nejbližšího následujícího řádného vyúčtování.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Zákazník může požádat o ukončení poskytování služby i zpětně, k datu posledního řádného vyúčtování. V takovém případě je poskytnutí slevy omezeno.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Neuhrazení předepsaného Předplatného řádně a včas je důvodem pro okamžité ukončení poskytování doplňkové služby Investor. Na tento krok je Zákazník ze strany innogy písemně upozorněn v zaslaném rozpisu záloh na následující období.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Výše poskytované slevy je stanovena ceníkem služeb platným pro příslušnou produktovou řadu.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Poměr spotřeb pro období se slevou a beze slevy bude stanoven lineárně, podle poměru počtu dní připadajících na tato období v době trvání řádného zúčtovacího období.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Pokud Zákazník v průběhu poskytování služby Investor sjedná změnu produktu, je pro účely stanovení podílu spotřeby pro jednotlivé produkty uvažováno s průběhem spotřeby dle typových diagramů dodávky.</Text>
+    </Span>
+   </Par>
+   <Par>
+    <Style>
+     <SpaceBefore resolution="combine">0.5cm</SpaceBefore>
+    </Style>
+    <Span>
+     <Text>Čerpání doplňkových služeb Zákazníkem není podmínkou pro naplnění předmětu Smlouvy o sdružených službách dodávky komodity, proto se při změně výše poskytované slevy právo Zákazníka na odstoupení od Smlouvy neuplatní.</Text>
+    </Span>
+   </Par>
+   <Container>
+    <Style>
+     <VerticalPosition>last</VerticalPosition>
+    </Style>
+    <ContainerPartRef uri="modely\FormularPodpisy_v3_2026.model">
+     <Param name="form" type="datanoderef">$form</Param>
+    </ContainerPartRef>
+   </Container>
+  </Container>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVpravoFormular</RegionRef>
+   </Style>
+   <ContainerPartRef uri="modely\PatickaLogoPoweredByMvn.model"></ContainerPartRef>
+  </StaticContainer>
+  <StaticContainer>
+   <Style>
+    <RegionRef>PatickaVlevoFormular</RegionRef>
+   </Style>
+   <Par>
+    <Style parentName="Paticka"></Style>
+    <Span>
+     <Text>Jsme tu pro Vás: </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>800 11 33 55</Text>
+    </Span>
+    <Span>
+     <Text> • </Text>
+    </Span>
+    <Span>
+     <Style>
+      <FontStyle>bold</FontStyle>
+     </Style>
+     <Text>www.innogy.cz</Text>
+    </Span>
+    <Span>
+     <Text> • hustá síť poboček</Text>
+    </Span>
+   </Par>
+  </StaticContainer>
+  <SectionPartRef uri="modely\IdentifikaceFormulare_v2.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+  <SectionPartRef uri="modely\Barcode.model">
+   <Param name="form" type="datanoderef">$form</Param>
+  </SectionPartRef>
+ </Section>
+ <DocumentPartRef uri="modely\CRM057_texty.model"></DocumentPartRef>
+</DocumentPart>

@@ -1,0 +1,16 @@
+<PageLayoutsGuidelines>
+ <DefaultPageLayout>
+  <Guidelines>
+   <Guideline position="70866" type="horizontal">
+    <AttachedIds>
+     <AttachedId>1</AttachedId>
+     <AttachedId>2</AttachedId>
+     <AttachedId>11</AttachedId>
+     <AttachedId>3</AttachedId>
+     <AttachedId>12</AttachedId>
+     <AttachedId>0</AttachedId>
+    </AttachedIds>
+   </Guideline>
+  </Guidelines>
+ </DefaultPageLayout>
+</PageLayoutsGuidelines>

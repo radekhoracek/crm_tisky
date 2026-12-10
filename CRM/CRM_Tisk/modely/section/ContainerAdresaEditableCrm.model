@@ -1,0 +1,45 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container>
+  <Style parentName="ContainerCrmAdresa">
+   <VerticalPosition>last</VerticalPosition>
+  </Style>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.CORNAME">
+     <Style parentName="AllowInput">
+      <MaxLength>100</MaxLength>
+     </Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.CORADDRESS1">
+     <Style parentName="AllowInput"></Style>
+    </InlineField>
+   </Span>
+  </Par>
+  <Par>
+   <Span>
+    <Style>
+     <FontSize>8.0pt</FontSize>
+    </Style>
+    <Text></Text>
+    <InlineField dataNode="$form.parameters.CORADDRESS2">
+     <Style parentName="AllowInput"></Style>
+    </InlineField>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

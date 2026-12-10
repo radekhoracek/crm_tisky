@@ -1,0 +1,171 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Container id="KontejnerDuvodSjednaniSmlouvy">
+  <Style>
+   <Margin top="0.2cm" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+  </Style>
+  <Par>
+   <Style parentName="OdstavecNadpisCrmobs"></Style>
+   <Span>
+    <Text>Důvod sjednání Smlouvy:</Text>
+   </Span>
+  </Par>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>393048.0mpt</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs">
+    <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+    <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+    <SpaceBefore resolution="combine">0.1cm</SpaceBefore>
+   </Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CB_REASON_N">
+         <Style parentName="CheckboxCrmobs">
+          <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Margin>
+          <Padding top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.0mpt"></Padding>
+          <SpaceBefore resolution="combine">0.0cm</SpaceBefore>
+          <SpaceAfter resolution="combine">0.0cm</SpaceAfter>
+         </Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>Nový výkup</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore"></Style>
+        <InlineField dataNode="$form.parameters.CB_REASON_T">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>Změna Výrobce (přepis)</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel">
+         <FontStyle>superscript</FontStyle>
+        </Style>
+        <Text></Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore"></Style>
+        <InlineField dataNode="$form.parameters.CB_REASON_C">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>Změna vykupujícího </Text>
+       </Span>
+       <Span>
+        <Text>–</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>smlouvu s původním vykupujícím</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Style parentName="InputArea"></Style>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.PREVSUPPL"></InlineField>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+  <Table>
+   <Columns>
+    <Column>
+     <Style>
+      <ColumnWidth>8.0cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>1.5cm</ColumnWidth>
+     </Style>
+    </Column>
+    <Column>
+     <Style>
+      <ColumnWidth>auto</ColumnWidth>
+     </Style>
+    </Column>
+   </Columns>
+   <Style parentName="FormCrmobs"></Style>
+   <Row>
+    <Cell>
+     <Container>
+      <Par></Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <Text> ukončí:</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+    <Cell>
+     <Container>
+      <Par>
+       <Span>
+        <InlineField dataNode="$form.parameters.CB_TERMINATE_C">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>Výrobce</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore"></Style>
+        <InlineField dataNode="$form.parameters.CB_TERMINATE_S">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>innogy</Text>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxSpaceBefore"></Style>
+        <InlineField dataNode="$form.parameters.CB_NO_TERMINATE">
+         <Style parentName="CheckboxCrmobs"></Style>
+        </InlineField>
+       </Span>
+       <Span>
+        <Style parentName="CheckboxLabel"></Style>
+        <Text>bez ukončení z vůle Výrobce</Text>
+       </Span>
+      </Par>
+     </Container>
+    </Cell>
+   </Row>
+  </Table>
+ </Container>
+</ContainerPart>

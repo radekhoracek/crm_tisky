@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><Campaign>
+<MetadataCampaign>
+<COMPANY/>
+<COMMODITY/>
+<SEGMENT/>
+<DOCUMENT_TYPE/>
+<NUMBER_OF_COLLECTIONS>4 </NUMBER_OF_COLLECTIONS>
+<NUMBER_OF_DOCUMENTS>28 </NUMBER_OF_DOCUMENTS>
+<NUMBER_OF_PAGES/>
+<NUMBER_OF_SHEETS/>
+<NUMBER_OF_ATTACHMENTS>4 </NUMBER_OF_ATTACHMENTS>
+<MAIL_DELIVERY_OPTION/>
+<SAP_BATCH_ID>DM-20241024-102035-890-CRT-72-KADEL_C-00036290-00001-CCM_2410_DM_RF_EE_Start15_dodat+sleva_CP</SAP_BATCH_ID>
+<ATTACHMENTS>
+<ITEM>
+<NAME>EE_CEN_STA15_240701_DOM_CEZ.pdf</NAME></ITEM>
+<ITEM>
+<NAME>EE_CEN_STA15_240701_DOM_EGD.pdf</NAME></ITEM>
+<ITEM>
+<NAME>EE_CEN_STA15_240701_DOM_PRE.pdf</NAME></ITEM>
+<ITEM>
+<NAME>EE_CSL_STA15_241001_DOM.pdf</NAME></ITEM>
+</ATTACHMENTS>
+</MetadataCampaign>
+<Customer>
+<MetadataCustomer>
+<NUMBER>9510386809</NUMBER>
+<CORNAME>Daniela Líkařová</CORNAME>
+<NAME2/>
+<CORSTREET>Bílá</CORSTREET>
+<CORSTREET_NUM1>517/17</CORSTREET_NUM1>
+<CORSTREET_NUM2/>
+<STRNUMBER>517/17</STRNUMBER>
+<CORPOSTALCODE>25101</CORPOSTALCODE>
+<CORCITY>Říčany</CORCITY>
+<CITYPART/>
+<ADDRESS>Bílá 517/17, 251 01 Říčany</ADDRESS>
+<ADDRESS1>Bílá 517/17</ADDRESS1>
+<ADDRESS2>251 01 Říčany</ADDRESS2>
+<CORCOUNTRY>CZ</CORCOUNTRY>
+<BIRTHDATE>26.09.1952</BIRTHDATE>
+<IC/>
+<COLLECTION_ID>00001</COLLECTION_ID>
+<ATTACHMENT_NAME_1>OBALKA1</ATTACHMENT_NAME_1>
+<ATTACHMENT_NAME_2>NENI2</ATTACHMENT_NAME_2>
+<ATTACHMENT_NAME_3>EE_CEN_STA15_240701_DOM_PRE.pdf</ATTACHMENT_NAME_3>
+<ATTACHMENT_NAME_4>EE_CSL_STA15_241001_DOM.pdf</ATTACHMENT_NAME_4>
+</MetadataCustomer>
+
+<form>
+<header>
+<form_id>CRM082</form_id>
+<verze_alc>11</verze_alc>
+<template>DP6</template>
+<template_source/>
+<kod_priloze/>
+<pdf_box/>
+</header>
+<parameters>
+<BANKACCOUNT/>
+<BANKACCOUNT_FIRST/>
+<BANKACCOUNT_SECOND/>
+<BANKCCOUNTCODE/>
+<BANKCCOUNTCODE_SALES>000000-0066443322 (0300)</BANKCCOUNTCODE_SALES>
+<BANKCODE/>
+<BANKCODE_SALES/>
+<BANKNUMBER_SALES/>
+<BANKNUM_CODE_SALES/>
+<barcode>*321000000000145467*</barcode>
+<BBP_DUE_DATE/>
+<BBP_METH_PAYMENT/>
+<BBP_PER/>
+<BBP_START_AMOUNT/>
+<BBP_TYPE/>
+<BBP_VARS/>
+<BBP_VARS_LABEL/>
+<BODY>&lt;body xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;p style="margin-top:0pt;margin-bottom:0pt"&gt;
+Individuální sleva je poskytována pouze z obchodní složky ceny elektřiny (tj. z ceny za dodávku silové elektřiny) uvedené v Ceníku, a to ve výše popsaném rozsahu, nejdříve však od data vystavení tohoto Potvrzení o přiznání individuální slevy. Sleva se neaplikuje na platby za službu distribuční soustavy a ostatní regulované služby, ani na platby daní a poplatků s dodávkou komodity spojené.&lt;br /&gt;&lt;br /&gt;Výše a doba poskytované slevy je Obchodníkem Zákazníkovi individuálně přiznána na základě nediskriminačních kritérií s přihlédnutím k jeho individuální tržní situaci a charakteristice jeho spotřeby, přičemž Obchodník je oprávněn požadovat k prokázání Zákazníkových tvrzení příslušné listinné důkazy a proces jednání o slevě může být ze strany Obchodníka nebo jeho zprostředkovatele zachycen formou zvukového či jiného záznamu. Přiznaná výše slevy (zpravidla v %) a doba jejího poskytování je potvrzena Obchodníkem v tomto písemném Potvrzení o přiznání individuální slevy, které se stává nedílnou součástí Smlouvy, a které má povahu částečného souhrnu údajů evidovaných ke Smlouvě dle Obchodních podmínek sdružených služeb dodávky   elektřiny platných pro smluvní vztah mezi Zákazníkem a Obchodníkem.&lt;br /&gt;&lt;br /&gt;Individuální slevy nelze sčítat. V případě, že by nastal souběh individuálních slev, bude Zákazníkovi poskytnuta sleva pro něj výhodnější.&lt;br /&gt;&lt;br /&gt;Slevy uvedené v Ceníku a poskytované automaticky všem zákazníkům splňujícím podmínku pro jejich přiznání  se nepovažují za individuální slevy.&lt;br /&gt;&lt;br /&gt;Slevu poskytovanou v souvislosti s uzavřením některé doplňkové služby (např. doplňkové služby Investor) nelze poskytovat v souběhu s individuální slevou, pokud v Ceníku služeb výše uvedeného produktu není výslovně uveden opak.&lt;br /&gt;&lt;br /&gt;V případě souběhu více slev určuje pořadí jejich uplatnění v rámci vyúčtování sdružené služby dodávky elektřiny (dále jen „Vyúčtování“) Obchodník.&lt;br /&gt;&lt;br /&gt;V případě, že dojde z jakéhokoli důvodu k ukončení Smlouvy (vč. případů, kdy Zákazník odstoupí od dodatku ke smlouvě/smlouvy, k níž se sleva váže, ale nadále pokračuje v původním smluvním vztahu u innogy) nebo Zákazník uzavře pro předmětné odběrné místo nový dodatek ke smlouvě/smlouvu, kterým se mění produkt a/nebo ceník, pak se poskytování individuální slevy ke dni takové změny nebo ukončení Smlouvy bez dalšího ruší. V takovém případě je pro účely stanovení podílu spotřeby pro období se slevou a beze slevy uvažováno s průběhem spotřeby dle typových diagramů dodávky a rozdělení spotřeb bude provedeno propočtem na základě odečtu provedeného provozovatelem distribuční soustavy k datu nejbližšího následujícího Vyúčtování.&lt;br /&gt;&lt;br /&gt;V případě, že je dodávka komodity dle Smlouvy přerušena, je poskytování individuální slevy ukončeno k datu přerušení dodávky elektřiny. Případné pozdější obnovení dodávky elektřiny po pominutí důvodů, které vedly k jejímu přerušení, již není spojeno s obnovením poskytování individuální slevy.&lt;br /&gt;&lt;br /&gt;Zákazník může sám požádat o ukončení poskytování individuální slevy, a to i zpětně, k datu posledního řádného Vyúčtování.&lt;br /&gt;&lt;br /&gt;Při ukončení poskytování individuální slevy z jakéhokoli výše popsaného důvodu nevzniká Zákazníkovi právo na odstoupení od Smlouvy,&lt;br /&gt;neboť v takovém případě nedochází k jednostrannému zvýšení ceny ze strany Obchodníka ani ke změně jiných smluvních podmínek.&lt;br /&gt;&lt;/p&gt;
+&lt;/body&gt;
+</BODY>
+<CANCDATE/>
+<CB_BBP_A/>
+<CB_BBP_COLL/>
+<CB_BBP_PAYM_ORD/>
+<CB_BBP_PER_M/>
+<CB_BBP_PER_Q/>
+<CB_BBP_SIPO/>
+<CB_COM_E>1</CB_COM_E>
+<CB_COM_P/>
+<CB_COR_CUST/>
+<CB_COR_ODPK/>
+<CB_COR_OTHER>1</CB_COR_OTHER>
+<CB_COR_PREM/>
+<CB_CUSTCAT_B/>
+<CB_CUSTCAT_H>1</CB_CUSTCAT_H>
+<CB_FPAY/>
+<CB_INV_A/>
+<CB_INV_ACCOUNT/>
+<CB_INV_B/>
+<CB_INV_COLL/>
+<CB_INV_DEP/>
+<CB_I_TZD/>
+<CB_N_TZD/>
+<CB_PROXY1/>
+<CB_PROXY2/>
+<CB_PROXY2_TERM/>
+<CB_PROXY3/>
+<CB_PROXY4_TERM/>
+<CB_PROXY5_TERM/>
+<CB_REASON_C/>
+<CB_REASON_N/>
+<CB_REASON_T/>
+<CB_R_TZD/>
+<CB_SZK_EMAIL/>
+<CB_SZK_INNO/>
+<CB_SZK_POSTA/>
+<COMMODITY>E</COMMODITY>
+<COMMODITY_DESCRIPTION>elektřiny</COMMODITY_DESCRIPTION>
+<COMMODITY_DESCRIPTION_I>elektrické energie</COMMODITY_DESCRIPTION_I>
+<COMMODITY_DESCRIPTION_II>ELEKTŘINY</COMMODITY_DESCRIPTION_II>
+<COMMODITY_DESCRIPTION_III>elektřiny</COMMODITY_DESCRIPTION_III>
+<COMMODITY_DESCRIPTION_IV>odebranou silovou elektřinu</COMMODITY_DESCRIPTION_IV>
+<COMMODITY_DESCRIPTION_IX/>
+<COMMODITY_DESCRIPTION_V>dodávku silové elektřiny</COMMODITY_DESCRIPTION_V>
+<COMMODITY_DESCRIPTION_VI>elektřiny (tj. z ceny za dodávku silové elektřiny)</COMMODITY_DESCRIPTION_VI>
+<COMMODITY_DESCRIPTION_VII/>
+<COMMODITY_DESCRIPTION_VIII/>
+<COMMODITY_DESCRIPTION_X/>
+<COMMODITY_DESCRIPTION_XI/>
+<COMMODITY_DESCRIPTION_XII>dodávku silové elektřiny</COMMODITY_DESCRIPTION_XII>
+<COMMODITY_DESCRIPTION_XIII/>
+<COMMODITY_DESCRIPTION_XV/>
+<COMMODITY_DESCRIPTION_XVI/>
+<COMMODITY_UNIT/>
+<CONTACTBDATE/>
+<CONTACTNAME/>
+<CONTRACTDATE/>
+<CONTRACT_REQ_END/>
+<CONTRACT_REQ_METER/>
+<CONTRACT_START/>
+<CONTRACT_START_DAY/>
+<CONTRACT_START_IJOIN/>
+<CONTRACT_START_INDIK/>
+<CONTRACT_START_MONTH/>
+<CONTRACT_START_YEAR/>
+<CONTRNUMBER>1000563796</CONTRNUMBER>
+<CONTRVALIDFROM>20.11.2024</CONTRVALIDFROM>
+<CONTRVALID_M_DAY/>
+<CONTSTART_MINUS1/>
+<CONTSTART_MINUS30/>
+<CONTSTART_ZSJ/>
+<CORADDRESS1>Bílá 517/17</CORADDRESS1>
+<CORADDRESS1COUR/>
+<CORADDRESS2>251 01 Říčany</CORADDRESS2>
+<CORADDRESS2COUR/>
+<CORADDRESSALL>Bílá 517/17 , 251 01 Říčany</CORADDRESSALL>
+<CORCITY>Říčany</CORCITY>
+<CORCITYCODE>251 01</CORCITYCODE>
+<CORCITYPART/>
+<CORCOMPANYCOUR/>
+<CORCOUNTRY/>
+<CORDATECOUR/>
+<COREMAIL/>
+<CORMAIL_ODPK/>
+<CORNAME>Daniela Líkařová</CORNAME>
+<CORPARTNER_NO/>
+<CORPARTNER_ODPK/>
+<CORPOSTALCODE>251 01</CORPOSTALCODE>
+<CORSTREET>Bílá</CORSTREET>
+<CORSTREETNUM>517/17</CORSTREETNUM>
+<CORSTREET_NUM1/>
+<CORSTREET_NUM2/>
+<CORSTRNUMBER>517/17</CORSTRNUMBER>
+<CORSZK_ODPK/>
+<CORTEL/>
+<CORTEL_ODPK/>
+<COR_OD_EXC_EML/>
+<COR_OD_EXC_TEL/>
+<CSADDRESS/>
+<CSSECTION/>
+<CUSTADDRESS>Mostecká 40 / 26, 118 00 Praha 1</CUSTADDRESS>
+<CUSTADDRESS1>Mostecká 40 / 26</CUSTADDRESS1>
+<CUSTADDRESS2>118 00 Praha 1</CUSTADDRESS2>
+<CUSTBDATEIC>26.09.1952</CUSTBDATEIC>
+<CUSTBIRTHDATE>26.09.1952</CUSTBIRTHDATE>
+<CUSTCATEGORY>DOM</CUSTCATEGORY>
+<CUSTCENTER/>
+<CUSTCITY>Praha 1</CUSTCITY>
+<CUSTCITYPART>Praha 1</CUSTCITYPART>
+<CUSTCOMPCITY/>
+<CUSTCOMPIC/>
+<CUSTCOMPNAME/>
+<CUSTCOMPPOSTALCODE/>
+<CUSTCOMPSTREET/>
+<CUSTCOMPSTRNUMBER/>
+<CUSTCOUNTRY/>
+<CUSTDIC/>
+<CUSTEINVOICE/>
+<CUSTEMAIL>lubor@sxg.cz</CUSTEMAIL>
+<CUSTIC/>
+<CUSTLOG24/>
+<CUSTMOBTEL/>
+<CUSTNAME>Daniela Líkařová</CUSTNAME>
+<CUSTNAME2/>
+<CUSTNUMB>9510386809</CUSTNUMB>
+<CUSTPERSCARDID/>
+<CUSTPERSCITY>Praha 1</CUSTPERSCITY>
+<CUSTPERSIC/>
+<CUSTPERSNAME>Daniela Líkařová</CUSTPERSNAME>
+<CUSTPERSPOSTALCODE>118 00</CUSTPERSPOSTALCODE>
+<CUSTPERSSTREET>Mostecká</CUSTPERSSTREET>
+<CUSTPERSSTRNUMBER>40 / 26</CUSTPERSSTRNUMBER>
+<CUSTPEVTEL/>
+<CUSTPOSTALCODE>118 00</CUSTPOSTALCODE>
+<CUSTPRIOEMAIL/>
+<CUSTPRIOTEL/>
+<CUSTPROXY/>
+<CUSTRC/>
+<CUSTREGISTER/>
+<CUSTSTAV24/>
+<CUSTSTREET>Mostecká</CUSTSTREET>
+<CUSTSTRNUMBER>40 / 26</CUSTSTRNUMBER>
+<CUSTSTRNUMBER1/>
+<CUSTSTRNUMBER2/>
+<CUSTSZK/>
+<CUSTTEL1>777 170 077</CUSTTEL1>
+<CUSTTEL2/>
+<CUSTTELCOUR/>
+<CUSTTITLELET>Vážená paní Líkařová</CUSTTITLELET>
+<CUSTTITLELETCOM>Vážená paní Líkařová,</CUSTTITLELETCOM>
+<CUSTTYPE>H</CUSTTYPE>
+<DATE>24.10.2024</DATE>
+<DATE_CUST>24.10.2024</DATE_CUST>
+<DATE_SAL>24.10.2024</DATE_SAL>
+<DIST_CHANNEL/>
+<DIS_B_PER_CB>ANO</DIS_B_PER_CB>
+<DIS_CAP>0 %</DIS_CAP>
+<DIS_CATEGORY>SLEVA_KOMODITA</DIS_CATEGORY>
+<DIS_COM>20 %</DIS_COM>
+<DIS_DURATION>000 </DIS_DURATION>
+<DIS_H_T/>
+<DIS_INSUR_EXTUI/>
+<DIS_INSUR_NUMB/>
+<DIS_I_PER>20.11.2024 do 20.02.2026</DIS_I_PER>
+<DIS_I_PER_CB>NE</DIS_I_PER_CB>
+<DIS_L_T/>
+<DIS_PAR_COM/>
+<DIS_PAR_ID/>
+<DIS_PAR_OR/>
+<DIS_PRODUCT>Akviziční sleva_10/24</DIS_PRODUCT>
+<DIS_PRODUCT_ID>E_SLEVA_KOM_21</DIS_PRODUCT_ID>
+<DIS_P_PER_CB>NE</DIS_P_PER_CB>
+<DIS_SPS/>
+<DOC_ID_BARCODE>321000000000145467</DOC_ID_BARCODE>
+<DPI_CONTRACT_END/>
+<EYC/>
+<EYCK/>
+<HEADER1/>
+<INCACCBANK/>
+<INCACCNO/>
+<INV_ACCOUNT_LABEL/>
+<INV_A_LABEL/>
+<INV_B_LABEL/>
+<INV_COLL_LABEL/>
+<INV_DEP_LABEL/>
+<INV_OUTSTANDING/>
+<INV_OVERPAYMENT/>
+<ITEM_TYPE/>
+<KOD_RWE/>
+<LICENCENO/>
+<LOGO/>
+<MEDIATOR/>
+<METPROD>elektroměru</METPROD>
+<MIDDLEMAN>innogy Zákaznické služby, s.r.o.</MIDDLEMAN>
+<MIDD_INVISIBLE>X</MIDD_INVISIBLE>
+<OBOR>E2</OBOR>
+<OFFERVALIDTO>24.10.2024</OFFERVALIDTO>
+<OPPORTUNITY/>
+<OPT_CP_REASON/>
+<OPT_FINCHANNEL/>
+<OPT_LABEL/>
+<OPT_NUMB/>
+<ORDER_CREATE>24.10.2024</ORDER_CREATE>
+<ORDER_NUM/>
+<OUTACCBANK/>
+<OUTACCNO/>
+<PODPIS/>
+<PODPIS1/>
+<PODPIS2/>
+<POSS_TERM_DATE/>
+<PREMADDRESS>Štúrova 1701 / A304, 142 00 Praha 4</PREMADDRESS>
+<PREMADDRESS1>Štúrova 1701 / A304</PREMADDRESS1>
+<PREMADDRESS2>142 00 Praha 4</PREMADDRESS2>
+<PREMADDRESS3>Praha 4, Štúrova 1701 / A304, 142 00</PREMADDRESS3>
+<PREMADDRESS3_E>Praha 4, Štúrova 1701 / A304, 142 00</PREMADDRESS3_E>
+<PREMADDRESS3_G/>
+<PREMADR>Štúrova 1701 / A304, 142 00 Praha 4</PREMADR>
+<PREMCITY>Praha 4</PREMCITY>
+<PREMCITYPART>Krč</PREMCITYPART>
+<PREMEAN>859182408940003872</PREMEAN>
+<PREMEIC/>
+<PREMEIC_EGD/>
+<PREMEXT>859182408940003872</PREMEXT>
+<PREMFLAT/>
+<PREMFLOOR/>
+<PREMFLOOR_FLAT/>
+<PREMKU/>
+<PREMKUPC/>
+<PREMKU_PC/>
+<PREMLABEL>EAN</PREMLABEL>
+<PREMLOC_CB_B/>
+<PREMLOC_CB_P/>
+<PREMLOC_CB_R/>
+<PREMNUMBER>9302759625</PREMNUMBER>
+<PREMNUMBER_E>9302759625</PREMNUMBER_E>
+<PREMNUMBER_G/>
+<PREMPOSTALCODE>142 00</PREMPOSTALCODE>
+<PREMSPECIFY/>
+<PREMSTREET>Štúrova</PREMSTREET>
+<PREMSTRNUMBER>1701 / A304</PREMSTRNUMBER>
+<PREMSTRNUMBER1/>
+<PREMSTRNUMBER2/>
+<PREMTEL/>
+<PREMVBSAR/>
+<PREMVBSARTTXT/>
+<PREVPRODGROUP/>
+<PREVSUPPL/>
+<PRICELIST/>
+<PRICELISTTEXT/>
+<PRICELISTVALIDFROM/>
+<PRICELISTVALIDFROM_M/>
+<PRICELISTVALIDITY/>
+<PRICELISTVALIDTO/>
+<PRILOHA1/>
+<PRILOHA2/>
+<PRINT_ODPK/>
+<PRINT_ODPK_GDPR/>
+<PRODCODE/>
+<PRODGROUP>elektřina Start 15</PRODGROUP>
+<PROMO_CODE/>
+<REASON/>
+<REGISTER1>Městský soud v Praze sp.zn. C 220583</REGISTER1>
+<SALESACCOUNTNO>17231083/0300</SALESACCOUNTNO>
+<SALESADDRESS>Limuzská 3135/12, 100 00 Praha 10</SALESADDRESS>
+<SALESADDRESS1>Limuzská 3135/12</SALESADDRESS1>
+<SALESADDRESS2>100 00 Praha 10</SALESADDRESS2>
+<SALESADDRESSF>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SALESADDRESSF>
+<SALESALL>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10, IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALESALL>
+<SALESCITY>Praha 10</SALESCITY>
+<SALESCODE/>
+<SALESDIC>CZ49903209</SALESDIC>
+<SALESIC>49903209</SALESIC>
+<SALESNAME>innogy Energie, s.r.o.</SALESNAME>
+<SALESPOSTALCODE>100 00</SALESPOSTALCODE>
+<SALESREGISTER>Městský soud v Praze sp.zn. C 220583</SALESREGISTER>
+<SALESREGISTER1>Městský soud v Praze</SALESREGISTER1>
+<SALESREGISTER2>sp.zn. C 220583</SALESREGISTER2>
+<SALESROLE1>předseda představenstva</SALESROLE1>
+<SALESROLE2>člen představenstva</SALESROLE2>
+<SALESSIGN1>Ing. Roman Budinský</SALESSIGN1>
+<SALESSIGN2>Ing. David Konvalina</SALESSIGN2>
+<SALESSTREET>Limuzská</SALESSTREET>
+<SALESSTRNUMBER>3135/12</SALESSTRNUMBER>
+<SALES_ID>ENE</SALES_ID>
+<SALES_PART_I>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10,</SALES_PART_I>
+<SALES_PART_II>IČ: 49903209, DIČ: CZ49903209, zápis v OR: MěS v Praze, sp.zn.: C 220583</SALES_PART_II>
+<SALES_PART_III/>
+<SALES_POM>(v dokumentu jako „innogy”)</SALES_POM>
+<SIPO/>
+<SIPO_LABEL/>
+<SUPPL1>innogy Energie, s.r.o., Limuzská 3135/12, 100 00 Praha 10</SUPPL1>
+<SUPPLDIC>CZ49903209</SUPPLDIC>
+<SUPPLIC>49903209</SUPPLIC>
+<TEMPL_CODE>DP6</TEMPL_CODE>
+<TEMPL_DESCRIPTION>Potvrzení o přiznání individuální slevy</TEMPL_DESCRIPTION>
+<TEXT_VAR/>
+<USERNAME/>
+<USERPROFILE/>
+<USE_PREM/>
+<VOP_VER/>
+<WHERE>Praha</WHERE>
+<WHERE_6P>Praze</WHERE_6P>
+<WHERE_CUST>Praha</WHERE_CUST>
+<WHERE_SAL>Ostrava</WHERE_SAL>
+<ZCONTPLN2/>
+<ZEPREI_AB/>
+<ZPRINTED/>
+<ZPUS_UZAV/>
+<ZTVOP_NEXT/>
+<ZZVOP_VERZE_NEXT/>
+<ADD_BARCODE>00</ADD_BARCODE>
+</parameters>
+</form>
+</Customer></Campaign>

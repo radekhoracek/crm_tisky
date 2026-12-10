@@ -1,0 +1,45 @@
+<#if data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi.template") || data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi_M2.template") || data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi_M3.template")>
+	<@sectionImage sectionContent=html.body['#imgHeader'].@@markup width="710" height="217" imgStyle="width: 100% !important; height: auto; padding: 0px 0px 0px 0px;" />
+	<@section sectionContent=html.body['#sedyPruh'].@@nested_markup sectionDivId="sSedyRamecek" sectionBgColor="#E0E0E0" sectionCellPadding="2px 0px" />
+	<@section sectionContent=html.body['#h1Oznameni']?no_esc sectionCellPadding="35px 0px 15px 0px"/>
+	<@section sectionContent=html.body['#osloveni'].@@nested_markup sectionCellPadding="20px 0px 15px 0px"/>
+	<@section sectionContent=html.body['#content1']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	<#if html.body['#contentAuto1']?? && html.body['#contentAuto1']?has_content>
+		<@section sectionContent=html.body['#contentAuto1']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	</#if>
+	<#if html.body['#contentAuto2']?? && html.body['#contentAuto2']?has_content>
+		<@section sectionContent=html.body['#contentAuto2']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	</#if>
+	<#if html.body['#content2']?? && html.body['#content2']?has_content>
+		<@section sectionContent=html.body['#content2']?no_esc sectionCellPadding="0px 0px 15px 0px"/>	
+	</#if>
+	<#if html.body['#content3']?? && html.body['#content3']?has_content>	
+		<@section sectionContent=html.body['#content3']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	</#if>
+	<#if data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi.template")>
+		<@section sectionContent=html.body['#content3B']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	</#if>
+	<@section sectionContent=html.body['#content4']?no_esc sectionCellPadding="0px 0px 15px 0px"/>
+	<@section sectionContent=html.body['#vaseInnogy'].@@nested_markup sectionCellPadding="0px 0px 25px 0px"/>
+	<@section sectionContent=html.body['#nedilnaSoucast'].@@nested_markup sectionCellPadding="0px 0px 25px 0px" sectionDivId="sNedilnaSoucast"/>
+	<#if data.Metadata.InitialDataBinding?ends_with("LEX_OZ2_konecFixObdobi.template")>
+		<@section sectionContent=html.body['#odstavecSmlouva'].@@nested_markup sectionCellPadding="0px 0px 25px 0px"/>
+	</#if>
+	<@section sectionContent=replace(html.body['#PS']?no_esc, [['id="imgPortal"', 'id="imgPortal" width=55 height=37']]) sectionBgColor="#E0E0E0" sectionCellPadding="16px 0"/>
+<#elseif data.Metadata.InitialDataBinding?ends_with("MAIL1Ax.template")>
+	<@section sectionContent=html.body['#content1'].@@nested_markup />
+	<#if data.email.document_link_list?? && data.email.document_link_list.document_link?? && data.email.document_link_list.document_link?size &gt; 0>
+		<@section sectionContent=html.body['#content2'].@@nested_markup sectionBgColor="#FFF" sectionTextColor="#007476" sectionOuterTableStyle="border: 2px solid rgb(100, 180, 45);" sectionDivStyle="line-height: 24px;" />
+	</#if>
+	<#if html.body['#content3']??> 
+		<@section sectionContent=html.body['#content3'].@@nested_markup />
+	</#if>
+<#else>
+	<@section sectionContent=html.body['#content1'].@@nested_markup />
+	<#if data.email.document_link_list?? && data.email.document_link_list.document_link?? && data.email.document_link_list.document_link?size &gt; 0>
+		<@section sectionContent=html.body['#content2'].@@nested_markup sectionBgColor="#CCCCCC" sectionTextColor="#007476" sectionOuterTableStyle="border: 2px solid rgb(100, 180, 45);" sectionDivStyle="line-height: 24px;" />
+	</#if>
+	<#if html.body['#content3']??> 
+		<@section sectionContent=html.body['#content3'].@@nested_markup />
+	</#if>
+</#if>	

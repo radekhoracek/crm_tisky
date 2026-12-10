@@ -1,0 +1,41 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition>
+  <ParamDef name="form" ref="\\CRM\data\form.datamodel"></ParamDef>
+ </DataDefinition>
+ <Image type="de.kwsoft.mtext.tonic.barcode">
+  <InlineImageData><![CDATA[<Barcode>
+<Input>$barcode</Input>
+<TilesizeX>1</TilesizeX>
+<TilesizeY>30</TilesizeY>
+<Code>CODE128</Code>
+</Barcode>]]></InlineImageData>
+  <InlineImageParams>
+   <InlineImageParam name="barcode"><![CDATA[$form.parameters.barcode]]></InlineImageParam>
+  </InlineImageParams>
+  <Hyperlink type="string"><![CDATA[""]]></Hyperlink>
+  <Style>
+   <Margin top="0.0mpt" right="0.0mpt" bottom="0.0mpt" left="0.02cm"></Margin>
+   <WrapText>through</WrapText>
+   <Width>64.0mm</Width>
+   <Stretch>scale_to_fill</Stretch>
+  </Style>
+ </Image>
+ <Container>
+  <Style>
+   <BackgroundColor>rgb(255,255,255)</BackgroundColor>
+   <Margin top="0.6cm" right="0.0mpt" bottom="0.0mpt" left="0.0cm"></Margin>
+   <Height>fill</Height>
+  </Style>
+  <Par>
+   <Style>
+    <SpaceBefore resolution="combine">0.15cm</SpaceBefore>
+   </Style>
+   <Span>
+    <Style>
+     <FontSize>5.0pt</FontSize>
+    </Style>
+    <Data>$form.parameters.barcode</Data>
+   </Span>
+  </Par>
+ </Container>
+</ContainerPart>

@@ -1,0 +1,16 @@
+<ContainerPart xmlns="urn:kwsoft:mtext:tonic:dom">
+ <DataDefinition></DataDefinition>
+ <Par>
+  <Span>
+   <Text>Děkujeme, že využíváte našich služeb</Text>
+  </Span>
+ </Par>
+ <Par>
+  <Style>
+   <SpaceBefore resolution="combine">0.2cm</SpaceBefore>
+  </Style>
+  <Span>
+   <Text>Vaše innogy</Text>
+  </Span>
+ </Par>
+</ContainerPart>
